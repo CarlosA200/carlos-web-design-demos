@@ -1,0 +1,129 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Altura Propiedades — Inmobiliaria en Santo Domingo</title><meta name="description" content="Apartamentos, casas y villas en Piantini, Naco, Bella Vista, Arroyo Hondo, Juan Dolio y Santiago.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Inter,system-ui,sans-serif;background:#101613;color:#f3eee3;line-height:1.55;overflow-x:hidden}
+:root{--gold:#c9a86a;--cream:#f3eee3;--green:#17352a;--card:#1a211d;--muted:#b9beb4}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}.wrap{width:min(1180px,92%);margin:auto}
+header{position:fixed;inset:0 0 auto;z-index:50;background:rgba(13,18,15,.88);backdrop-filter:blur(12px);border-bottom:1px solid #ffffff1c}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:12px}.logo{font-family:Fraunces,serif;font-size:1.35rem;letter-spacing:.02em}.logo b{color:var(--gold);font-weight:600}
+.links{display:none;gap:26px;font-size:.92rem}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--gold);color:#17130a;font-weight:700;padding:12px 20px;border-radius:999px;border:0;cursor:pointer;font:inherit}
+.btn:hover{filter:brightness(1.08)}.btn.ghost{background:transparent;color:var(--cream);border:1px solid #ffffff55}
+.hero{min-height:100svh;display:flex;align-items:end;position:relative;padding:120px 0 56px;background:linear-gradient(180deg,#0c100ed9,#0c100e33 45%,#101613f2),url(assets/hero.jpg) center/cover}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:.72rem;color:var(--gold);font-weight:700}
+h1,h2{font-family:Fraunces,serif;font-weight:600;line-height:1.04}h1{font-size:clamp(2.7rem,9vw,5.6rem);max-width:10ch;margin:14px 0}h1 em{color:var(--gold);font-style:italic}
+.hero p{max-width:56ch;color:#e8e2d3;font-size:1.05rem}.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:42px;border-top:1px solid #ffffff2a;padding-top:20px;max-width:720px}
+.stats strong{font-family:Fraunces,serif;font-size:1.7rem;color:var(--gold);display:block}.stats span{font-size:.82rem;color:var(--muted)}
+section{padding:76px 0}.light{background:var(--cream);color:#1c2420}.light .muted{color:#5c665f}h2{font-size:clamp(2rem,6vw,3.4rem);margin:10px 0 14px}
+.muted{color:var(--muted);max-width:62ch}
+.filters{display:grid;gap:14px;background:#fff;border:1px solid #ddd4bf;border-radius:20px;padding:20px;margin:30px 0;box-shadow:0 18px 45px #17352a14}
+label{font-size:.82rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#526057;display:grid;gap:8px}
+select,input[type=number]{font:inherit;padding:12px;border:1px solid #cbc2aa;border-radius:12px;background:#fffdf7;color:#1c2420;width:100%}
+input[type=range]{width:100%;accent-color:#17352a}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{border:1px solid #b8ad92;background:transparent;border-radius:999px;padding:9px 16px;cursor:pointer;font:inherit;font-weight:600}.chip.on{background:var(--green);color:#fff;border-color:var(--green)}
+.grid{display:grid;gap:24px}.card{background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 20px 50px #17352a1c;display:flex;flex-direction:column}
+.card .ph{position:relative}.card img{height:250px;width:100%;object-fit:cover}.tag{position:absolute;top:14px;left:14px;background:#101613d9;color:var(--gold);padding:6px 12px;border-radius:999px;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}.zone{color:#8a6d35;font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
+.card h3{font-family:Fraunces,serif;font-size:1.55rem;line-height:1.15}.specs{display:flex;gap:16px;flex-wrap:wrap;color:#526057;font-size:.92rem;border-block:1px solid #eee5cf;padding:12px 0}
+.price{font-family:Fraunces,serif;font-size:1.7rem;color:var(--green)}.card .btn{margin-top:auto;background:#1f7a4d;color:#fff}
+.empty{grid-column:1/-1;text-align:center;padding:44px;background:#fff;border-radius:20px;color:#526057}
+.calc{display:grid;gap:28px}.panel{background:linear-gradient(160deg,#1d4033,#12241c);border:1px solid #c9a86a44;border-radius:28px;padding:28px}
+.panel label{color:#d8cfb8}.panel input{background:#0e1712;color:#fff;border-color:#ffffff33}.fields{display:grid;gap:18px}
+.result{background:#0b100d;border:1px solid #c9a86a55;border-radius:28px;padding:28px;align-self:start}.result .big{font-family:Fraunces,serif;font-size:clamp(2.2rem,7vw,3.4rem);color:var(--gold);line-height:1.1}
+.row{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid #ffffff1c;color:var(--muted)}.row b{color:#fff}
+.steps{display:grid;gap:18px;margin-top:34px}.step{border-top:1px solid #c9a86a66;padding-top:18px}.step i{font-family:Fraunces,serif;color:var(--gold);font-size:1.4rem;font-style:normal}.step h3{margin:8px 0 6px;font-size:1.1rem}
+.contact{background:var(--green);border-radius:32px;padding:38px 26px;text-align:center}.contact h2{max-width:18ch;margin-inline:auto}
+footer{padding:34px 0 90px;color:var(--muted);font-size:.9rem}.foot{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
+.wa-float{position:fixed;right:16px;bottom:16px;z-index:60;background:#1f7a4d;color:#fff;font-weight:700;padding:14px 18px;border-radius:999px;box-shadow:0 14px 34px #0008}
+.reveal{opacity:0;transform:translateY(22px);transition:.7s ease}.reveal.in{opacity:1;transform:none}
+@media(min-width:760px){.links{display:flex}.filters{grid-template-columns:1.2fr 1fr 1fr;align-items:end}.grid{grid-template-columns:repeat(2,1fr)}.calc{grid-template-columns:1.1fr .9fr}.steps{grid-template-columns:repeat(4,1fr)}.fields{grid-template-columns:1fr 1fr}}
+@media(min-width:1080px){.grid{grid-template-columns:repeat(3,1fr)}}
+</style></head><body>
+<header><div class="wrap nav"><a class="logo" href="#">Altura <b>Propiedades</b></a><nav class="links"><a href="#propiedades">Propiedades</a><a href="#calculadora">Calculadora</a><a href="#proceso">Proceso</a><a href="#contacto">Contacto</a></nav><a class="btn" href="https://wa.me/18095550190?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20propiedades" target="_blank" rel="noopener">WhatsApp</a></div></header>
+
+<main>
+<section class="hero"><div class="wrap"><p class="eyebrow">Santo Domingo · Santiago · Juan Dolio</p><h1>Tu próximo hogar, a otra <em>altura.</em></h1><p>Curaduría de apartamentos, casas y villas en las zonas más buscadas de República Dominicana, con acompañamiento legal y financiero de principio a fin.</p>
+<div class="cta"><a class="btn" href="#propiedades">Ver propiedades</a><a class="btn ghost" href="#calculadora">Calcular mi cuota</a></div>
+<div class="stats"><div><strong>6</strong><span>propiedades destacadas</span></div><div><strong>RD$8.9M</strong><span>desde, en Santiago</span></div><div><strong>100%</strong><span>acompañamiento en el cierre</span></div></div></div></section>
+
+<section class="light" id="propiedades"><div class="wrap reveal"><p class="eyebrow">Catálogo</p><h2>Propiedades destacadas</h2><p class="muted">Filtra por tipo, presupuesto y habitaciones. Toca «Me interesa» y te atendemos por WhatsApp con fotos, ubicación exacta y disponibilidad de visita.</p>
+<div class="filters">
+<div><label>Tipo de propiedad</label><div class="chips" id="typeChips">
+<button class="chip on" data-type="todos">Todas</button><button class="chip" data-type="apartamento">Apartamentos</button><button class="chip" data-type="casa">Casas</button><button class="chip" data-type="villa">Villas</button></div></div>
+<label>Precio máximo: <span id="priceLabel">RD$45,000,000</span><input type="range" id="maxPrice" min="8000000" max="45000000" step="500000" value="45000000"></label>
+<label>Habitaciones mínimas<select id="minBeds"><option value="0">Cualquiera</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option><option value="5">5+</option></select></label>
+</div>
+<p class="muted" id="count" aria-live="polite"></p><div class="grid" id="grid" style="margin-top:18px"></div>
+</div></section>
+
+<section id="calculadora"><div class="wrap reveal"><p class="eyebrow">Financiamiento</p><h2>Calcula tu cuota mensual</h2><p class="muted">Una estimación rápida para planificar tu compra. Ajusta los valores y la cuota se actualiza al instante.</p>
+<div class="calc" style="margin-top:32px">
+<div class="panel"><div class="fields">
+<label>Precio de la propiedad (RD$)<input type="number" id="cPrice" value="12500000" min="0" step="100000"></label>
+<label>Inicial (%)<input type="number" id="cDown" value="20" min="0" max="90" step="1"></label>
+<label>Plazo (años)<input type="number" id="cYears" value="20" min="1" max="30" step="1"></label>
+<label>Tasa anual (%)<input type="number" id="cRate" value="11.5" min="0" max="30" step="0.1"></label>
+</div><p style="margin-top:18px;color:var(--muted);font-size:.9rem">Estimación referencial: no incluye seguros, gastos de cierre ni impuestos. La tasa final depende de la entidad financiera y tu perfil.</p></div>
+<div class="result"><p class="eyebrow">Cuota mensual estimada</p><p class="big" id="monthly">RD$0</p>
+<div class="row"><span>Monto a financiar</span><b id="loan">—</b></div>
+<div class="row"><span>Inicial a pagar</span><b id="downAmt">—</b></div>
+<div class="row"><span>Plazo</span><b id="term">—</b></div>
+<a class="btn" style="margin-top:22px;width:100%" id="calcWa" target="_blank" rel="noopener" href="https://wa.me/18095550190">Preguntar por este financiamiento</a></div>
+</div></div></section>
+
+<section id="proceso" style="padding-top:10px"><div class="wrap reveal"><p class="eyebrow">Proceso de compra</p><h2>Comprar, sin vueltas.</h2>
+<div class="steps">
+<div class="step"><i>01</i><h3>Conversamos</h3><p class="muted">Cuéntanos zona, presupuesto y cómo quieres vivir. Te enviamos opciones reales, sin relleno.</p></div>
+<div class="step"><i>02</i><h3>Visitas guiadas</h3><p class="muted">Recorremos contigo las propiedades finalistas y resolvemos dudas de título, condominio y entorno.</p></div>
+<div class="step"><i>03</i><h3>Oferta y financiamiento</h3><p class="muted">Negociamos por ti y te acompañamos con la precalificación bancaria y la inicial.</p></div>
+<div class="step"><i>04</i><h3>Cierre y llaves</h3><p class="muted">Revisión legal, firma y entrega. Te quedas con tu hogar; nosotros, con tu confianza.</p></div>
+</div></div></section>
+
+<section id="contacto" style="padding-top:0"><div class="wrap reveal"><div class="contact"><p class="eyebrow">Contacto</p><h2>¿Viste algo que te gustó?</h2><p style="color:#d9ded2;max-width:52ch;margin:auto">Escríbenos por WhatsApp al 809-555-0190 o visítanos en Av. Winston Churchill, Piantini, Santo Domingo. Lun–Sáb, 9:00 a.m.–6:00 p.m.</p>
+<div class="cta" style="justify-content:center"><a class="btn" href="https://wa.me/18095550190?text=Hola%2C%20quiero%20agendar%20una%20visita" target="_blank" rel="noopener">Agendar una visita</a></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><span><b style="color:var(--cream)">Altura Propiedades</b> · Piantini, Santo Domingo · 809-555-0190</span><span>Página de muestra — negocio ficticio</span></div></footer>
+<a class="wa-float" href="https://wa.me/18095550190" target="_blank" rel="noopener">💬 WhatsApp</a>
+<script>
+const fmt=n=>'RD$'+Math.round(n).toLocaleString('es-DO');
+const props=[
+ {t:'apartamento',zone:'Piantini, Santo Domingo',name:'Penthouse Mirador del Parque',price:28900000,beds:3,baths:3.5,m2:245,img:'assets/prop1.jpg',desc:'Terraza privada, vista abierta y acabados en roble y mármol.'},
+ {t:'apartamento',zone:'Naco, Santo Domingo',name:'Apartamento Torre Alameda',price:12400000,beds:2,baths:2,m2:128,img:'assets/prop2.jpg',desc:'Luz todo el día, balcón corrido y área social con piscina.'},
+ {t:'villa',zone:'Juan Dolio, San Pedro de Macorís',name:'Villa Brisa del Mar',price:42500000,beds:5,baths:5,m2:480,img:'assets/prop3.jpg',desc:'Piscina privada, gazebo y la playa a dos minutos caminando.'},
+ {t:'casa',zone:'Arroyo Hondo, Santo Domingo',name:'Casa Jardín de Arroyo Hondo',price:31800000,beds:4,baths:4.5,m2:390,img:'assets/prop4.jpg',desc:'Patio arbolado, estudio independiente y cocina de chef.'},
+ {t:'villa',zone:'Bella Vista, Santo Domingo',name:'Villa Vista del Malecón',price:37900000,beds:4,baths:4,m2:360,img:'assets/prop5.jpg',desc:'Atardeceres sobre el mar Caribe desde tu propia terraza.'},
+ {t:'casa',zone:'Santiago de los Caballeros',name:'Casa Los Jardines de Santiago',price:8900000,beds:3,baths:2.5,m2:210,img:'assets/prop6.jpg',desc:'Barrio tranquilo, marquesina doble y patio listo para gazebo.'}
+];
+let type='todos';
+const grid=document.getElementById('grid');
+function render(){
+ const max=+document.getElementById('maxPrice').value, beds=+document.getElementById('minBeds').value;
+ document.getElementById('priceLabel').textContent=fmt(max);
+ const list=props.filter(p=>(type==='todos'||p.t===type)&&p.price<=max&&p.beds>=beds);
+ document.getElementById('count').textContent=list.length?list.length+' propiedad(es) según tu búsqueda':'';
+ grid.innerHTML=list.length?list.map(p=>`<article class="card"><div class="ph"><img src="${p.img}" alt="${p.name}" loading="lazy"><span class="tag">${p.t}</span></div>
+ <div class="body"><span class="zone">${p.zone}</span><h3>${p.name}</h3><p style="color:#5c665f">${p.desc}</p>
+ <div class="specs"><span>🛏 ${p.beds} hab.</span><span>🛁 ${p.baths} baños</span><span>📐 ${p.m2} m²</span></div>
+ <p class="price">${fmt(p.price)}</p>
+ <a class="btn" target="_blank" rel="noopener" href="https://wa.me/18095550190?text=${encodeURIComponent('Hola, me interesa: '+p.name+' ('+p.zone+') por '+fmt(p.price)+'. ¿Sigue disponible?')}">Me interesa por WhatsApp</a></div></article>`).join('')
+ :'<div class="empty"><h3 style="font-family:Fraunces,serif;font-size:1.4rem">Nada con esos filtros… todavía</h3><p>Sube el presupuesto o baja las habitaciones, o escríbenos: a veces la mejor opción no está publicada.</p></div>';
+}
+document.querySelectorAll('#typeChips .chip').forEach(c=>c.onclick=()=>{document.querySelectorAll('#typeChips .chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');type=c.dataset.type;render()});
+['maxPrice','minBeds'].forEach(id=>document.getElementById(id).addEventListener('input',render));render();
+
+function calc(){
+ const price=Math.max(0,+document.getElementById('cPrice').value||0),downPct=Math.min(90,Math.max(0,+document.getElementById('cDown').value||0)),
+ years=Math.max(1,+document.getElementById('cYears').value||1),rate=Math.max(0,+document.getElementById('cRate').value||0);
+ const down=price*downPct/100,loan=price-down,n=years*12,r=rate/100/12;
+ const m=r>0?loan*r/(1-Math.pow(1+r,-n)):loan/n;
+ document.getElementById('monthly').textContent=fmt(m)+'/mes';
+ document.getElementById('loan').textContent=fmt(loan);
+ document.getElementById('downAmt').textContent=fmt(down)+' ('+downPct+'%)';
+ document.getElementById('term').textContent=years+' años ('+n+' cuotas)';
+ document.getElementById('calcWa').href='https://wa.me/18095550190?text='+encodeURIComponent(`Hola, calculé una cuota de ${fmt(m)}/mes para una propiedad de ${fmt(price)} (inicial ${downPct}%, ${years} años, tasa ${rate}%). Quiero orientación.`);
+}
+['cPrice','cDown','cYears','cRate'].forEach(id=>document.getElementById(id).addEventListener('input',calc));calc();
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
