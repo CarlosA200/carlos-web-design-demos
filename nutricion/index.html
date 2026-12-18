@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vive Ligero — Nutrición y bienestar en Santo Domingo</title>
+<meta name="description" content="Planes de alimentación personalizados, calculadora de IMC orientativa y citas presenciales o por videollamada.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:"Plus Jakarta Sans",sans-serif;color:#1d2b16;background:#fdfef9;overflow-x:hidden}
+:root{--lima:#84cc16;--limad:#4d7c0f;--suave:#f2f8e4}
+header{position:sticky;top:0;z-index:50;background:rgba(253,254,249,.94);backdrop-filter:blur(8px);display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;border-bottom:1px solid #e3efce}
+.logo{font-weight:800;font-size:1.3rem;color:var(--limad)}.logo span{color:var(--lima)}
+nav{display:none;gap:24px}nav a{color:#3d5228;text-decoration:none;font-weight:600}
+.btn{display:inline-block;background:var(--lima);color:#1a2e05;padding:14px 28px;border-radius:999px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:.2s}.btn:hover{background:#a3e635;transform:translateY(-2px)}
+.btn.borde{background:#fff;border:2px solid var(--lima);color:var(--limad)}
+.hero{padding:52px 5vw 66px;display:grid;gap:38px;background:linear-gradient(160deg,var(--suave),#fff 65%)}
+.pill{display:inline-block;background:#e7f6c8;color:var(--limad);font-weight:700;font-size:.88rem;padding:7px 16px;border-radius:999px;margin-bottom:18px}
+h1{font-size:clamp(2.4rem,9vw,4.3rem);line-height:1.05;font-weight:800;letter-spacing:-.02em}h1 span{color:var(--limad);text-decoration:underline;text-decoration-color:var(--lima);text-decoration-thickness:6px;text-underline-offset:6px}
+.hero p{color:#4a5c3a;font-size:1.12rem;margin:20px 0 28px;max-width:520px;line-height:1.6}
+.datos{display:flex;gap:30px;margin-top:34px;flex-wrap:wrap}.datos b{font-size:1.55rem;color:var(--limad);display:block}.datos span{color:#6b7d58;font-size:.9rem}
+.hero-img{position:relative}.hero-img img{width:100%;height:440px;object-fit:cover;border-radius:36px}
+.tarjeta-flotante{position:absolute;left:16px;bottom:16px;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 16px 36px rgba(77,124,15,.25);font-weight:700}
+.tarjeta-flotante small{display:block;color:#6b7d58;font-weight:500}
+section{padding:66px 5vw}h2{font-size:clamp(1.9rem,6vw,2.7rem);font-weight:800;letter-spacing:-.02em;margin-bottom:8px}h2 span{color:var(--limad)}
+.sub{color:#4a5c3a;margin-bottom:30px;max-width:640px;line-height:1.6}
+.panel{background:#fff;border:1px solid #e3efce;border-radius:28px;padding:30px;box-shadow:0 20px 44px rgba(77,124,15,.10);display:grid;gap:26px}
+label{font-weight:700;font-size:.93rem;display:block;margin-bottom:8px}
+input,select{width:100%;padding:14px;border:1.5px solid #d7e8b8;border-radius:14px;font-family:inherit;font-size:1rem;background:#fdfef9}
+input:focus,select:focus{outline:2px solid var(--lima)}
+input[type=range]{padding:0;accent-color:var(--lima)}
+.valor{font-weight:800;color:var(--limad)}
+.resultado{background:var(--suave);border-radius:20px;padding:26px;text-align:center}
+.resultado .imc{font-size:3.4rem;font-weight:800;color:var(--limad);line-height:1}
+.resultado .cat{font-weight:800;font-size:1.15rem;margin:8px 0}
+.barra{height:14px;border-radius:999px;background:linear-gradient(90deg,#38bdf8,#84cc16 35%,#facc15 65%,#f87171);position:relative;margin:18px 0 6px}
+.marcador{position:absolute;top:-5px;width:6px;height:24px;background:#1d2b16;border-radius:3px;transform:translateX(-50%);transition:left .5s}
+.aviso{font-size:.85rem;color:#6b7d58;margin-top:14px;line-height:1.5}
+.grid{display:grid;gap:18px}
+.card{background:var(--suave);border-radius:24px;padding:28px;transition:.25s}.card:hover{transform:translateY(-5px)}
+.card .icono{font-size:2.2rem;margin-bottom:12px}.card h3{font-size:1.15rem;margin-bottom:7px}.card p{color:#4a5c3a;line-height:1.55}.card .precio{font-weight:800;color:var(--limad);margin-top:14px;font-size:1.1rem}
+.split{display:grid;gap:30px;align-items:center}.split img{width:100%;height:400px;object-fit:cover;border-radius:28px}
+.cita{display:grid;gap:16px}
+footer{background:#22350f;color:#d9ecc0;padding:42px 5vw;text-align:center}footer a{color:#bef264}
+.muestra{font-size:.82rem;opacity:.75;margin-top:14px}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;background:#25d366;color:#fff;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;font-size:1.7rem;text-decoration:none;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s}.reveal.visible{opacity:1;transform:none}
+@media(min-width:880px){nav{display:flex}.hero{grid-template-columns:1.05fr .95fr;align-items:center}.panel{grid-template-columns:1fr 1fr}.grid{grid-template-columns:repeat(3,1fr)}.split{grid-template-columns:1fr 1fr}.cita{grid-template-columns:1fr 1fr}.cita .btn{grid-column:1/-1;justify-self:start}}
+</style></head><body>
+<header><div class="logo">🥑 Vive <span>Ligero</span></div><nav><a href="#imc">Calculadora IMC</a><a href="#planes">Planes</a><a href="#cita">Cita</a></nav><a class="btn" href="#cita">Agendar cita</a></header>
+
+<div class="hero"><div>
+<span class="pill">🌱 Nutrición sin dietas extremas</span>
+<h1>Come rico, <span>vive ligero</span></h1>
+<p>Planes de alimentación con comida dominicana de verdad: arroz, habichuelas y sazón, en las porciones correctas para tu meta.</p>
+<a class="btn" href="#cita">Agendar mi cita</a> <a class="btn borde" href="#imc">Calcular mi IMC</a>
+<div class="datos"><div><b>+850</b><span>pacientes acompañados</span></div><div><b>4.9★</b><span>valoración promedio</span></div><div><b>Presencial</b><span>o por videollamada</span></div></div>
+</div>
+<div class="hero-img"><img src="assets/foto1.jpg" alt="Plato saludable y colorido"><div class="tarjeta-flotante">−6.4 kg promedio<small>en los primeros 3 meses*</small></div></div></div>
+
+<section id="imc"><h2 class="reveal">Calculadora de <span>IMC</span></h2><p class="sub reveal">Mueve los controles y conoce tu índice de masa corporal al instante.</p>
+<div class="panel reveal">
+<div>
+<label>Peso: <span class="valor" id="pesoVal">70 kg</span></label>
+<input type="range" id="peso" min="35" max="180" value="70">
+<label style="margin-top:22px">Estatura: <span class="valor" id="estVal">1.70 m</span></label>
+<input type="range" id="estatura" min="130" max="210" value="170">
+<label style="margin-top:22px">Edad (opcional)</label>
+<input type="number" id="edad" min="10" max="100" placeholder="Ej.: 32">
+</div>
+<div class="resultado">
+<div class="imc" id="imcNum">24.2</div><div class="cat" id="imcCat">Peso saludable 💚</div>
+<div class="barra"><div class="marcador" id="marcador"></div></div>
+<p style="font-size:.85rem;color:#6b7d58">Bajo peso · Saludable · Sobrepeso · Obesidad</p>
+<p class="aviso">⚠️ Resultado <b>orientativo</b>: el IMC no distingue músculo de grasa ni sustituye una consulta profesional. Agenda una evaluación completa para un plan a tu medida.</p>
+</div></div></section>
+
+<section id="planes" style="padding-top:10px"><h2 class="reveal">Planes de <span>acompañamiento</span></h2><p class="sub reveal">Todos incluyen menú semanal con lista de compras del súper.</p>
+<div class="grid">
+<div class="card reveal"><div class="icono">🥗</div><h3>Consulta inicial</h3><p>Evaluación completa, medidas y plan de alimentación de 4 semanas.</p><p class="precio">RD$2,500</p></div>
+<div class="card reveal"><div class="icono">📈</div><h3>Plan 3 meses</h3><p>Consulta inicial + 5 seguimientos quincenales y ajustes del menú.</p><p class="precio">RD$6,900</p></div>
+<div class="card reveal"><div class="icono">💻</div><h3>En línea</h3><p>Todo por videollamada, ideal si vives fuera de Santo Domingo.</p><p class="precio">RD$1,900 / mes</p></div>
+</div></section>
+
+<section class="split"><img class="reveal" src="assets/foto2.jpg" alt="Nutrióloga atendiendo a una paciente">
+<div class="reveal"><h2>Te acompaño <span>paso a paso</span></h2><p class="sub">“Bajé 9 kilos comiendo mi arroz con habichuelas. Nada de pasar hambre: aprendí a comer.” — <b>Rosanna V., paciente</b></p>
+<p class="sub">📍 Av. Abraham Lincoln 502, Santo Domingo<br>🕘 Lun–Vie 9:00 a.m.–6:00 p.m. · Sáb 9:00 a.m.–1:00 p.m.<br>📱 809-555-0166</p></div></section>
+
+<section id="cita" style="padding-top:10px"><h2 class="reveal">Agenda tu <span>cita</span></h2><p class="sub reveal">Completa tus datos y te confirmamos por WhatsApp.</p>
+<div class="panel cita reveal">
+<div><label for="nombre">Tu nombre</label><input id="nombre" placeholder="Ej.: María Pérez"></div>
+<div><label for="meta">Tu meta</label><select id="meta"><option>Bajar de peso</option><option>Subir masa muscular</option><option>Comer más saludable</option><option>Controlar azúcar / presión</option><option>Nutrición deportiva</option></select></div>
+<div><label for="modalidad">Modalidad</label><select id="modalidad"><option>Presencial</option><option>Videollamada</option></select></div>
+<div><label for="horario">Horario preferido</label><select id="horario"><option>Mañana (9 a.m.–12 p.m.)</option><option>Tarde (2–6 p.m.)</option><option>Sábado en la mañana</option></select></div>
+<button class="btn" id="agendar">Agendar por WhatsApp</button>
+</div></section>
+
+<footer><p><b>Vive Ligero Nutrición</b> · Santo Domingo, República Dominicana · <a href="https://wa.me/18095550166" target="_blank" rel="noopener">809-555-0166</a></p>
+<p class="muestra">*Resultados individuales pueden variar. Página de muestra — negocio ficticio</p></footer>
+<a class="wa" href="https://wa.me/18095550166?text=Hola%20Vive%20Ligero" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+<script>
+const peso=document.getElementById('peso'),est=document.getElementById('estatura');
+function calc(){const p=+peso.value,e=+est.value/100,imc=p/(e*e);
+document.getElementById('pesoVal').textContent=p+' kg';
+document.getElementById('estVal').textContent=e.toFixed(2)+' m';
+document.getElementById('imcNum').textContent=imc.toFixed(1);
+const cat=document.getElementById('imcCat');
+cat.textContent=imc<18.5?'Bajo peso 🌾':imc<25?'Peso saludable 💚':imc<30?'Sobrepeso 🌤️':'Obesidad 🌡️';
+const pct=Math.min(97,Math.max(3,(imc-14)/(40-14)*100));
+document.getElementById('marcador').style.left=pct+'%';}
+peso.oninput=calc;est.oninput=calc;calc();
+document.getElementById('agendar').onclick=()=>{
+const nombre=document.getElementById('nombre').value.trim()||'—';
+const edad=document.getElementById('edad').value;
+const msg=`Hola Vive Ligero 🥑 Quiero agendar una cita.\nNombre: ${nombre}\nMeta: ${document.getElementById('meta').value}\nModalidad: ${document.getElementById('modalidad').value}\nHorario: ${document.getElementById('horario').value}\nMi IMC orientativo: ${document.getElementById('imcNum').textContent}${edad?` · Edad: ${edad}`:''}`;
+window.open('https://wa.me/18095550166?text='+encodeURIComponent(msg),'_blank')};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
