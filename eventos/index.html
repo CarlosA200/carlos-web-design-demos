@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jardín de Alma — Bodas y eventos en República Dominicana</title>
+<meta name="description" content="Wedding planner y producción de eventos: bodas, quince años y celebraciones con diseño floral, coordinación completa y paquetes transparentes.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+:root{--marfil:#fbf6ee;--marfil2:#f4ead9;--dorado:#b8912f;--dorado2:#d4af5a;--rosa:#c97b84;--rosa2:#f3d9dc;--tinta:#4a3a32}
+html{scroll-behavior:smooth}
+body{font-family:"Jost",system-ui,sans-serif;color:var(--tinta);background:var(--marfil);line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1140px,92%);margin:auto}
+h1,h2,h3{font-family:"Cormorant Garamond",serif;line-height:1.1;font-weight:600}
+header{position:sticky;top:0;z-index:60;background:rgba(251,246,238,.92);backdrop-filter:blur(10px);border-bottom:1px solid #e9dcc4}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:12px}
+.logo{font-family:"Cormorant Garamond",serif;font-size:1.55rem;font-weight:700;letter-spacing:.02em}
+.logo span{color:var(--dorado);font-style:italic}
+.logo small{display:block;font-family:"Jost",sans-serif;font-size:.62rem;font-weight:600;letter-spacing:.42em;text-transform:uppercase;color:var(--rosa)}
+.nav nav{display:none;gap:30px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem}
+.btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--dorado2),var(--dorado));color:#fff;font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.85rem;padding:15px 30px;border:0;cursor:pointer;border-radius:999px;box-shadow:0 12px 26px rgba(184,145,47,.32);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.linea{background:transparent;color:var(--dorado);box-shadow:inset 0 0 0 1.5px var(--dorado2)}
+.btn.wa{background:linear-gradient(135deg,#2bb673,#128c4b);box-shadow:0 12px 26px rgba(18,140,75,.3)}
+.hero{position:relative;padding:60px 0 76px;overflow:hidden;background:radial-gradient(700px 420px at 85% 0%,var(--rosa2),transparent 60%),radial-gradient(600px 400px at 0% 100%,#f0e2c4,transparent 60%)}
+.hero-grid{display:grid;gap:40px;align-items:center;position:relative}
+.eyebrow{letter-spacing:.42em;text-transform:uppercase;font-size:.75rem;font-weight:600;color:var(--rosa)}
+.hero h1{font-size:clamp(2.7rem,7vw,4.6rem);margin:16px 0}
+.hero h1 em{color:var(--dorado)}
+.hero p{font-size:1.13rem;max-width:32rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.arco{position:relative;max-width:460px;margin:auto;width:100%}
+.arco img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 18px 18px;border:6px solid #fff;box-shadow:0 34px 64px rgba(74,58,50,.24)}
+.arco::before{content:"";position:absolute;inset:-16px;border:1.5px solid var(--dorado2);border-radius:999px 999px 24px 24px;pointer-events:none}
+.arco figcaption{position:absolute;left:50%;transform:translateX(-50%);bottom:-18px;background:#fff;padding:10px 22px;border-radius:999px;box-shadow:0 14px 30px rgba(74,58,50,.16);font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.1rem;white-space:nowrap;color:var(--dorado)}
+section{padding:70px 0}
+.sec-head{text-align:center;max-width:40rem;margin:0 auto 42px}
+.sec-head .eyebrow{display:block;margin-bottom:10px}
+.sec-head h2{font-size:clamp(2.1rem,5vw,3rem)}
+.sec-head h2 em{color:var(--dorado)}
+.divisor{display:flex;align-items:center;gap:14px;justify-content:center;margin-top:16px;color:var(--dorado)}
+.divisor::before,.divisor::after{content:"";height:1px;width:64px;background:linear-gradient(90deg,transparent,var(--dorado2))}
+.divisor::after{background:linear-gradient(90deg,var(--dorado2),transparent)}
+.paquetes{display:grid;gap:22px}
+.paq{background:#fff;border:1px solid #ecdfc8;border-radius:22px;padding:34px 28px;text-align:center;position:relative;display:flex;flex-direction:column}
+.paq.destacado{border:1.5px solid var(--dorado2);box-shadow:0 26px 54px rgba(184,145,47,.2)}
+.paq .cinta{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--rosa);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;padding:7px 18px;border-radius:999px;white-space:nowrap}
+.paq h3{font-size:1.9rem}
+.paq .desde{letter-spacing:.3em;text-transform:uppercase;font-size:.72rem;color:var(--rosa);font-weight:600;margin-top:14px}
+.paq .precio{font-family:"Cormorant Garamond",serif;font-size:2.5rem;font-weight:700;color:var(--dorado)}
+.paq ul{list-style:none;padding:0;margin:18px 0 26px;display:grid;gap:10px;text-align:left}
+.paq li{padding-left:26px;position:relative}
+.paq li::before{content:"❀";position:absolute;left:0;color:var(--dorado2)}
+.paq .btn{margin-top:auto;justify-content:center}
+.cotiza{background:linear-gradient(160deg,#fff,#fbf1e2);border:1px solid #ecdfc8;border-radius:28px;padding:36px 24px}
+.cot-grid{display:grid;gap:32px}
+.field{margin-bottom:22px}
+.field label{display:block;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:var(--dorado);margin-bottom:10px}
+.field input,.field select{width:100%;padding:15px 16px;border:1.5px solid #e3d3b4;border-radius:14px;background:#fff;font:inherit;color:var(--tinta)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:1.5px solid #e3d3b4;background:#fff;color:var(--tinta);padding:11px 18px;border-radius:999px;cursor:pointer;font:inherit;font-weight:500}
+.chip.on{background:var(--rosa);border-color:var(--rosa);color:#fff}
+input[type=range]{width:100%;accent-color:var(--rosa);height:32px;padding:0;border:0}
+.inv-out{font-family:"Cormorant Garamond",serif;font-size:2rem;font-weight:700;color:var(--dorado)}
+.resumen{background:#fff;border:1px solid #ecdfc8;border-radius:22px;padding:28px;align-self:start;text-align:center}
+.resumen h3{font-size:1.7rem;margin-bottom:14px}
+.resumen ul{list-style:none;padding:0;display:grid;gap:9px;text-align:left}
+.resumen li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed #ecdfc8;padding-bottom:8px}
+.resumen .total{margin-top:18px}
+.resumen .total span{letter-spacing:.3em;text-transform:uppercase;font-size:.72rem;color:var(--rosa);font-weight:600}
+.resumen .total strong{display:block;font-family:"Cormorant Garamond",serif;font-size:2.6rem;color:var(--dorado)}
+.resumen .btn{width:100%;justify-content:center;margin-top:16px}
+.nota{font-size:.86rem;color:#8a7668;margin-top:12px}
+.galeria{display:grid;gap:16px}
+.galeria figure{position:relative;border-radius:20px;overflow:hidden}
+.galeria img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.galeria figcaption{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.92);padding:8px 16px;border-radius:999px;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.05rem;color:var(--dorado)}
+.pasos{display:grid;gap:20px;text-align:center}
+.paso .num{width:58px;height:58px;margin:0 auto 14px;border-radius:50%;border:1.5px solid var(--dorado2);display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-size:1.5rem;font-weight:700;color:var(--dorado);background:#fff}
+.paso h3{font-size:1.5rem;margin-bottom:8px}
+footer.pie{background:#3d2f28;color:#d9c8b8;padding:52px 0 30px;text-align:center}
+.pie .logo{color:#fff}
+.pie-grid{display:grid;gap:24px;margin-top:26px}
+.pie h3{color:var(--dorado2);font-size:1.3rem;margin-bottom:8px}
+.muestra{margin-top:32px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);font-size:.85rem;opacity:.85}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+@media(min-width:820px){
+ .nav nav{display:flex}
+ .hero-grid{grid-template-columns:1.05fr .95fr}
+ .paquetes{grid-template-columns:repeat(3,1fr);align-items:stretch}
+ .cotiza{padding:50px}
+ .cot-grid{grid-template-columns:1.15fr .85fr}
+ .galeria{grid-template-columns:repeat(3,1fr)}
+ .galeria figure:nth-child(2) img{aspect-ratio:3/4}
+ .pasos{grid-template-columns:repeat(4,1fr)}
+ .pie-grid{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#">Jardín <span>de Alma</span><small>Bodas · Eventos</small></a>
+<nav><a href="#paquetes">Paquetes</a><a href="#cotizar">Cotizar</a><a href="#galeria">Galería</a></nav>
+<a class="btn" href="#cotizar">Cotizar mi evento</a>
+</div></header>
+
+<div class="hero"><div class="wrap hero-grid">
+<div>
+<span class="eyebrow">Wedding planner · Santo Domingo</span>
+<h1>El día más bonito, <em>diseñado pétalo a pétalo</em></h1>
+<p>Bodas, quince años y celebraciones íntimas con diseño floral, coordinación completa y un equipo que cuida cada detalle para que tú solo disfrutes.</p>
+<div class="hero-cta">
+<a class="btn" href="#cotizar">Estimar mi celebración</a>
+<a class="btn linea" href="https://wa.me/18095550144?text=Hola%20Jard%C3%ADn%20de%20Alma%2C%20quiero%20cotizar%20mi%20evento" target="_blank" rel="noopener">WhatsApp 809-555-0144</a>
+</div>
+</div>
+<figure class="arco">
+<img src="assets/hero.jpg" alt="Mesa de boda marfil y dorada con velas y flores blancas">
+<figcaption>Boda Valentina &amp; Diego · Casa de Campo</figcaption>
+</figure>
+</div></div>
+
+<section id="paquetes"><div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">Paquetes</span><h2>Tres formas de <em>celebrar</em></h2><div class="divisor">❀</div></div>
+<div class="paquetes">
+<article class="paq reveal">
+<h3>Esencial</h3><p class="desde">Desde</p><p class="precio">RD$85,000</p>
+<ul><li>Coordinación el día del evento</li><li>Decoración de mesa principal</li><li>Centros de mesa (hasta 10)</li><li>Arco floral sencillo</li><li>Proveedores recomendados</li></ul>
+<button class="btn linea" data-paq="esencial">Elegir Esencial</button>
+</article>
+<article class="paq destacado reveal">
+<span class="cinta">El favorito</span>
+<h3>Alma</h3><p class="desde">Desde</p><p class="precio">RD$165,000</p>
+<ul><li>Planificación completa (6 meses)</li><li>Diseño floral integral</li><li>Decoración de ceremonia y recepción</li><li>Coordinación de proveedores</li><li>Ensayo y cronograma minuto a minuto</li></ul>
+<button class="btn" data-paq="alma">Elegir Alma</button>
+</article>
+<article class="paq reveal">
+<h3>Gran Jardín</h3><p class="desde">Desde</p><p class="precio">RD$295,000</p>
+<ul><li>Producción total del evento</li><li>Flores importadas y estructuras</li><li>Iluminación y pista de baile</li><li>Equipo de 6 coordinadores</li><li>Experiencia para invitados VIP</li></ul>
+<button class="btn linea" data-paq="gran">Elegir Gran Jardín</button>
+</article>
+</div>
+</div></section>
+
+<section id="cotizar" style="padding-top:0"><div class="wrap">
+<div class="cotiza reveal">
+<div class="sec-head"><span class="eyebrow">Cotizador</span><h2>Estima tu <em>celebración</em></h2><div class="divisor">❀</div></div>
+<div class="cot-grid">
+<div>
+<div class="field"><label>Tipo de evento</label>
+<div class="chips" id="tipoChips">
+<button type="button" class="chip on" data-tipo="Boda" data-mult="1">💍 Boda</button>
+<button type="button" class="chip" data-tipo="Quince años" data-mult="0.8">👑 Quince años</button>
+<button type="button" class="chip" data-tipo="Cumpleaños" data-mult="0.55">🎂 Cumpleaños</button>
+<button type="button" class="chip" data-tipo="Evento corporativo" data-mult="0.9">🥂 Corporativo</button>
+</div></div>
+<div class="field"><label for="paquete">Paquete</label>
+<select id="paquete">
+<option value="85000" data-nombre="Esencial">Esencial — desde RD$85,000</option>
+<option value="165000" data-nombre="Alma" selected>Alma — desde RD$165,000</option>
+<option value="295000" data-nombre="Gran Jardín">Gran Jardín — desde RD$295,000</option>
+</select></div>
+<div class="field"><label for="fecha">Fecha tentativa</label><input type="date" id="fecha"></div>
+<div class="field" style="margin-bottom:0"><label>Invitados · <span class="inv-out" id="invOut">120</span></label>
+<input type="range" id="invitados" min="20" max="500" step="10" value="120" aria-label="Número de invitados">
+<p style="display:flex;justify-content:space-between;color:#8a7668;font-size:.9rem"><span>20 íntimo</span><span>500 gran gala</span></p></div>
+</div>
+<aside class="resumen">
+<h3>Tu estimado</h3>
+<ul id="detalle"></ul>
+<div class="total"><span>Inversión estimada</span><strong id="total">RD$0</strong></div>
+<a class="btn wa" id="waBtn" href="#" target="_blank" rel="noopener">Apartar mi fecha</a>
+<p class="nota">Aparta tu fecha con el 20%. El estimado incluye coordinación y decoración según paquete; catering se cotiza aparte.</p>
+</aside>
+</div>
+</div>
+</div></section>
+
+<section id="galeria" style="padding-top:0"><div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">Galería</span><h2>Momentos que <em>florecieron</em></h2><div class="divisor">❀</div></div>
+<div class="galeria">
+<figure class="reveal"><img src="assets/hero.jpg" alt="Recepción de boda con candelabros dorados"><figcaption>Recepción dorada</figcaption></figure>
+<figure class="reveal"><img src="assets/foto2.jpg" alt="Arco floral de ceremonia al aire libre"><figcaption>Ceremonia en el jardín</figcaption></figure>
+<figure class="reveal"><img src="assets/foto3.jpg" alt="Mesa de cumpleaños rosa y dorada con bizcocho"><figcaption>Quince años rosa</figcaption></figure>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">El camino</span><h2>De la primera llamada <em>al primer baile</em></h2><div class="divisor">❀</div></div>
+<div class="pasos">
+<div class="paso reveal"><span class="num">1</span><h3>Conversamos</h3><p>Escuchamos tu historia, tu fecha y el ambiente que sueñas.</p></div>
+<div class="paso reveal"><span class="num">2</span><h3>Diseñamos</h3><p>Paleta, flores y propuesta visual con presupuesto cerrado.</p></div>
+<div class="paso reveal"><span class="num">3</span><h3>Coordinamos</h3><p>Proveedores, pagos y cronograma: todo en nuestras manos.</p></div>
+<div class="paso reveal"><span class="num">4</span><h3>Celebras</h3><p>El día del evento tú solo llegas, sonríes y bailas.</p></div>
+</div>
+</div></section>
+
+<footer class="pie"><div class="wrap">
+<a class="logo" href="#">Jardín <span>de Alma</span></a>
+<div class="pie-grid">
+<div><h3>Contacto</h3><p>WhatsApp 809-555-0144<br>hola@jardindealma.example</p></div>
+<div><h3>Estudio</h3><p>Zona Colonial, Santo Domingo<br>Con cita previa</p></div>
+<div><h3>Cobertura</h3><p>Santo Domingo · Punta Cana<br>La Romana · Santiago · Jarabacoa</p></div>
+</div>
+<p class="muestra">Página de muestra — negocio ficticio. Precios de ejemplo en pesos dominicanos (RD$).</p>
+</div></footer>
+
+<script>
+const fmt=n=>"RD$"+Math.round(n).toLocaleString("es-DO");
+let tipo="Boda",mult=1;
+const fecha=document.getElementById("fecha");
+const en6meses=new Date(Date.now()+180*864e5);
+fecha.value=en6meses.toISOString().slice(0,10);
+fecha.min=new Date().toISOString().slice(0,10);
+function calc(){
+  const paq=document.getElementById("paquete");
+  const base=+paq.value, nombre=paq.selectedOptions[0].dataset.nombre;
+  const inv=+document.getElementById("invitados").value;
+  document.getElementById("invOut").textContent=inv;
+  const extraInv=Math.max(0,inv-100)*450;
+  const total=(base+extraInv)*mult;
+  document.getElementById("detalle").innerHTML=
+    `<li><span>${tipo} · paquete ${nombre}</span><b>${fmt(base)}</b></li>`+
+    `<li><span>${inv} invitados</span><b>${extraInv?"+"+fmt(extraInv):"Incluidos"}</b></li>`+
+    `<li><span>Fecha tentativa</span><b>${fecha.value||"Por definir"}</b></li>`;
+  document.getElementById("total").textContent=fmt(total);
+  const msg=`Hola Jardín de Alma, quiero cotizar mi ${tipo.toLowerCase()} con el paquete ${nombre}, para unos ${inv} invitados${fecha.value?`, fecha tentativa ${fecha.value}`:""}. El estimador me dio ${fmt(total)}.`;
+  document.getElementById("waBtn").href="https://wa.me/18095550144?text="+encodeURIComponent(msg);
+}
+document.querySelectorAll("#tipoChips .chip").forEach(c=>c.addEventListener("click",()=>{
+  document.querySelectorAll("#tipoChips .chip").forEach(x=>x.classList.remove("on"));
+  c.classList.add("on");tipo=c.dataset.tipo;mult=+c.dataset.mult;calc();
+}));
+document.querySelectorAll("[data-paq]").forEach(b=>b.addEventListener("click",()=>{
+  const mapa={esencial:"85000",alma:"165000",gran:"295000"};
+  document.getElementById("paquete").value=mapa[b.dataset.paq];calc();
+  document.getElementById("cotizar").scrollIntoView({behavior:"smooth"});
+}));
+document.getElementById("paquete").addEventListener("change",calc);
+document.getElementById("invitados").addEventListener("input",calc);
+fecha.addEventListener("change",calc);
+calc();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("in")}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
