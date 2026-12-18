@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TurboRent RD — Alquiler de vehículos en República Dominicana</title>
+<meta name="description" content="Alquila compactos, SUV, pickups y premium con entrega en aeropuerto y hotel. Precio total al instante, sin cargos escondidos.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+:root{--rojo:#e10600;--rojo2:#ff2a1f;--negro:#0b0b0d;--carbon:#16161a;--gris:#8b8b93;--linea:#26262c;--blanco:#fff}
+html{scroll-behavior:smooth}
+body{font-family:"Barlow",system-ui,sans-serif;color:#ececf0;background:var(--negro);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92%);margin:auto}
+h1,h2,h3{font-family:"Oswald",sans-serif;text-transform:uppercase;line-height:1.05}
+header{position:sticky;top:0;z-index:60;background:rgba(11,11,13,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--linea)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:12px}
+.logo{font-family:"Oswald",sans-serif;font-weight:700;font-size:1.5rem;text-transform:uppercase;letter-spacing:.04em}
+.logo span{color:var(--rojo2)}
+.logo i{display:inline-block;width:26px;height:6px;background:var(--rojo);transform:skewX(-24deg);margin-right:9px;vertical-align:middle}
+.nav nav{display:none;gap:28px;font-weight:600;text-transform:uppercase;font-size:.88rem;letter-spacing:.08em}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--rojo);color:#fff;font-family:"Oswald",sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.08em;padding:14px 28px;border:0;cursor:pointer;font-size:.95rem;transform:skewX(-12deg);transition:background .2s}
+.btn>*{transform:skewX(12deg)}
+.btn:hover{background:var(--rojo2)}
+.btn.wa{background:#1fae55}
+.btn.linea{background:transparent;box-shadow:inset 0 0 0 2px #3a3a42}
+.hero{position:relative;overflow:hidden;background:radial-gradient(900px 480px at 78% 20%,rgba(225,6,0,.28),transparent 60%),linear-gradient(180deg,#101014,var(--negro))}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:repeating-linear-gradient(90deg,var(--rojo) 0 46px,transparent 46px 72px)}
+.hero-grid{display:grid;gap:34px;padding:58px 0 72px;align-items:center;position:relative}
+.tag{display:inline-block;color:var(--rojo2);font-weight:800;text-transform:uppercase;letter-spacing:.28em;font-size:.78rem}
+.hero h1{font-size:clamp(2.7rem,8vw,5rem);margin:16px 0 14px}
+.hero h1 span{color:transparent;-webkit-text-stroke:2px var(--rojo2)}
+.hero p{color:#c6c6ce;font-size:1.12rem;max-width:32rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:16px;margin-top:28px}
+.hero-foto img{width:100%;aspect-ratio:16/10;object-fit:cover;clip-path:polygon(0 0,100% 0,100% calc(100% - 40px),calc(100% - 40px) 100%,0 100%)}
+.hero-foto{position:relative}
+.hero-foto figcaption{position:absolute;left:14px;bottom:26px;background:rgba(11,11,13,.85);border-left:4px solid var(--rojo);padding:10px 16px;font-weight:700}
+.hero-foto figcaption small{display:block;color:var(--gris);font-weight:500}
+section{padding:68px 0}
+.sec-head{margin-bottom:34px}
+.sec-head .kicker{color:var(--rojo2);font-weight:800;text-transform:uppercase;letter-spacing:.28em;font-size:.78rem}
+.sec-head h2{font-size:clamp(2rem,5vw,3rem);margin-top:8px}
+.filtros{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.filtro{background:var(--carbon);color:#d8d8de;border:1px solid var(--linea);padding:11px 20px;font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:.08em;cursor:pointer;font-size:.9rem;transform:skewX(-12deg)}
+.filtro.on{background:var(--rojo);color:#fff;border-color:var(--rojo)}
+.flota{display:grid;gap:20px}
+.auto{background:var(--carbon);border:1px solid var(--linea);overflow:hidden;display:flex;flex-direction:column}
+.auto .foto{position:relative}
+.auto .foto img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.auto .silueta{aspect-ratio:16/9;display:grid;place-items:center;background:linear-gradient(140deg,#1d1d22,#101013 60%,rgba(225,6,0,.25))}
+.auto .silueta svg{width:78%;height:auto}
+.auto .tipo{position:absolute;top:12px;left:12px;background:var(--rojo);color:#fff;font-family:"Oswald",sans-serif;text-transform:uppercase;font-size:.75rem;letter-spacing:.14em;padding:5px 12px}
+.auto .cuerpo{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.auto h3{font-size:1.35rem}
+.specs{display:flex;flex-wrap:wrap;gap:8px 16px;color:var(--gris);font-size:.92rem;font-weight:600}
+.auto .pie{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--linea);padding-top:16px}
+.auto .precio b{font-family:"Oswald",sans-serif;font-size:1.45rem;color:#fff}
+.auto .precio small{display:block;color:var(--gris)}
+.auto .elegir{background:transparent;border:2px solid var(--rojo);color:#fff;font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:.08em;padding:10px 18px;cursor:pointer}
+.auto .elegir:hover,.auto.sel .elegir{background:var(--rojo)}
+.auto.sel{border-color:var(--rojo);box-shadow:0 0 0 1px var(--rojo),0 18px 40px rgba(225,6,0,.18)}
+.auto.oculto{display:none}
+.reserva{background:linear-gradient(150deg,#17171c,#0e0e11);border:1px solid var(--linea);padding:32px 22px;position:relative}
+.reserva::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:repeating-linear-gradient(90deg,var(--rojo) 0 46px,transparent 46px 72px)}
+.res-grid{display:grid;gap:30px}
+.field{margin-bottom:20px}
+.field label{display:block;font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:.1em;font-size:.85rem;color:#c6c6ce;margin-bottom:10px}
+.field input,.field select{width:100%;padding:14px;background:#0b0b0d;border:1px solid #33333b;color:#fff;font:inherit;font-weight:600;color-scheme:dark}
+.dos{display:grid;gap:16px}
+.extras{display:grid;gap:10px}
+.extras label{display:flex;gap:10px;align-items:center;background:#101014;border:1px solid var(--linea);padding:13px 15px;cursor:pointer;font-weight:600;text-transform:none;letter-spacing:0;font-family:"Barlow",sans-serif;font-size:.97rem;color:#ececf0;margin:0}
+.extras input{width:20px;height:20px;accent-color:var(--rojo)}
+.extras b{margin-left:auto;color:var(--rojo2);white-space:nowrap}
+.resumen{background:#0b0b0d;border:1px solid var(--linea);padding:26px;align-self:start}
+.resumen h3{margin-bottom:16px}
+.resumen ul{list-style:none;padding:0;display:grid;gap:9px}
+.resumen li{display:flex;justify-content:space-between;gap:12px;color:#c6c6ce}
+.resumen li b{color:#fff}
+.resumen .total{border-top:1px dashed #33333b;margin-top:16px;padding-top:16px;display:flex;justify-content:space-between;align-items:baseline}
+.resumen .total strong{font-family:"Oswald",sans-serif;font-size:2rem;color:var(--rojo2)}
+.resumen .btn{width:100%;justify-content:center;margin-top:18px}
+.nota{font-size:.85rem;color:var(--gris);margin-top:12px;text-align:center}
+.ventajas{display:grid;gap:18px}
+.vent{background:var(--carbon);border:1px solid var(--linea);border-top:4px solid var(--rojo);padding:26px}
+.vent h3{margin-bottom:8px;font-size:1.15rem}
+.vent p{color:#c6c6ce}
+footer.pie{background:#070708;border-top:1px solid var(--linea);color:var(--gris);padding:48px 0 30px}
+.pie-grid{display:grid;gap:26px}
+.pie h3{color:#fff;margin-bottom:10px;font-size:1rem}
+.muestra{margin-top:30px;padding-top:18px;border-top:1px solid var(--linea);font-size:.85rem}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media(min-width:800px){
+ .nav nav{display:flex}
+ .hero-grid{grid-template-columns:1fr 1.1fr}
+ .flota{grid-template-columns:repeat(3,1fr)}
+ .reserva{padding:44px}
+ .res-grid{grid-template-columns:1.15fr .85fr}
+ .dos{grid-template-columns:1fr 1fr}
+ .ventajas{grid-template-columns:repeat(3,1fr)}
+ .pie-grid{grid-template-columns:2fr 1fr 1fr}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#"><i></i>Turbo<span>Rent</span> RD</a>
+<nav><a href="#flota">Flota</a><a href="#reserva">Reserva</a><a href="#ventajas">Ventajas</a></nav>
+<a class="btn" href="#reserva"><span>Reservar</span></a>
+</div></header>
+
+<div class="hero"><div class="wrap hero-grid">
+<div>
+<span class="tag">Entrega en aeropuerto y hotel</span>
+<h1>Maneja RD <span>a tu ritmo</span></h1>
+<p>Flota 2023–2026 con seguro básico incluido, kilometraje ilimitado y precio total desde el primer clic. Sin cargos escondidos al devolver.</p>
+<div class="hero-cta">
+<a class="btn" href="#flota"><span>Ver la flota</span></a>
+<a class="btn linea" href="https://wa.me/18095550143?text=Hola%20TurboRent%2C%20quiero%20alquilar%20un%20veh%C3%ADculo" target="_blank" rel="noopener"><span>WhatsApp 809-555-0143</span></a>
+</div>
+</div>
+<figure class="hero-foto">
+<img src="assets/hero.jpg" alt="Sedán rojo deportivo de la flota TurboRent">
+<figcaption>Premium desde RD$4,900/día<small>Seguro básico y km ilimitados incluidos</small></figcaption>
+</figure>
+</div></div>
+
+<section id="flota"><div class="wrap">
+<div class="sec-head reveal"><p class="kicker">Nuestra flota</p><h2>Elige tu vehículo</h2></div>
+<div class="filtros" id="filtros">
+<button class="filtro on" data-f="todos">Todos</button>
+<button class="filtro" data-f="compacto">Compactos</button>
+<button class="filtro" data-f="suv">SUV</button>
+<button class="filtro" data-f="pickup">Pickups</button>
+<button class="filtro" data-f="premium">Premium</button>
+</div>
+<div class="flota" id="flotaGrid"></div>
+</div></section>
+
+<section id="reserva" style="padding-top:0"><div class="wrap">
+<div class="reserva reveal">
+<div class="sec-head"><p class="kicker">Reserva en línea</p><h2>Precio total, sin sorpresas</h2></div>
+<div class="res-grid">
+<div>
+<div class="field"><label for="vehiculo">Vehículo</label><select id="vehiculo"></select></div>
+<div class="dos">
+<div class="field"><label for="recogida">Fecha de recogida</label><input type="date" id="recogida"></div>
+<div class="field"><label for="devolucion">Fecha de devolución</label><input type="date" id="devolucion"></div>
+</div>
+<div class="field"><label for="lugar">Lugar de entrega</label>
+<select id="lugar">
+<option>Oficina Piantini, Santo Domingo</option>
+<option>Aeropuerto Las Américas (SDQ)</option>
+<option>Aeropuerto de Punta Cana (PUJ)</option>
+<option>Aeropuerto del Cibao (STI)</option>
+<option>Mi hotel u oficina</option>
+</select></div>
+<div class="field" style="margin-bottom:0"><label>Extras</label>
+<div class="extras" id="extras">
+<label><input type="checkbox" value="650" data-nombre="Seguro total sin deducible" data-por="dia"> Seguro total sin deducible <b>+RD$650/día</b></label>
+<label><input type="checkbox" value="350" data-nombre="Conductor adicional" data-por="dia"> Conductor adicional <b>+RD$350/día</b></label>
+<label><input type="checkbox" value="300" data-nombre="Silla de bebé" data-por="dia"> Silla de bebé <b>+RD$300/día</b></label>
+<label><input type="checkbox" value="900" data-nombre="Entrega fuera de oficina" data-por="fijo"> Entrega fuera de oficina <b>+RD$900</b></label>
+</div></div>
+</div>
+<aside class="resumen">
+<h3>Tu reserva</h3>
+<ul id="detalle"></ul>
+<div class="total"><span>Total</span><strong id="total">RD$0</strong></div>
+<a class="btn wa" id="waBtn" href="#" target="_blank" rel="noopener"><span>Confirmar por WhatsApp</span></a>
+<p class="nota">7+ días: 15% de descuento · 30+ días: 30%. Depósito reembolsable según categoría.</p>
+</aside>
+</div>
+</div>
+</div></section>
+
+<section id="ventajas" style="padding-top:0"><div class="wrap">
+<div class="sec-head reveal"><p class="kicker">Por qué TurboRent</p><h2>Alquilar sin letra pequeña</h2></div>
+<div class="ventajas">
+<article class="vent reveal"><h3>Precio cerrado</h3><p>El total que ves es el que pagas: seguro básico, impuestos y kilometraje ilimitado incluidos.</p></article>
+<article class="vent reveal"><h3>Entrega donde estés</h3><p>Aeropuertos SDQ, PUJ y STI, hoteles y oficinas. Te esperamos con el vehículo listo y tanque lleno.</p></article>
+<article class="vent reveal"><h3>Asistencia 24/7</h3><p>Pinchazo, batería o cualquier imprevisto: un mensaje por WhatsApp y resolvemos en carretera.</p></article>
+</div>
+<div class="flota" style="margin-top:20px">
+<figure class="auto reveal"><div class="foto"><img src="assets/foto2.jpg" alt="SUV recorriendo una carretera de montaña"><span class="tipo">Ruta</span></div><div class="cuerpo"><h3>Del aeropuerto a la montaña</h3><p style="color:#c6c6ce">SUV con tracción para Constanza, Jarabacoa y toda la cordillera.</p></div></figure>
+<figure class="auto reveal"><div class="foto"><img src="assets/foto3.jpg" alt="Interior premium con volante de cuero"><span class="tipo">Premium</span></div><div class="cuerpo"><h3>Interior impecable</h3><p style="color:#c6c6ce">Cada vehículo se entrega lavado, aspirado y desinfectado.</p></div></figure>
+<figure class="auto reveal"><div class="foto"><img src="assets/hero.jpg" alt="Sedán rojo listo para entregar"><span class="tipo">Entrega</span></div><div class="cuerpo"><h3>Listo en 15 minutos</h3><p style="color:#c6c6ce">Reserva por WhatsApp y recoge con tu licencia y cédula o pasaporte.</p></div></figure>
+</div>
+</div></section>
+
+<footer class="pie"><div class="wrap">
+<div class="pie-grid">
+<div><h3>TurboRent RD</h3><p>Alquiler de vehículos con entrega en aeropuertos y hoteles de Santo Domingo, Punta Cana y Santiago.</p></div>
+<div><h3>Contacto</h3><p>WhatsApp 809-555-0143<br>reservas@turborent.example<br>Todos los días · 24 horas</p></div>
+<div><h3>Requisitos</h3><p>Licencia vigente · 21+ años<br>Cédula o pasaporte<br>Tarjeta para depósito</p></div>
+</div>
+<p class="muestra">Página de muestra — negocio ficticio. Precios de ejemplo en pesos dominicanos (RD$).</p>
+</div></footer>
+
+<script>
+const fmt=n=>"RD$"+Math.round(n).toLocaleString("es-DO");
+const AUTOS=[
+ {id:"picanto",nombre:"Kia Picanto",tipo:"compacto",tipoTxt:"Compacto",precio:1850,specs:["5 pasajeros","Automático","A/C","Maleta pequeña"],silueta:"#e10600"},
+ {id:"accent",nombre:"Hyundai Accent",tipo:"compacto",tipoTxt:"Compacto",precio:2200,specs:["5 pasajeros","Automático","Cámara trasera","Bluetooth"],silueta:"#e10600"},
+ {id:"tucson",nombre:"Hyundai Tucson",tipo:"suv",tipoTxt:"SUV",precio:3400,specs:["5 pasajeros","Automático","Pantalla 10\"","Maleta grande"],foto:"assets/foto2.jpg"},
+ {id:"rav4",nombre:"Toyota RAV4",tipo:"suv",tipoTxt:"SUV",precio:3900,specs:["5 pasajeros","4x4","Sensores","Apple CarPlay"],silueta:"#9a9aa2"},
+ {id:"hilux",nombre:"Toyota Hilux",tipo:"pickup",tipoTxt:"Pickup",precio:4200,specs:["Doble cabina","4x4 diésel","Cama amplia","Estribos"],silueta:"#e10600"},
+ {id:"mercedes",nombre:"Mercedes-Benz Clase C",tipo:"premium",tipoTxt:"Premium",precio:4900,specs:["5 pasajeros","Cuero","Techo panorámico","Audio premium"],foto:"assets/foto3.jpg"},
+];
+const siluetaSVG=c=>`<svg viewBox="0 0 320 120" aria-hidden="true"><path d="M14 84 L34 58 Q40 50 58 47 L104 42 Q128 18 168 16 L214 16 Q248 18 272 44 L298 52 Q310 56 308 72 L306 84 L282 84 A24 24 0 0 0 234 84 L104 84 A24 24 0 0 0 56 84 Z" fill="${c}" opacity=".9"/><path d="M118 42 Q138 24 168 23 L206 23 Q232 25 250 42 Z" fill="#0b0b0d" opacity=".75"/><circle cx="80" cy="84" r="17" fill="#0b0b0d"/><circle cx="80" cy="84" r="8" fill="#55555e"/><circle cx="258" cy="84" r="17" fill="#0b0b0d"/><circle cx="258" cy="84" r="8" fill="#55555e"/><rect x="14" y="98" width="292" height="4" fill="#e10600"/></svg>`;
+const grid=document.getElementById("flotaGrid");
+grid.innerHTML=AUTOS.map(a=>`
+<article class="auto reveal" data-tipo="${a.tipo}" data-id="${a.id}">
+ <div class="foto">${a.foto?`<img src="${a.foto}" alt="${a.nombre} de alquiler">`:`<div class="silueta">${siluetaSVG(a.silueta)}</div>`}<span class="tipo">${a.tipoTxt}</span></div>
+ <div class="cuerpo"><h3>${a.nombre}</h3>
+ <div class="specs">${a.specs.map(s=>`<span>• ${s}</span>`).join("")}</div>
+ <div class="pie"><p class="precio"><b>${fmt(a.precio)}</b><small>por día, todo incluido</small></p>
+ <button class="elegir" data-elegir="${a.id}">Reservar</button></div></div>
+</article>`).join("");
+const sel=document.getElementById("vehiculo");
+sel.innerHTML=AUTOS.map(a=>`<option value="${a.id}">${a.nombre} — ${fmt(a.precio)}/día</option>`).join("");
+sel.value="tucson";
+const hoy=new Date();const iso=d=>d.toISOString().slice(0,10);
+const rec=document.getElementById("recogida"),dev=document.getElementById("devolucion");
+rec.value=iso(new Date(hoy.getTime()+864e5));dev.value=iso(new Date(hoy.getTime()+4*864e5));
+rec.min=iso(hoy);dev.min=iso(hoy);
+function marcarSel(){
+  document.querySelectorAll(".auto[data-id]").forEach(c=>c.classList.toggle("sel",c.dataset.id===sel.value));
+}
+function calc(){
+  const auto=AUTOS.find(a=>a.id===sel.value);
+  let dias=Math.round((new Date(dev.value)-new Date(rec.value))/864e5);
+  if(!dias||dias<1)dias=1;
+  const subtotal=auto.precio*dias;
+  const descPct=dias>=30?0.30:dias>=7?0.15:0;
+  const descuento=subtotal*descPct;
+  let extrasTotal=0;const extrasSel=[];
+  document.querySelectorAll("#extras input:checked").forEach(c=>{
+    const v=+c.value*(c.dataset.por==="dia"?dias:1);extrasTotal+=v;extrasSel.push(c.dataset.nombre);
+  });
+  const total=subtotal-descuento+extrasTotal;
+  let html=`<li><span>${auto.nombre}</span><b>${fmt(auto.precio)}/día</b></li>
+  <li><span>${dias} día(s) · ${rec.value} → ${dev.value}</span><b>${fmt(subtotal)}</b></li>`;
+  if(descuento)html+=`<li><span>Descuento ${descPct*100}%</span><b>−${fmt(descuento)}</b></li>`;
+  extrasSel.forEach(n=>{html+=`<li><span>${n}</span><b>incluido</b></li>`;});
+  if(extrasTotal)html+=`<li><span>Extras</span><b>+${fmt(extrasTotal)}</b></li>`;
+  document.getElementById("detalle").innerHTML=html;
+  document.getElementById("total").textContent=fmt(total);
+  const lugar=document.getElementById("lugar").value;
+  const msg=`Hola TurboRent, quiero alquilar un ${auto.nombre} del ${rec.value} al ${dev.value} (${dias} día(s)), entrega en ${lugar}${extrasSel.length?`, con extras: ${extrasSel.join(", ")}`:""}. El total en la página es ${fmt(total)}.`;
+  document.getElementById("waBtn").href="https://wa.me/18095550143?text="+encodeURIComponent(msg);
+  marcarSel();
+}
+document.querySelectorAll("#filtros .filtro").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll("#filtros .filtro").forEach(x=>x.classList.remove("on"));
+  b.classList.add("on");
+  document.querySelectorAll(".auto[data-tipo]").forEach(c=>c.classList.toggle("oculto",b.dataset.f!=="todos"&&c.dataset.tipo!==b.dataset.f));
+}));
+document.querySelectorAll("[data-elegir]").forEach(b=>b.addEventListener("click",()=>{
+  sel.value=b.dataset.elegir;calc();
+  document.getElementById("reserva").scrollIntoView({behavior:"smooth"});
+}));
+[sel,rec,dev,document.getElementById("lugar")].forEach(el=>el.addEventListener("change",calc));
+document.querySelectorAll("#extras input").forEach(c=>c.addEventListener("change",calc));
+calc();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("in")}),{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
