@@ -3,200 +3,344 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Carlos Web Design — Demos en vivo</title>
-<meta name="description" content="Páginas web modernas para negocios: demos en vivo de restaurante, barbería, salón, gimnasio, dental, inmobiliaria, café, taller y boutique. Desde US$80.">
+<title>Carlos Web Design — Páginas web para negocios | Demos en vivo</title>
+<meta name="description" content="Páginas web modernas para negocios: menú o catálogo, pedidos y reservas por WhatsApp, diseño pensado primero para el celular. Prueba 9 demos en vivo. Paquetes desde US$80.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#0b0e1a; --bg2:#11162b; --card:#161c36; --line:rgba(255,255,255,.09);
-  --text:#f2f4ff; --muted:#a7aed6; --accent:#7c6cff; --accent2:#2dd4bf;
-}
+:root{--crema:#f7f3ea;--crema2:#efe7d8;--tinta:#131a17;--bosque:#0e2a23;--dorado:#c8a24a;--coral:#e4572e;--gris:#5b665f;--linea:#ddd2bd;--blanco:#fffdf8;--radio:20px;--sombra:0 24px 50px -22px rgba(14,42,35,.35)}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;overflow-x:hidden;line-height:1.55}
-.glow{position:fixed;inset:0;pointer-events:none;z-index:0;background:
-  radial-gradient(560px 380px at 12% -6%,rgba(124,108,255,.34),transparent 65%),
-  radial-gradient(620px 420px at 96% 12%,rgba(45,212,191,.20),transparent 65%),
-  radial-gradient(700px 500px at 50% 115%,rgba(124,108,255,.16),transparent 65%)}
-.wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 20px}
-header{padding:22px 0;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-.logo{font-family:'Sora',sans-serif;font-weight:800;font-size:1.15rem;letter-spacing:-.02em}
-.logo span{color:var(--accent2)}
-.btn{display:inline-block;background:linear-gradient(135deg,var(--accent),#5a4be0);color:#fff;text-decoration:none;
-  padding:12px 22px;border-radius:999px;font-weight:600;font-size:.95rem;box-shadow:0 10px 30px rgba(124,108,255,.35);
-  transition:transform .25s ease,box-shadow .25s ease}
-.btn:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(124,108,255,.45)}
-.btn.ghost{background:transparent;border:1px solid var(--line);box-shadow:none;color:var(--text)}
-.hero{padding:56px 0 34px;text-align:center}
-.kicker{display:inline-block;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--muted);
-  padding:6px 14px;border-radius:999px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
-h1{font-family:'Sora',sans-serif;font-size:clamp(2.3rem,7vw,4.4rem);line-height:1.04;letter-spacing:-.03em;margin:20px auto 16px;max-width:820px}
-h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{color:var(--muted);max-width:640px;margin:0 auto 28px;font-size:1.05rem}
-.hero .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.stats{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:36px}
-.stat{border:1px solid var(--line);background:rgba(255,255,255,.03);border-radius:16px;padding:14px 20px;min-width:140px}
-.stat b{font-family:'Sora',sans-serif;font-size:1.35rem;display:block}
-.stat span{color:var(--muted);font-size:.82rem}
-section{padding:40px 0}
-h2{font-family:'Sora',sans-serif;font-size:clamp(1.5rem,4vw,2.1rem);letter-spacing:-.02em;margin-bottom:8px}
-.sub{color:var(--muted);margin-bottom:26px;max-width:620px}
-.grid{display:grid;grid-template-columns:1fr;gap:18px}
-@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
-@media(min-width:1024px){.grid{grid-template-columns:1fr 1fr 1fr}}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;color:var(--text);
-  display:flex;flex-direction:column;transition:transform .3s ease,border-color .3s ease}
-.card:hover{transform:translateY(-5px);border-color:rgba(255,255,255,.25)}
-.mock{height:168px;position:relative;padding:16px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
-.mock::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(0,0,0,.45))}
-.mock .bar{position:absolute;top:12px;left:14px;display:flex;gap:6px;z-index:2}
-.mock .bar i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.55);display:block}
-.mock .brand{position:relative;z-index:2;font-family:'Sora',sans-serif;font-weight:800;font-size:1.5rem;letter-spacing:-.02em;text-shadow:0 2px 14px rgba(0,0,0,.4)}
-.mock .tag{position:relative;z-index:2;font-size:.85rem;opacity:.92}
-.body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
-.body h3{font-family:'Sora',sans-serif;font-size:1.05rem}
-.body p{color:var(--muted);font-size:.92rem;flex:1}
-.chips{display:flex;gap:8px;flex-wrap:wrap}
-.chip{font-size:.74rem;border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--muted)}
-.go{font-weight:600;color:var(--accent2);font-size:.92rem}
-.m-rest{background:linear-gradient(135deg,#3a1408,#8a3b12 55%,#d97b2f)}
-.m-barb{background:linear-gradient(135deg,#0d0d0f,#2a2118 55%,#b8912f)}
-.m-salon{background:linear-gradient(135deg,#f3e3da,#e5c3bd 55%,#c98a94);color:#4a2c33}
-.m-gym{background:linear-gradient(135deg,#050505,#1c2405 55%,#8fbf0a)}
-.m-dental{background:linear-gradient(135deg,#e6f7f7,#a8e3e0 55%,#1d9db4);color:#083b47}
-.m-inmo{background:linear-gradient(135deg,#101820,#1d2b33 55%,#a98c5a)}
-.m-cafe{background:linear-gradient(135deg,#4a2415,#9a4a26 55%,#e0a458)}
-.m-taller{background:linear-gradient(135deg,#17181a,#33363b 55%,#f2b705);color:#fff}
-.m-bout{background:linear-gradient(135deg,#f5f2ec,#d9d2c4 55%,#111);color:#111}
-.m-bout .brand,.m-salon .brand,.m-dental .brand{text-shadow:none}
-.pricing{display:grid;grid-template-columns:1fr;gap:16px}
-@media(min-width:820px){.pricing{grid-template-columns:repeat(3,1fr)}}
-.price{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
-.price.hot{border-color:var(--accent);background:linear-gradient(180deg,rgba(124,108,255,.16),var(--card))}
-.price .name{color:var(--muted);font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
-.price .amount{font-family:'Sora',sans-serif;font-size:2.2rem;font-weight:800;margin:8px 0}
-.price ul{list-style:none;color:var(--muted);font-size:.93rem;display:grid;gap:8px;margin-top:10px}
-.price li::before{content:"✓ ";color:var(--accent2);font-weight:700}
-.final{text-align:center;padding:56px 0 30px}
-.final p{color:var(--muted);max-width:560px;margin:10px auto 26px}
-footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:.87rem;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-footer a{color:var(--accent2);text-decoration:none}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--crema);color:var(--tinta);line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.08;letter-spacing:-.02em}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+::selection{background:var(--dorado);color:var(--bosque)}
+nav{position:sticky;top:0;z-index:50;background:rgba(247,243,234,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--linea)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0}
+.logo{font-family:'Space Grotesk';font-weight:700;font-size:1.1rem;display:flex;align-items:center;gap:10px}
+.logo .punto{width:34px;height:34px;border-radius:10px;background:var(--bosque);color:var(--dorado);display:grid;place-items:center}
+.logo em{font-style:normal;color:var(--coral)}
+.nav-links{display:none;gap:26px;font-weight:600;font-size:.93rem}
+.nav-links a{opacity:.78;transition:.2s}.nav-links a:hover{opacity:1;color:var(--coral)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--coral);color:#fff;font-weight:700;padding:13px 24px;border-radius:999px;border:2px solid var(--coral);transition:.25s;font-size:.97rem;cursor:pointer}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px -12px rgba(228,87,46,.65)}
+.btn.ghost{background:transparent;color:var(--bosque);border-color:var(--bosque)}
+.btn.ghost:hover{background:var(--bosque);color:var(--crema);box-shadow:none}
+.btn.peq{padding:10px 18px;font-size:.9rem}
+.hero{position:relative;padding:52px 0 30px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(560px 380px at 88% -6%,rgba(200,162,74,.32),transparent 65%),radial-gradient(520px 420px at -12% 30%,rgba(228,87,46,.14),transparent 65%)}
+.hero-grid{position:relative;display:grid;gap:44px;align-items:center}
+.etiqueta{display:inline-flex;align-items:center;gap:8px;background:var(--blanco);border:1px solid var(--linea);border-radius:999px;padding:7px 15px;font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--bosque)}
+.etiqueta .vivo{width:8px;height:8px;border-radius:50%;background:#1faa59;animation:pulso 2s infinite}
+@keyframes pulso{70%{box-shadow:0 0 0 8px rgba(31,170,89,0)}100%{box-shadow:0 0 0 0 rgba(31,170,89,0)}}
+.hero h1{font-size:clamp(2.5rem,8.4vw,4.6rem);font-weight:700;margin:20px 0 18px}
+.hero h1 .sub{color:var(--coral);white-space:nowrap}
+.hero p.lead{font-size:1.13rem;color:var(--gris);max-width:540px}
+.hero p.lead strong{color:var(--tinta)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:13px;margin:28px 0 26px}
+.hero-datos{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:.92rem;font-weight:600;color:var(--bosque)}
+.hero-datos b{color:var(--coral)}
+.foto-marco{position:relative;justify-self:center;width:min(360px,88vw)}
+.foto-marco::before{content:"";position:absolute;inset:18px -14px -14px 18px;background:var(--bosque);border-radius:26px;transform:rotate(2.5deg)}
+.foto-marco img{position:relative;border-radius:26px;aspect-ratio:4/4.6;object-fit:cover;object-position:top;box-shadow:var(--sombra);transform:rotate(-1.6deg);width:100%}
+.foto-sello{position:absolute;z-index:2;left:-10px;bottom:26px;background:var(--blanco);border:1px solid var(--linea);border-radius:16px;padding:12px 16px;box-shadow:var(--sombra);transform:rotate(-2deg)}
+.foto-sello b{font-family:'Space Grotesk';display:block}
+.foto-sello small{color:var(--gris);font-weight:600}
+.foto-precio{position:absolute;z-index:2;right:-4px;top:22px;background:var(--dorado);color:var(--bosque);font-family:'Space Grotesk';font-weight:700;border-radius:999px;padding:9px 17px;transform:rotate(3deg);box-shadow:var(--sombra)}
+.cinta{background:var(--bosque);color:var(--crema);overflow:hidden;padding:15px 0;margin-top:44px;transform:rotate(-.6deg) scale(1.02)}
+.cinta-in{display:flex;width:max-content;animation:desliza 26s linear infinite;font-family:'Space Grotesk';font-weight:600;letter-spacing:.05em;text-transform:uppercase;font-size:.92rem;white-space:nowrap}
+.cinta-in span{display:flex;align-items:center;gap:44px;padding-right:44px}
+.cinta-in i{color:var(--dorado);font-style:normal}
+@keyframes desliza{to{transform:translateX(-50%)}}
+section{padding:74px 0 10px}
+.sec-cab{max-width:680px;margin-bottom:36px}
+.sec-cab .kicker{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:var(--coral)}
+.sec-cab h2{font-size:clamp(1.9rem,5.6vw,2.9rem);margin:10px 0 12px}
+.sec-cab p{color:var(--gris);font-size:1.05rem}
+.filtros{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.filtro{background:var(--blanco);border:1.5px solid var(--linea);border-radius:999px;padding:9px 19px;font-weight:700;font-size:.92rem;cursor:pointer;transition:.2s;font-family:'Inter'}
+.filtro:hover{border-color:var(--bosque)}
+.filtro.activo{background:var(--bosque);color:var(--crema);border-color:var(--bosque)}
+.demos{display:grid;gap:26px}
+.demo{background:var(--blanco);border:1px solid var(--linea);border-radius:var(--radio);overflow:hidden;transition:.3s;display:flex;flex-direction:column}
+.demo:hover{transform:translateY(-6px);box-shadow:var(--sombra);border-color:var(--dorado)}
+.demo.oculta{display:none}
+.demo-foto{position:relative;background:var(--crema2);padding:22px 22px 0;display:grid;place-items:center;overflow:hidden}
+.demo-foto::before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:var(--tono,#e8dfca);opacity:.55;top:-90px;right:-70px}
+.telefono{position:relative;width:172px;border:7px solid #1b1f1d;border-bottom:none;border-radius:26px 26px 0 0;overflow:hidden;box-shadow:0 18px 34px -16px rgba(0,0,0,.45);transition:.35s}
+.demo:hover .telefono{transform:translateY(-5px) rotate(-1deg)}
+.telefono img{aspect-ratio:390/560;object-fit:cover;object-position:top;width:100%}
+.demo-cuerpo{padding:22px 24px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.demo-meta{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.nicho{font-size:.76rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--coral)}
+.muestra{font-size:.72rem;font-weight:700;background:var(--crema2);color:var(--gris);border-radius:999px;padding:3px 10px}
+.demo h3{font-size:1.42rem}
+.demo p{color:var(--gris);font-size:.96rem;flex:1}
+.demo-tags{display:flex;flex-wrap:wrap;gap:7px;margin:4px 0 8px}
+.demo-tags span{font-size:.78rem;font-weight:700;background:var(--crema);border:1px solid var(--linea);border-radius:999px;padding:4px 11px;color:var(--bosque)}
+.probar{display:inline-flex;align-items:center;gap:10px;font-weight:800;color:var(--bosque);font-family:'Space Grotesk'}
+.probar .flecha{width:30px;height:30px;border-radius:50%;background:var(--coral);color:#fff;display:grid;place-items:center;transition:.25s}
+.demo:hover .probar .flecha{transform:translateX(5px)}
+.servicios{display:grid;gap:18px}
+.servicio{background:var(--bosque);color:var(--crema);border-radius:var(--radio);padding:28px 26px;position:relative;overflow:hidden}
+.servicio::after{content:attr(data-n);position:absolute;right:14px;top:0;font-family:'Space Grotesk';font-size:4.4rem;font-weight:700;color:rgba(200,162,74,.16)}
+.servicio h3{font-size:1.28rem;margin-bottom:9px;color:#fff}
+.servicio p{color:#c9d4cd;font-size:.97rem;max-width:92%}
+.servicio .icono{font-size:1.65rem;margin-bottom:14px;display:block}
+.pasos{display:grid}
+.paso{display:grid;grid-template-columns:56px 1fr;gap:18px;padding:24px 0;border-bottom:1px dashed var(--linea)}
+.paso .num{width:52px;height:52px;border-radius:50%;border:2px solid var(--bosque);display:grid;place-items:center;font-family:'Space Grotesk';font-weight:700;font-size:1.15rem;background:var(--blanco)}
+.paso h3{font-size:1.18rem;margin-bottom:5px}
+.paso p{color:var(--gris);font-size:.97rem}
+.paquetes{display:grid;gap:22px}
+.paquete{background:var(--blanco);border:1.5px solid var(--linea);border-radius:24px;padding:30px 28px;display:flex;flex-direction:column;position:relative}
+.paquete.destacado{background:var(--bosque);color:var(--crema);border-color:var(--bosque);box-shadow:var(--sombra)}
+.paquete .sello{position:absolute;top:-14px;left:50%;transform:translateX(-50%) rotate(-2deg);background:var(--dorado);color:var(--bosque);font-weight:800;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:6px 16px;white-space:nowrap}
+.precio{font-family:'Space Grotesk';font-size:2.7rem;font-weight:700;margin:12px 0 2px}
+.precio small{font-size:.95rem;font-weight:600;color:var(--gris)}
+.paquete.destacado .precio small{color:#b9c8bf}
+.paquete .para{color:var(--gris);font-size:.95rem;margin-bottom:18px}
+.paquete.destacado .para{color:#c9d4cd}
+.paquete ul{list-style:none;display:grid;gap:11px;margin-bottom:26px;flex:1}
+.paquete li{display:flex;gap:10px;font-size:.96rem}
+.paquete li::before{content:"✓";font-weight:800;color:var(--coral)}
+.paquete .btn{justify-content:center}
+.nota-precios{color:var(--gris);font-size:.9rem;margin-top:18px;text-align:center}
+.conoceme{background:var(--crema2);border-radius:28px;padding:38px 28px;display:grid;gap:30px;align-items:center}
+.conoceme img{border-radius:20px;aspect-ratio:1/1;object-fit:cover;object-position:top;width:min(300px,80vw);justify-self:center;box-shadow:var(--sombra)}
+.conoceme h2{font-size:clamp(1.8rem,5vw,2.5rem);margin-bottom:14px}
+.conoceme p{color:var(--gris);margin-bottom:14px}
+.conoceme p strong{color:var(--tinta)}
+.idiomas{display:flex;gap:10px;flex-wrap:wrap}
+.idiomas span{background:var(--blanco);border:1px solid var(--linea);border-radius:999px;padding:7px 15px;font-weight:700;font-size:.88rem}
+.faq{display:grid;gap:12px;max-width:820px}
+details{background:var(--blanco);border:1px solid var(--linea);border-radius:16px;padding:19px 22px}
+summary{font-family:'Space Grotesk';font-weight:600;font-size:1.05rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--coral);font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--gris);margin-top:11px;font-size:.97rem}
+.cierre{margin:80px 0 0;background:var(--bosque);color:var(--crema);border-radius:32px 32px 0 0;padding:70px 0 54px;position:relative;overflow:hidden}
+.cierre::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 340px at 85% 0%,rgba(200,162,74,.35),transparent 65%)}
+.cierre .wrap{position:relative;text-align:center}
+.cierre h2{font-size:clamp(2.1rem,6.4vw,3.6rem);color:#fff;max-width:760px;margin:0 auto 16px}
+.cierre h2 em{font-style:normal;color:var(--dorado)}
+.cierre p{color:#c9d4cd;max-width:560px;margin:0 auto 32px;font-size:1.06rem}
+.cierre-cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.btn.claro{background:var(--crema);color:var(--bosque);border-color:var(--crema)}
+footer{background:var(--bosque);color:#93a89c;padding:0 0 34px;font-size:.88rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between;border-top:1px solid rgba(247,243,234,.14);padding-top:24px}
+.revelar{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.revelar.visible{opacity:1;transform:none}
+@media(min-width:760px){
+.nav-links{display:flex}.hero{padding:76px 0 44px}.hero-grid{grid-template-columns:1.15fr .85fr}
+.demos{grid-template-columns:repeat(2,1fr)}.servicios{grid-template-columns:repeat(2,1fr)}
+.paquetes{grid-template-columns:repeat(3,1fr)}.paquete.destacado{transform:translateY(-14px)}
+.conoceme{grid-template-columns:.8fr 1.2fr;padding:52px}.pasos{grid-template-columns:repeat(2,1fr);column-gap:44px}
+}
+@media(min-width:1080px){.demos{grid-template-columns:repeat(3,1fr)}.servicios{grid-template-columns:repeat(4,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.revelar{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div class="glow"></div>
-<div class="wrap">
-  <header>
-    <div class="logo">Carlos <span>Web Design</span></div>
-    <a class="btn ghost" href="https://www.fiverr.com/carlos_lax" target="_blank" rel="noopener">Ver en Fiverr</a>
-  </header>
+<nav><div class="wrap nav-in">
+<a class="logo" href="#"><span class="punto">C</span>Carlos <em>Web Design</em></a>
+<div class="nav-links"><a href="#demos">Demos en vivo</a><a href="#servicios">Servicios</a><a href="#proceso">Proceso</a><a href="#paquetes">Paquetes</a><a href="#faq">Preguntas</a></div>
+<a class="btn peq" href="https://www.fiverr.com/carlos_lax" target="_blank" rel="noopener">Pedir mi página</a>
+</div></nav>
 
-  <div class="hero">
-    <span class="kicker">Demos en vivo · Tócalas y pruébalas</span>
-    <h1>Páginas web que trabajan por tu negocio, <em>desde el celular</em></h1>
-    <p>Menú o catálogo con fotos y precios, pedidos y reservas que llegan listos por WhatsApp. Cada demo de abajo es una página real funcionando: entra, navega y prueba el pedido o la reserva.</p>
-    <div class="cta">
-      <a class="btn" href="#demos">Ver las demos</a>
-      <a class="btn ghost" href="#precios">Paquetes desde US$80</a>
-    </div>
-    <div class="stats">
-      <div class="stat"><b>9</b><span>demos en vivo</span></div>
-      <div class="stat"><b>100%</b><span>pensadas para el celular</span></div>
-      <div class="stat"><b>3–7 días</b><span>entrega típica</span></div>
-      <div class="stat"><b>ES / EN</b><span>atención en español e inglés</span></div>
-    </div>
-  </div>
-
-  <section id="demos">
-    <h2>Elige tu tipo de negocio</h2>
-    <p class="sub">Ninguna demo se parece a otra: cada negocio tiene su identidad, sus colores y su forma de recibir pedidos o reservas.</p>
-    <div class="grid">
-      <a class="card reveal" href="https://carlosa200.github.io/la-brasa-criolla-demo/">
-        <div class="mock m-rest"><div class="bar"><i></i><i></i><i></i></div><div class="brand">La Brasa Criolla</div><div class="tag">Cocina dominicana · Santo Domingo</div></div>
-        <div class="body"><h3>Restaurante</h3><p>Menú con filtros, carrito y pedido que llega listo por WhatsApp. Reservas, horario y ubicación.</p>
-        <div class="chips"><span class="chip">Menú</span><span class="chip">Carrito</span><span class="chip">Reservas</span></div><span class="go">Abrir demo →</span></div>
-      </a>
-      <a class="card reveal" href="barberia/">
-        <div class="mock m-barb"><div class="bar"><i></i><i></i><i></i></div><div class="brand">Navaja &amp; Honor</div><div class="tag">Barbería · Reservas en línea</div></div>
-        <div class="body"><h3>Barbería</h3><p>El cliente elige barbero, servicio, día y hora. La cita llega armada por WhatsApp.</p>
-        <div class="chips"><span class="chip">Barberos</span><span class="chip">Horarios</span><span class="chip">Citas</span></div><span class="go">Abrir demo →</span></div>
-      </a>
-      <a class="card reveal" href="salon-spa/">
-        <div class="mock m-salon"><div class="bar"><i></i><i></i><i></i></div><div class="brand">Lumière Studio</div><div class="tag">Salón &amp; spa</div></div>
-        <div class="body"><h3>Salón y spa</h3><p>Servicios con filtros por categoría, precios y duración, reserva directa por WhatsApp.</p>
-        <div class="chips"><span class="chip">Cabello</span><span class="chip">Uñas</span><span class="chip">Facial</span></div><span class="go">Abrir demo →</span></div>
-      </a>
-      <a class="card reveal" href="gimnasio/">
-        <div class="mock m-gym"><div class="bar"><i></i><i></i><i></i></div><div class="brand">FORJA</div><div class="tag">Gimnasio · Entrena fuerte</div></div>
-        <div class="body"><h3>Gimnasio</h3><p>Horario de clases por día y calculadora de membresía con descuentos por meses.</p>
-        <div class="chips"><span class="chip">Clases</span><span class="chip">Planes</span><span class="chip">Calculadora</span></div><span class="go">Abrir demo →</span></div>
-      </a>
-      <a class="card reveal" href="dental/">
-        <div class="mock m-dental"><div class="bar"><i></i><i></i><i></i></div><div class="brand">Clínica Sonríe</div><div class="tag">Odontología</div></div>
-        <div class="body"><h3>Clínica dental</h3><p>El paciente dice su motivo, la página recomienda el servicio y arma la cita.</p>
-        <div class="chips"><span class="chip">Citas</span><span class="chip">Servicios</span><span class="chip">Precios</span></div><span class="go">Abrir demo →</span></div>
-      </a>
-      <a class="card reveal" href="inmobiliaria/">
-        <div class="mock m-inmo"><div class="bar"><i></i><i></i><i></i></div><div class="brand">Altura Propiedades</div><div class="tag">Inmobiliaria</div></div>
-        <div class="body"><h3>Inmobiliaria</h3><p>Catálogo con filtros por tipo, precio y habitaciones, más calculadora de cuota hipotecaria.</p>
-        <div class="chips"><span class="chip">Filtros</span><span class="chip">Cuota</span><span class="chip">WhatsApp</span></div><span class="go">Abrir demo →</span></div>
-      </a>
-      <a class="card reveal" href="cafe/">
-        <div class="mock m-cafe"><div class="bar"><i></i><i></i><i></i></div><div class="brand">Miga &amp; Café</div><div class="tag">Cafetería y panadería</div></div>
-        <div class="body"><h3>Café</h3><p>Menú con carrito tipo ticket, hora de recogida y pedido listo por WhatsApp.</p>
-        <div class="chips"><span class="chip">Menú</span><span class="chip">Recogida</span><span class="chip">Pedido</span></div><span class="go">Abrir demo →</span></div>
-      </a>
-      <a class="card reveal" href="taller/">
-        <div class="mock m-taller"><div class="bar"><i></i><i></i><i></i></div><div class="brand">Taller Torque</div><div class="tag">Mecánica automotriz</div></div>
-        <div class="body"><h3>Taller mecánico</h3><p>Estimador de servicios según el vehículo: rango de precio y cita por WhatsApp.</p>
-        <div class="chips"><span class="chip">Estimador</span><span class="chip">Precios</span><span class="chip">Citas</span></div><span class="go">Abrir demo →</span></div>
-      </a>
-      <a class="card reveal" href="boutique/">
-        <div class="mock m-bout"><div class="bar"><i></i><i></i><i></i></div><div class="brand">VÉRTICE</div><div class="tag">Boutique de moda</div></div>
-        <div class="body"><h3>Boutique</h3><p>Catálogo editorial con tallas, carrito y pedido por WhatsApp.</p>
-        <div class="chips"><span class="chip">Catálogo</span><span class="chip">Tallas</span><span class="chip">Carrito</span></div><span class="go">Abrir demo →</span></div>
-      </a>
-    </div>
-  </section>
-
-  <section id="precios">
-    <h2>Paquetes con precio cerrado</h2>
-    <p class="sub">Sin tarifas por hora. Eliges el paquete, me pasas los datos de tu negocio y recibes tu página funcionando.</p>
-    <div class="pricing">
-      <div class="price reveal">
-        <div class="name">Starter</div><div class="amount">US$80</div>
-        <ul><li>1 página pensada para el celular</li><li>Servicios o productos con fotos y precios</li><li>Horario, ubicación y botón de WhatsApp</li><li>Entrega en 3 días · 2 revisiones</li></ul>
-      </div>
-      <div class="price hot reveal">
-        <div class="name">Completo</div><div class="amount">US$120</div>
-        <ul><li>Catálogo o menú por categorías</li><li>Carrito o reservas por WhatsApp</li><li>Animaciones y efectos modernos</li><li>Entrega en 5 días · 3 revisiones</li></ul>
-      </div>
-      <div class="price reveal">
-        <div class="name">Premium</div><div class="amount">US$220</div>
-        <ul><li>Hasta 5 páginas o secciones</li><li>Código QR listo para imprimir</li><li>SEO básico y ayuda con Google</li><li>Entrega en 7 días · 5 revisiones</li></ul>
-      </div>
-    </div>
-  </section>
-
-  <div class="final">
-    <h2>¿Quieres una así para tu negocio?</h2>
-    <p>Escríbeme y te enseño la muestra funcionando en tu propio celular. Dominio y hosting quedan a tu nombre.</p>
-    <a class="btn" href="https://www.fiverr.com/carlos_lax" target="_blank" rel="noopener">Pedir mi página en Fiverr</a>
-  </div>
-
-  <footer>
-    <span>Carlos Web Design · República Dominicana y online</span>
-    <span><a href="https://www.fiverr.com/carlos_lax" target="_blank" rel="noopener">fiverr.com/carlos_lax</a></span>
-    <span>Páginas de muestra — negocios ficticios</span>
-  </footer>
+<header class="hero"><div class="wrap hero-grid">
+<div>
+<span class="etiqueta"><span class="vivo"></span> Demos en vivo · Pruébalas tú mismo</span>
+<h1>Tu negocio, vendiendo desde el <span class="sub">celular</span> de tus clientes.</h1>
+<p class="lead">Hago <strong>páginas web para todo tipo de negocio</strong>: menú o catálogo con fotos y precios, y los <strong>pedidos y reservas llegando listos por WhatsApp</strong>. Diseño moderno, pensado primero para el celular y completo también en computadora.</p>
+<div class="hero-cta">
+<a class="btn" href="#demos">Ver las 9 demos ↓</a>
+<a class="btn ghost" href="https://www.fiverr.com/carlos_lax" target="_blank" rel="noopener">Contratar en Fiverr</a>
 </div>
+<div class="hero-datos"><span><b>US$80</b> paquetes desde</span><span><b>3–7 días</b> de entrega</span><span><b>ES / EN</b> atención en dos idiomas</span></div>
+</div>
+<div class="foto-marco">
+<span class="foto-precio">Desde US$80</span>
+<img src="assets/carlos.jpg" alt="Carlos, creador de Carlos Web Design">
+<div class="foto-sello"><b>Carlos Web Design</b><small>República Dominicana · Online</small></div>
+</div>
+</div>
+<div class="cinta" aria-hidden="true"><div class="cinta-in" id="cinta"></div></div>
+</header>
+
+<section id="demos"><div class="wrap">
+<div class="sec-cab revelar">
+<span class="kicker">Portafolio · Demos en vivo</span>
+<h2>No te lo cuento. Entra y pruébalas.</h2>
+<p>Cada tarjeta es una página real funcionando, con su propio diseño según el negocio. Ábrela en tu celular, toca los botones y mira cómo el pedido o la reserva se arma solo. Son negocios de muestra: el tuyo llevaría tu nombre, tus fotos y tus precios.</p>
+</div>
+<div class="filtros" role="group" aria-label="Filtrar demos">
+<button class="filtro activo" data-f="todos">Todas (9)</button>
+<button class="filtro" data-f="reservas">Reservas y citas</button>
+<button class="filtro" data-f="pedidos">Pedidos por WhatsApp</button>
+<button class="filtro" data-f="catalogos">Catálogos y calculadoras</button>
+</div>
+<div class="demos" id="rejilla"></div>
+</div></section>
+
+<section id="servicios"><div class="wrap">
+<div class="sec-cab revelar">
+<span class="kicker">Qué incluye tu página</span>
+<h2>Todo lo que tu cliente necesita, en un solo enlace.</h2>
+<p>Sin aplicaciones que descargar y sin vueltas: tu cliente abre el enlace, ve tu oferta y te escribe con todo listo.</p>
+</div>
+<div class="servicios">
+<article class="servicio revelar" data-n="01"><span class="icono">📱</span><h3>Pensada para el celular</h3><p>La mayoría de tus clientes te busca desde el teléfono. Tu página se diseña primero para esa pantalla y se ve completa también en computadora.</p></article>
+<article class="servicio revelar" data-n="02"><span class="icono">💬</span><h3>Pedidos y reservas por WhatsApp</h3><p>El cliente elige productos o servicios, arma su pedido o su cita, y te llega el mensaje listo a tu WhatsApp. Sin llamadas perdidas ni mensajes sueltos.</p></article>
+<article class="servicio revelar" data-n="03"><span class="icono">🖼️</span><h3>Menú o catálogo con precios</h3><p>Tus platos, servicios o productos con fotos y precios claros, organizados por categorías para que el cliente decida rápido.</p></article>
+<article class="servicio revelar" data-n="04"><span class="icono">✨</span><h3>Diseño moderno que se nota</h3><p>Efectos y animaciones con criterio, identidad propia para tu negocio. Nada de plantillas iguales a las de la competencia.</p></article>
+</div>
+</div></section>
+
+<section id="proceso"><div class="wrap">
+<div class="sec-cab revelar">
+<span class="kicker">Proceso de trabajo</span>
+<h2>De tu idea a tu página en línea, en 4 pasos.</h2>
+</div>
+<div class="pasos">
+<div class="paso revelar"><span class="num">1</span><div><h3>Me cuentas tu negocio</h3><p>Me pasas tu nombre o logo, tus servicios o productos con precios, fotos, WhatsApp, dirección y horario. Si te falta algo, te guío.</p></div></div>
+<div class="paso revelar"><span class="num">2</span><div><h3>Construyo tu página</h3><p>Diseño y armo tu página con tu identidad, tu menú o catálogo y el botón de pedidos o reservas por WhatsApp.</p></div></div>
+<div class="paso revelar"><span class="num">3</span><div><h3>La revisas y ajustamos</h3><p>Te enseño la vista previa funcionando en tu celular y hacemos las revisiones incluidas en tu paquete hasta que te guste.</p></div></div>
+<div class="paso revelar"><span class="num">4</span><div><h3>Queda en línea, a tu nombre</h3><p>Tu página funcionando en tu enlace, con los archivos en ZIP y una guía corta. El dominio y el hosting quedan a tu nombre, como debe ser.</p></div></div>
+</div>
+</div></section>
+
+<section id="paquetes"><div class="wrap">
+<div class="sec-cab revelar">
+<span class="kicker">Paquetes con precio cerrado</span>
+<h2>Sin sorpresas: eliges, pagas y recibes.</h2>
+<p>Tres niveles según lo que tu negocio necesita hoy. Puedes empezar con el básico y crecer después.</p>
+</div>
+<div class="paquetes">
+<article class="paquete revelar">
+<h3>Starter</h3><div class="precio">US$80</div>
+<p class="para">Para empezar a recibir clientes desde tu enlace.</p>
+<ul><li>Página de 1 sección, pensada para el celular</li><li>Servicios o productos con fotos y precios</li><li>Horario, ubicación y contacto</li><li>Botón de WhatsApp y llamada</li><li>Entrega en 3 días · 2 revisiones</li></ul>
+<a class="btn ghost" href="https://www.fiverr.com/carlos_lax" target="_blank" rel="noopener">Quiero el Starter</a>
+</article>
+<article class="paquete destacado revelar">
+<span class="sello">El más completo</span>
+<h3>Complete</h3><div class="precio">US$120 <small>/ recomendado</small></div>
+<p class="para">La experiencia completa de pedido o reserva.</p>
+<ul><li>Todo lo del Starter</li><li>Menú o catálogo por categorías</li><li>Carrito o formulario: pedidos y reservas por WhatsApp</li><li>Animaciones y efectos modernos</li><li>Ofertas o servicios destacados</li><li>Entrega en 5 días · 3 revisiones</li></ul>
+<a class="btn" href="https://www.fiverr.com/carlos_lax" target="_blank" rel="noopener">Quiero el Complete</a>
+</article>
+<article class="paquete revelar">
+<h3>Premium</h3><div class="precio">US$220</div>
+<p class="para">Para negocios que quieren presencia total.</p>
+<ul><li>Todo lo del Complete</li><li>Hasta 5 páginas o secciones</li><li>Código QR listo para imprimir</li><li>SEO básico para aparecer en Google</li><li>Ayuda con tu perfil de Google</li><li>Entrega en 7 días · 5 revisiones</li></ul>
+<a class="btn ghost" href="https://www.fiverr.com/carlos_lax" target="_blank" rel="noopener">Quiero el Premium</a>
+</article>
+</div>
+<p class="nota-precios">El dominio y el hosting los pagas tú y quedan a tu nombre; te guío para conectarlos. Soporte por errores durante 14 días después de la entrega.</p>
+</div></section>
+
+<section id="conoceme"><div class="wrap">
+<div class="conoceme revelar">
+<img src="assets/carlos.jpg" alt="Carlos, de Carlos Web Design">
+<div>
+<span class="kicker" style="font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:var(--coral)">Conóceme</span>
+<h2>Hola, soy Carlos.</h2>
+<p>Llevo <strong>más de 3 años trabajando en lo digital</strong>: contenido, páginas y tienda online. Sé lo que un negocio necesita para vender desde el celular, porque es el mundo en el que trabajo todos los días.</p>
+<p>Mi compromiso es simple: <strong>precio cerrado, entrega en pocos días y una página que se vea profesional</strong> desde el primer toque. Las demos de arriba son mi carta de presentación: pruébalas y juzga tú mismo.</p>
+<div class="idiomas"><span>🇩🇴 Español nativo</span><span>🇺🇸 English conversational</span><span>📍 República Dominicana · Online</span></div>
+</div>
+</div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<div class="sec-cab revelar">
+<span class="kicker">Preguntas frecuentes</span>
+<h2>Lo que todo negocio pregunta antes de empezar.</h2>
+</div>
+<div class="faq">
+<details class="revelar"><summary>¿Qué necesito darte para empezar?</summary><p>El nombre de tu negocio y logo si tienes, tus servicios o productos con precios, algunas fotos, tu número de WhatsApp, dirección y horario. Con eso arranco; si te falta material, te digo qué conseguir.</p></details>
+<details class="revelar"><summary>¿El dominio y el hosting están incluidos?</summary><p>No, y es a propósito: el dominio (tu dirección web) y el hosting se pagan a tu nombre para que la página sea 100% tuya y nadie te la pueda quitar. Te guío paso a paso para contratarlos y conectarlos, o te entrego los archivos listos para subir.</p></details>
+<details class="revelar"><summary>¿Cómo recibo los pedidos o las reservas?</summary><p>Directo en tu WhatsApp. El cliente arma su pedido o su cita en la página y al tocar el botón te llega el mensaje completo y ordenado: qué quiere, cuánto es y a qué hora. Tú solo confirmas.</p></details>
+<details class="revelar"><summary>¿Puedo cobrar en línea con tarjeta?</summary><p>Los paquetes incluyen pedidos y reservas por WhatsApp, donde el pago se acuerda directo contigo. Si necesitas cobro completo en línea, lo cotizamos como oferta personalizada según tu caso.</p></details>
+<details class="revelar"><summary>¿Y si después quiero cambiar precios o fotos?</summary><p>La entrega incluye una guía corta y 14 días de soporte por errores. Cambios nuevos o mantenimiento continuo se acuerdan aparte, sin compromiso mensual obligatorio.</p></details>
+</div>
+</div></section>
+
+<div class="cierre"><div class="wrap">
+<h2>Tu competencia ya tiene enlace. <em>El tuyo puede estar listo esta semana.</em></h2>
+<p>Prueba las demos, elige tu paquete y escríbeme. En pocos días tu negocio recibe pedidos y reservas desde su propia página.</p>
+<div class="cierre-cta">
+<a class="btn" href="https://www.fiverr.com/carlos_lax" target="_blank" rel="noopener">Pedir mi página en Fiverr</a>
+<a class="btn claro" href="https://www.facebook.com/profile.php?id=61597700582905" target="_blank" rel="noopener">Ver Carlos Web Design en Facebook</a>
+</div>
+</div></div>
+<footer><div class="wrap">
+<span>© Carlos Web Design · Páginas web para negocios</span>
+<span>Las demos son negocios de muestra creados para enseñar el trabajo.</span>
+</div></footer>
+
 <script>
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const DEMOS=[
+ {slug:'restaurante',nombre:'La Brasa Criolla',nicho:'Restaurante',cat:'pedidos',tono:'#e8c9a8',
+  desc:'Menú con filtros por categoría, carrito que arma el pedido completo y reservas de mesa. Todo llega listo por WhatsApp.',
+  tags:['Menú con filtros','Carrito','Reservas'],url:'https://carlosa200.github.io/la-brasa-criolla-demo/'},
+ {slug:'barberia',nombre:'Navaja & Honor',nicho:'Barbería',cat:'reservas',tono:'#d9c48f',
+  desc:'Reserva paso a paso: el cliente elige barbero, servicio, día y hora, ve el total y confirma por WhatsApp.',
+  tags:['Reserva por barbero','Horarios en vivo','Precios claros'],url:'barberia/'},
+ {slug:'salon-spa',nombre:'Lumière Studio',nicho:'Salón & Spa',cat:'reservas',tono:'#e9cdd2',
+  desc:'Servicios de cabello, uñas, facial y masaje con filtros por categoría y reserva directa por WhatsApp.',
+  tags:['Filtros por servicio','Reserva de cita','Diseño elegante'],url:'salon-spa/'},
+ {slug:'gimnasio',nombre:'FORJA',nicho:'Gimnasio',cat:'catalogos',tono:'#cfe08a',
+  desc:'Horario de clases por día y calculadora de membresía con descuentos: el cliente sabe cuánto paga antes de escribir.',
+  tags:['Horario de clases','Calculadora','Clase gratis'],url:'gimnasio/'},
+ {slug:'dental',nombre:'Clínica Sonríe',nicho:'Clínica dental',cat:'reservas',tono:'#a8dcd8',
+  desc:'El paciente dice qué le pasa y la página le recomienda el servicio, el precio y le arma la cita por WhatsApp.',
+  tags:['Selector de motivo','Precios previos','Cita por WhatsApp'],url:'dental/'},
+ {slug:'inmobiliaria',nombre:'Altura Propiedades',nicho:'Inmobiliaria',cat:'catalogos',tono:'#cbb894',
+  desc:'Catálogo de propiedades con filtros por tipo, precio y habitaciones, más calculadora de cuota hipotecaria.',
+  tags:['Filtros de búsqueda','Calculadora de cuota','Fichas completas'],url:'inmobiliaria/'},
+ {slug:'cafe',nombre:'Miga & Café',nicho:'Café & panadería',cat:'pedidos',tono:'#e5bfa3',
+  desc:'Menú con carrito tipo ticket de recibo y hora de recogida: pide desde el celular y pasa a buscar sin fila.',
+  tags:['Carrito con ticket','Hora de recogida','Pedido anticipado'],url:'cafe/'},
+ {slug:'taller',nombre:'Taller Torque',nicho:'Taller automotriz',cat:'reservas catalogos',tono:'#e8d98a',
+  desc:'Estimador honesto: elige servicio y tipo de vehículo y la página da el rango de precio antes de agendar la cita.',
+  tags:['Estimador de precio','Cita por WhatsApp','Sin sorpresas'],url:'taller/'},
+ {slug:'boutique',nombre:'VÉRTICE',nicho:'Boutique de moda',cat:'pedidos catalogos',tono:'#d8d2c8',
+  desc:'Catálogo editorial con tallas, filtro por categoría y carrito lateral. El pedido sale listo por WhatsApp.',
+  tags:['Catálogo con tallas','Carrito lateral','Filtro por categoría'],url:'boutique/'}
+];
+const rejilla=document.getElementById('rejilla');
+rejilla.innerHTML=DEMOS.map(d=>`
+<article class="demo revelar" data-cat="${d.cat}">
+  <div class="demo-foto" style="--tono:${d.tono}"><div class="telefono"><img src="assets/captura-${d.slug}.jpg" alt="Vista en celular de la demo ${d.nombre}" loading="lazy"></div></div>
+  <div class="demo-cuerpo">
+    <div class="demo-meta"><span class="nicho">${d.nicho}</span><span class="muestra">Demo de muestra</span></div>
+    <h3>${d.nombre}</h3><p>${d.desc}</p>
+    <div class="demo-tags">${d.tags.map(t=>`<span>${t}</span>`).join('')}</div>
+    <a class="probar" href="${d.url}" ${d.url.startsWith('http')?'target="_blank" rel="noopener"':''}>Probar demo en vivo <span class="flecha">→</span></a>
+  </div>
+</article>`).join('');
+
+document.querySelectorAll('.filtro').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.filtro').forEach(x=>x.classList.remove('activo'));
+  b.classList.add('activo');
+  const f=b.dataset.f;
+  document.querySelectorAll('.demo').forEach(c=>{
+    c.classList.toggle('oculta',f!=='todos'&&!c.dataset.cat.split(' ').includes(f));
+  });
+}));
+
+const nichos=['Restaurantes','Barberías','Salones & Spa','Gimnasios','Clínicas','Inmobiliarias','Cafés','Talleres','Boutiques','Tiendas','Coaches','Servicios locales'];
+const tramo=nichos.map(n=>`<span>${n} <i>✦</i></span>`).join('');
+document.getElementById('cinta').innerHTML=tramo+tramo;
+
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.revelar').forEach(el=>obs.observe(el));
 </script>
 </body>
 </html>
