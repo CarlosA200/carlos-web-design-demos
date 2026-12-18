@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ruta Turquesa Viajes — Paquetes por República Dominicana</title>
+<meta name="description" content="Agencia de viajes ficticia en Santo Domingo. Paquetes a Punta Cana, Samaná, Jarabacoa y más.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Karla:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Karla,sans-serif;background:#fff8e6;color:#073b3a;overflow-x:hidden;line-height:1.55}
+img{max-width:100%;display:block}a{color:inherit}
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px clamp(16px,5vw,56px)}
+.logo{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.4rem}.logo span{color:#0aa5a0}
+.logo i{display:inline-grid;place-items:center;width:38px;height:38px;background:#ffc93c;border-radius:50%;font-style:normal;margin-right:8px;vertical-align:-10px}
+.top nav{display:none;gap:26px;font-weight:700}.top nav a{text-decoration:none}
+.btn{background:#073b3a;color:#fff!important;text-decoration:none;padding:12px 22px;border-radius:99px;font-weight:800;display:inline-block}
+.hero{position:relative;padding:20px clamp(16px,5vw,56px) 80px;display:grid;gap:40px;align-items:center;
+background:radial-gradient(600px 320px at 90% 0%,#bff3ec,transparent)}
+.sun{position:absolute;width:130px;height:130px;background:#ffc93c;border-radius:50%;top:18px;right:-34px;opacity:.85}
+.hero>*{position:relative;z-index:1}
+.tag{display:inline-block;background:#073b3a;color:#ffc93c;font-weight:800;font-size:.8rem;letter-spacing:.1em;padding:7px 15px;border-radius:99px;text-transform:uppercase}
+h1{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(2.6rem,9.5vw,5rem);line-height:.98;margin:18px 0;letter-spacing:-.02em}
+h1 .tq{color:#0aa5a0}h1 .yl{background:linear-gradient(transparent 62%,#ffc93c 62%)}
+.hero p.lede{font-size:1.12rem;max-width:500px}
+.postcards{position:relative;min-height:380px}
+.postcard{position:absolute;background:#fff;padding:12px 12px 34px;box-shadow:0 24px 44px #073b3a33;width:min(78%,360px)}
+.postcard img{height:220px;width:100%;object-fit:cover}
+.postcard figcaption{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;margin-top:10px;display:flex;justify-content:space-between}
+.pc1{transform:rotate(-4deg);left:0;top:0;z-index:2}
+.pc2{transform:rotate(5deg);right:0;top:110px}
+.stamp{position:absolute;top:8px;right:8px;width:58px;height:58px;border:3px dashed #ff6f61;color:#ff6f61;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:.62rem;text-align:center;transform:rotate(12deg);background:#ffffffcc;z-index:3}
+section{padding:clamp(48px,8vw,88px) clamp(16px,5vw,56px)}
+h2{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(2rem,6.5vw,3.3rem);line-height:1.02;letter-spacing:-.02em}
+.sub{max-width:560px;margin:12px 0 30px;font-size:1.05rem}
+.filters{display:grid;gap:16px;background:#073b3a;color:#eafffb;border-radius:24px;padding:24px;margin-bottom:34px}
+.filters label{font-weight:800;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;display:grid;gap:9px}
+.pills{display:flex;gap:9px;flex-wrap:wrap}
+.pill{font:inherit;font-weight:800;border:2px solid #ffffff55;background:transparent;color:#eafffb;padding:9px 17px;border-radius:99px;cursor:pointer}
+.pill.sel{background:#ffc93c;border-color:#ffc93c;color:#073b3a}
+select{font:inherit;padding:12px;border-radius:12px;border:0;background:#fff;color:#073b3a;width:100%}
+.count{font-weight:800;color:#ffc93c}
+.grid{display:grid;gap:26px}
+.card{background:#fff;padding:12px 12px 22px;box-shadow:0 18px 36px #073b3a22;position:relative;transition:transform .35s}
+.card:nth-child(odd){transform:rotate(-1.2deg)}.card:nth-child(even){transform:rotate(1.2deg)}
+.card:hover{transform:rotate(0) translateY(-5px)}
+.card img,.card .ph{height:200px;width:100%;object-fit:cover}
+.ph{display:grid;place-items:center;font-size:3.4rem;color:#fff;font-family:"Bricolage Grotesque",sans-serif;font-weight:800}
+.card .in{padding:16px 8px 0}
+.card h3{font-family:"Bricolage Grotesque",sans-serif;font-size:1.45rem;font-weight:800}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.meta span{background:#e6f7f5;color:#07756f;font-weight:700;font-size:.8rem;padding:4px 11px;border-radius:99px}
+.price-row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px}
+.price{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.5rem;color:#0aa5a0}
+.price small{display:block;font-family:Karla;font-size:.75rem;color:#5c7a78;font-weight:700}
+.reserve{background:#ffc93c;color:#073b3a;text-decoration:none;font-weight:800;padding:11px 19px;border-radius:99px;white-space:nowrap}
+.empty{display:none;text-align:center;padding:44px 20px;background:#fff;border-radius:24px;font-weight:700}
+.how{display:grid;gap:18px}
+.how article{background:#e6f7f5;border-radius:24px;padding:26px}
+.how b.n{font-family:"Bricolage Grotesque",sans-serif;font-size:2rem;color:#0aa5a0}
+.how h3{font-family:"Bricolage Grotesque",sans-serif;font-size:1.3rem;margin:6px 0}
+.cta{background:#0aa5a0;color:#fff;border-radius:32px;margin:0 clamp(10px,3vw,40px);padding:clamp(34px,6vw,60px);text-align:center}
+.cta h2{color:#fff}.cta p{max-width:520px;margin:14px auto 24px}
+.btn-yl{background:#ffc93c;color:#073b3a!important;text-decoration:none;padding:15px 28px;border-radius:99px;font-weight:800;display:inline-block}
+footer{padding:42px clamp(16px,5vw,56px);display:grid;gap:14px}
+.muestra{opacity:.65;font-size:.82rem}
+.reveal{opacity:0;transform:translateY(22px);transition:.7s ease}.reveal.on{opacity:1;transform:none}
+@media(min-width:900px){.top nav{display:flex}.hero{grid-template-columns:1.05fr .95fr}.postcards{min-height:460px}
+.filters{grid-template-columns:1.4fr 1fr auto;align-items:end}.grid{grid-template-columns:repeat(3,1fr)}
+.how{grid-template-columns:repeat(3,1fr)}footer{grid-template-columns:2fr 1fr 1fr}}
+.top .btn{white-space:nowrap}.logo{white-space:nowrap}@media(max-width:560px){.logo{font-size:1.12rem}.top .btn{padding:10px 15px}}
+.hero>.sun{position:absolute}
+.hero{overflow:hidden}
+</style></head><body>
+<header class="top"><div class="logo"><i>☀️</i>Ruta <span>Turquesa</span> Viajes</div>
+<nav><a href="#paquetes">Paquetes</a><a href="#como">Cómo funciona</a></nav>
+<a class="btn" href="#paquetes">Ver paquetes</a></header>
+
+<div class="hero"><div class="sun"></div>
+<div><span class="tag">Agencia de viajes · Santo Domingo</span>
+<h1>El Caribe te queda <span class="tq">a un fin de semana</span> <span class="yl">de distancia</span></h1>
+<p class="lede">Paquetes con hotel, transporte y excursiones a los rincones más bonitos de República Dominicana. Reserva con RD$2,000 y paga el resto en cuotas.</p>
+<p style="margin-top:22px"><a class="btn" href="#paquetes" style="background:#ff6f61">Quiero viajar →</a></p></div>
+<div class="postcards">
+<figure class="postcard pc1"><span class="stamp">RD<br>2027</span><img src="assets/foto1.jpg" alt="Playa de arena blanca y agua turquesa con palmeras"><figcaption><span>Punta Cana</span><span>desde RD$18,900</span></figcaption></figure>
+<figure class="postcard pc2"><img src="assets/foto2.jpg" alt="Palmeras inclinadas sobre una playa caribeña"><figcaption><span>Samaná</span><span>desde RD$14,500</span></figcaption></figure>
+</div></div>
+
+<section id="paquetes"><h2 class="reveal">Postales que puedes vivir</h2>
+<p class="sub reveal">Filtra por tipo de destino y presupuesto. Precios por persona, con impuestos incluidos.</p>
+<div class="filters">
+<label>Tipo de destino
+<span class="pills" id="dest">
+<button class="pill sel" data-v="todos">Todos</button><button class="pill" data-v="playa">🏖️ Playa</button><button class="pill" data-v="montana">⛰️ Montaña</button><button class="pill" data-v="ciudad">🏛️ Ciudad</button></span></label>
+<label>Presupuesto máximo
+<select id="budget"><option value="999999">Sin límite</option><option value="10000">Hasta RD$10,000</option><option value="16000">Hasta RD$16,000</option><option value="22000">Hasta RD$22,000</option></select></label>
+<span class="count" id="count"></span>
+</div>
+<div class="grid" id="grid"></div>
+<div class="empty" id="empty">😎 Ningún paquete entra en ese presupuesto todavía.<br>Sube un poco el monto o escríbenos y armamos uno a tu medida.</div>
+</section>
+
+<section id="como" style="padding-top:0"><h2 class="reveal">Viajar con nosotros es así de fácil</h2><p class="sub"></p>
+<div class="how">
+<article class="reveal"><b class="n">01</b><h3>Elige tu postal</h3><p>Escoge destino y fecha. Apartas tu cupo con solo RD$2,000 por persona.</p></article>
+<article class="reveal"><b class="n">02</b><h3>Paga en cuotas</h3><p>Divide el resto en pagos quincenales sin intereses hasta 15 días antes del viaje.</p></article>
+<article class="reveal"><b class="n">03</b><h3>Solo empaca</h3><p>Transporte, hotel y excursiones confirmados por WhatsApp. Tú solo lleva el traje de baño.</p></article>
+</div></section>
+
+<div class="cta reveal"><h2>¿No ves tu destino soñado?</h2>
+<p>Armamos viajes a medida: lunas de miel, grupos de oficina, cumpleaños en la playa y escapadas de último minuto.</p>
+<a class="btn-yl" href="https://wa.me/18095550145?text=Hola%20Ruta%20Turquesa%2C%20quiero%20un%20viaje%20a%20medida." target="_blank" rel="noopener">Pedir viaje a medida</a></div>
+
+<footer><div><div class="logo"><i>☀️</i>Ruta <span>Turquesa</span> Viajes</div><p>Av. Abraham Lincoln, Santo Domingo</p></div>
+<div><p>WhatsApp: 809-555-0145</p><p>hola@rutaturquesa.example</p></div>
+<div><p>Lun–Sáb 9:00 a.m.–7:00 p.m.</p><p class="muestra">Página de muestra — negocio ficticio</p></div></footer>
+
+<script>
+const $=id=>document.getElementById(id),fmt=n=>'RD$'+n.toLocaleString('es-DO');
+const packs=[
+ {name:'Punta Cana Todo Incluido',type:'playa',price:18900,days:'3 días · 2 noches',img:'assets/foto1.jpg',desc:'Resort frente a la playa, comidas y bebidas incluidas y fiesta en catamarán.'},
+ {name:'Samaná y Playa Rincón',type:'playa',price:14500,days:'3 días · 2 noches',img:'assets/foto2.jpg',desc:'Bote a Playa Rincón, cascada El Limón y hotel boutique en Las Terrenas.'},
+ {name:'Bayahíbe e Isla Saona',type:'playa',price:9800,days:'2 días · 1 noche',img:'assets/foto3.jpg',desc:'Excursión en catamarán a la piscina natural y almuerzo en la isla.'},
+ {name:'Jarabacoa Aventura',type:'montana',price:11200,days:'2 días · 1 noche',grad:'linear-gradient(135deg,#0aa5a0,#073b3a)',emoji:'⛰️',desc:'Rafting en el río Yaque, salto Baiguate y cabaña entre pinos.'},
+ {name:'Constanza entre Fresas',type:'montana',price:8600,days:'2 días · 1 noche',grad:'linear-gradient(135deg,#ff6f61,#c9184a)',emoji:'🍓',desc:'Valle encantado, cosecha de fresas y el clima más fresco del país.'},
+ {name:'Santiago y Zona Colonial',type:'ciudad',price:7400,days:'2 días · 1 noche',grad:'linear-gradient(135deg,#ffc93c,#ff8c42)',emoji:'🏛️',desc:'Monumento, museos, ron y una noche de historia en la Ciudad Colonial.'},
+];
+let dest='todos';
+function render(){
+ const max=+$('budget').value;
+ const list=packs.filter(p=>(dest==='todos'||p.type===dest)&&p.price<=max);
+ $('count').textContent=list.length+' paquete'+(list.length===1?'':'s');
+ $('empty').style.display=list.length?'none':'block';
+ $('grid').innerHTML=list.map(p=>{
+  const msg=`Hola Ruta Turquesa, me interesa el paquete ${p.name} (${p.days}) por ${fmt(p.price)} por persona. ¿Qué fechas tienen disponibles?`;
+  return `<article class="card">${p.img?`<img src="${p.img}" alt="Destino ${p.name}">`:`<div class="ph" style="background:${p.grad}">${p.emoji}</div>`}
+  <div class="in"><h3>${p.name}</h3><div class="meta"><span>🗓️ ${p.days}</span><span>${p.type==='playa'?'🏖️ Playa':p.type==='montana'?'⛰️ Montaña':'🏛️ Ciudad'}</span><span>🚌 Transporte incluido</span></div>
+  <p>${p.desc}</p><div class="price-row"><p class="price">${fmt(p.price)}<small>por persona</small></p>
+  <a class="reserve" href="https://wa.me/18095550145?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Reservar</a></div></div></article>`}).join('');
+}
+$('dest').addEventListener('click',e=>{const b=e.target.closest('.pill');if(!b)return;
+ document.querySelectorAll('#dest .pill').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');dest=b.dataset.v;render()});
+$('budget').addEventListener('change',render);render();
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
