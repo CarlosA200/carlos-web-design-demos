@@ -1,0 +1,221 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ResuelveRD — Plomería y electricidad a domicilio</title>
+<meta name="description" content="Plomeros y electricistas a domicilio en Santo Domingo. Estima tu trabajo en 30 segundos.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+:root{--azul:#0b4fd6;--azul2:#083a9e;--amarillo:#ffd60a;--fondo:#f4f7fd;--tinta:#0e1b33;--gris:#5a6a86;--linea:#dbe4f5}
+body{font-family:Inter,system-ui,sans-serif;background:var(--fondo);color:var(--tinta);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,92%);margin:auto}
+h1,h2,h3,.logo{font-family:"Bricolage Grotesque",sans-serif;line-height:1.05;font-weight:800}
+header{position:sticky;top:0;z-index:60;background:#ffffffee;backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0}
+.logo{font-size:1.45rem}.logo span{background:var(--amarillo);padding:1px 8px;border-radius:8px}
+.nav nav{display:none;gap:26px;font-weight:700;font-size:.95rem}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--azul);color:#fff;font-weight:800;padding:14px 26px;border-radius:14px;border:0;cursor:pointer;font-size:1rem;transition:background .2s,transform .2s}
+.btn:hover{background:var(--azul2);transform:translateY(-1px)}
+.btn.amarillo{background:var(--amarillo);color:var(--tinta)}
+.hero{background:linear-gradient(150deg,var(--azul) 55%,var(--azul2));color:#fff;padding:48px 0 64px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;background:#ffd60a2e}
+.hero .wrap{position:relative;z-index:2;display:grid;gap:34px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#ffffff22;border:1px solid #ffffff44;padding:7px 15px;border-radius:999px;font-weight:700;font-size:.86rem}
+.pill i{width:9px;height:9px;border-radius:50%;background:#2ee66b;font-style:normal;box-shadow:0 0 0 4px #2ee66b33}
+h1{font-size:clamp(2.6rem,10vw,5rem);margin:18px 0}
+h1 mark{background:var(--amarillo);color:var(--tinta);padding:0 12px;border-radius:12px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.lead{font-size:1.12rem;color:#d7e4ff;max-width:32rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn.contorno{background:transparent;border:2px solid #ffffff88;color:#fff}
+.confianza{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;font-weight:700;font-size:.94rem}
+.hero-foto{position:relative}
+.hero-foto img{width:100%;aspect-ratio:4/3.2;object-fit:cover;border-radius:24px;border:6px solid #ffffff33}
+.tarjeta-flota{position:absolute;left:14px;bottom:14px;background:#fff;color:var(--tinta);border-radius:16px;padding:12px 16px;font-weight:800;box-shadow:0 16px 36px #04163d55;display:flex;gap:10px;align-items:center;font-size:.92rem}
+.tarjeta-flota small{display:block;color:var(--gris);font-weight:600}
+section{padding:64px 0}
+.sec-head{margin-bottom:30px;max-width:40rem}
+.kicker{letter-spacing:.22em;text-transform:uppercase;font-size:.74rem;font-weight:800;color:var(--azul)}
+h2{font-size:clamp(2rem,7vw,3.2rem);margin-top:10px}
+.servicios{display:grid;gap:16px}
+.servicio{background:#fff;border:1px solid var(--linea);border-radius:20px;padding:24px}
+.servicio .icono{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-size:1.6rem;margin-bottom:14px}
+.servicio h3{font-size:1.4rem;margin-bottom:6px}
+.servicio p{color:var(--gris);font-size:.96rem}
+.servicio .desde{margin-top:14px;font-weight:800;color:var(--azul)}
+.estimador{background:#fff;border:1px solid var(--linea);border-radius:26px;padding:28px 22px;display:grid;gap:28px;box-shadow:0 24px 50px #0b4fd614}
+.paso-titulo{font-weight:800;font-size:1.05rem;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.paso-titulo i{background:var(--azul);color:#fff;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:.9rem;flex:0 0 auto}
+.opciones{display:grid;gap:10px}
+.opcion{text-align:left;background:var(--fondo);border:2px solid var(--linea);border-radius:16px;padding:14px 16px;cursor:pointer;font-family:inherit;color:var(--tinta);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.opcion b{display:block;font-size:1rem}
+.opcion span{color:var(--gris);font-size:.88rem;font-weight:600}
+.opcion .rango{font-weight:800;color:var(--azul);white-space:nowrap;font-size:.92rem}
+.opcion[aria-pressed="true"]{border-color:var(--azul);background:#eaf1fe;box-shadow:0 0 0 3px #0b4fd622}
+.segmentos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;background:var(--fondo);border:2px solid var(--linea);border-radius:16px;padding:6px}
+.seg{border:0;background:transparent;font-family:inherit;font-weight:800;padding:12px 4px;border-radius:11px;cursor:pointer;color:var(--gris);font-size:.92rem}
+.seg[aria-pressed="true"]{background:var(--azul);color:#fff}
+.seg.urgente[aria-pressed="true"]{background:#d62828}
+select,input{font:inherit;font-weight:600;padding:14px 16px;border:2px solid var(--linea);border-radius:14px;width:100%;background:#fff;color:var(--tinta)}
+.resultado{background:var(--tinta);color:#fff;border-radius:20px;padding:26px 22px;display:grid;gap:12px;align-content:start}
+.resultado .etiqueta{letter-spacing:.2em;text-transform:uppercase;font-size:.72rem;font-weight:800;color:var(--amarillo)}
+.resultado .monto{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(2rem,8vw,2.9rem);font-weight:800;line-height:1.1}
+.resultado p{color:#b9c7e2;font-size:.94rem}
+.resultado .btn{justify-content:center;margin-top:8px}
+.duo{display:grid;gap:16px}
+.duo figure{position:relative;overflow:hidden;border-radius:20px}
+.duo img{width:100%;height:100%;aspect-ratio:16/10;object-fit:cover}
+.duo figcaption{position:absolute;left:0;right:0;bottom:0;padding:42px 20px 16px;background:linear-gradient(transparent,#04163dd9);color:#fff;font-weight:800;font-size:1.12rem}
+.garantias{display:grid;gap:14px;margin-top:16px}
+.garantia{background:#fff;border:1px solid var(--linea);border-radius:18px;padding:22px}
+.garantia h3{font-size:1.25rem;margin-bottom:5px}
+.garantia p{color:var(--gris);font-size:.95rem}
+footer{padding:36px 0 46px;text-align:center;color:var(--gris)}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media(min-width:860px){
+ .nav nav{display:flex}
+ .hero{padding:72px 0 84px}.hero .wrap{grid-template-columns:1.05fr .95fr;align-items:center}
+ .servicios{grid-template-columns:repeat(3,1fr)}
+ .estimador{grid-template-columns:1.25fr .75fr;padding:40px}
+ .duo{grid-template-columns:1fr 1fr}
+ .garantias{grid-template-columns:repeat(3,1fr)}
+}
+</style></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="#">Resuelve<span>RD</span></a>
+<nav><a href="#servicios">Servicios</a><a href="#estimador">Estimar precio</a><a href="#garantia">Garantía</a></nav>
+<a class="btn amarillo" href="#estimador" style="padding:11px 20px">Estimar mi trabajo</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<div>
+<span class="pill"><i></i> Técnicos disponibles hoy en Santo Domingo</span>
+<h1>¿Se tapó? ¿Se fue la luz? <mark>Lo resolvemos hoy.</mark></h1>
+<p class="lead">Plomeros y electricistas verificados a domicilio, con precio estimado antes de empezar y garantía escrita de 90 días.</p>
+<div class="hero-cta"><a class="btn amarillo" href="#estimador">Calcular mi estimado</a><a class="btn contorno" id="waDirecto" href="#" target="_blank" rel="noopener">Escribir por WhatsApp</a></div>
+<div class="confianza"><span>⭐ 4.9 de 1,240 reseñas</span><span>🛡️ Garantía 90 días</span><span>⏱️ Llegamos en 2–4 horas</span></div>
+</div>
+<div class="hero-foto">
+<img src="assets/hero.jpg" alt="Plomero reparando la tubería bajo un fregadero">
+<div class="tarjeta-flota">🔧<div>Visita de diagnóstico RD$500<small>Se descuenta si haces el trabajo</small></div></div>
+</div>
+</div></div>
+
+<section id="servicios"><div class="wrap">
+<div class="sec-head reveal"><span class="kicker">Servicios</span><h2>Los trabajos que más nos piden</h2></div>
+<div class="servicios">
+<article class="servicio reveal"><div class="icono" style="background:#eaf1fe">🚿</div><h3>Plomería</h3><p>Filtraciones, tuberías tapadas, cambio de llaves, inodoros y calentadores.</p><p class="desde">Desde RD$1,200</p></article>
+<article class="servicio reveal"><div class="icono" style="background:#fff6cc">💡</div><h3>Electricidad</h3><p>Breakers que se disparan, tomacorrientes, lámparas, inversores y abanicos.</p><p class="desde">Desde RD$1,000</p></article>
+<article class="servicio reveal"><div class="icono" style="background:#ffe9e9">🚨</div><h3>Emergencias 24/7</h3><p>Tubería rota o sin luz en toda la casa: salimos de inmediato, también de noche.</p><p class="desde">Respuesta en 60–90 min</p></article>
+</div>
+</div></section>
+
+<section id="estimador" style="padding-top:0"><div class="wrap">
+<div class="sec-head reveal"><span class="kicker">Estimador en 30 segundos</span><h2>¿Cuánto cuesta tu trabajo?</h2>
+<p style="color:var(--gris);margin-top:8px">Elige el tipo de trabajo y la urgencia. Te damos un rango honesto; el precio final se confirma en tu casa antes de empezar.</p></div>
+<div class="estimador reveal">
+<div style="display:grid;gap:26px">
+<div>
+<p class="paso-titulo"><i>1</i> ¿Qué hay que resolver?</p>
+<div class="opciones" id="trabajos"></div>
+</div>
+<div>
+<p class="paso-titulo"><i>2</i> ¿Qué tan urgente es?</p>
+<div class="segmentos" id="urgencias">
+<button class="seg" data-valor="programado" aria-pressed="false">Programado<br><small>esta semana</small></button>
+<button class="seg" data-valor="hoy" aria-pressed="true">Hoy<br><small>2–4 horas</small></button>
+<button class="seg urgente" data-valor="emergencia" aria-pressed="false">Emergencia<br><small>ahora mismo</small></button>
+</div>
+</div>
+<div>
+<p class="paso-titulo"><i>3</i> ¿En qué zona estás?</p>
+<select id="zona">
+<option value="0">Distrito Nacional (sin recargo)</option>
+<option value="300">Santo Domingo Este (+RD$300)</option>
+<option value="300">Santo Domingo Norte (+RD$300)</option>
+<option value="400">Santo Domingo Oeste (+RD$400)</option>
+<option value="600">Boca Chica / San Cristóbal (+RD$600)</option>
+</select>
+</div>
+</div>
+<aside class="resultado">
+<span class="etiqueta">Tu estimado</span>
+<p class="monto" id="monto"></p>
+<p id="detalle"></p>
+<p>Incluye mano de obra y materiales menores. Piezas especiales se cotizan aparte, con tu aprobación.</p>
+<button class="btn amarillo" id="btnEnviar">Pedir técnico por WhatsApp</button>
+</aside>
+</div>
+</div></section>
+
+<section id="garantia" style="padding-top:0"><div class="wrap">
+<div class="duo reveal">
+<figure><img src="assets/plomero.jpg" alt="Técnico reparando tuberías bajo el fregadero"><figcaption>Plomería sin romper de más</figcaption></figure>
+<figure><img src="assets/electricidad.jpg" alt="Electricista instalando lámparas en una cocina"><figcaption>Electricidad segura y limpia</figcaption></figure>
+</div>
+<div class="garantias">
+<div class="garantia reveal"><h3>🛡️ Garantía de 90 días</h3><p>Si el mismo problema vuelve, regresamos y lo arreglamos sin costo.</p></div>
+<div class="garantia reveal"><h3>💬 Precio antes de empezar</h3><p>Nadie toca nada hasta que apruebes el precio final en tu casa.</p></div>
+<div class="garantia reveal"><h3>🧹 Dejamos todo limpio</h3><p>Protegemos el área, recogemos los escombros y te mostramos el trabajo.</p></div>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<p><b>ResuelveRD</b> · Servicio a domicilio en el Gran Santo Domingo · WhatsApp 809-555-0166 · Todos los días 7:00 a. m.–10:00 p. m.</p>
+<p style="margin-top:6px;font-size:.82rem">Página de muestra — negocio ficticio</p>
+</div></footer>
+
+<script>
+const WA="18095550166";
+const trabajos=[
+{id:"fuga",nombre:"Filtración o fuga de agua",desc:"Llave que gotea, tubo que filtra",min:1200,max:3500},
+{id:"tapado",nombre:"Desagüe o inodoro tapado",desc:"Destape con equipo profesional",min:1500,max:4000},
+{id:"inodoro",nombre:"Instalar inodoro o lavamanos",desc:"Retiro del viejo incluido",min:2500,max:5500},
+{id:"breaker",nombre:"Breaker que se dispara / sin luz",desc:"Diagnóstico y reparación del circuito",min:1000,max:3800},
+{id:"lampara",nombre:"Instalar lámpara o abanico",desc:"Hasta 3 puntos en la misma visita",min:1200,max:3000},
+{id:"inversor",nombre:"Inversor y baterías",desc:"Instalación o revisión completa",min:3000,max:7500}
+];
+const urgencias={
+programado:{txt:"Programado (esta semana)",factor:1},
+hoy:{txt:"Hoy (2–4 horas)",factor:1.15},
+emergencia:{txt:"Emergencia (ahora mismo)",factor:1.4}
+};
+const fmt=n=>"RD$"+(Math.round(n/50)*50).toLocaleString("es-DO");
+let trabajo=trabajos[0],urgencia="hoy";
+const cont=document.getElementById("trabajos");
+trabajos.forEach((t,i)=>{
+  const b=document.createElement("button");
+  b.className="opcion";b.setAttribute("aria-pressed",i===0?"true":"false");
+  b.innerHTML="<div><b>"+t.nombre+"</b><span>"+t.desc+"</span></div><span class='rango'>"+fmt(t.min)+"–"+fmt(t.max)+"</span>";
+  b.onclick=()=>{cont.querySelectorAll(".opcion").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");trabajo=t;calcular()};
+  cont.appendChild(b);
+});
+document.getElementById("urgencias").addEventListener("click",e=>{
+  const b=e.target.closest(".seg");if(!b)return;
+  document.querySelectorAll("#urgencias .seg").forEach(x=>x.setAttribute("aria-pressed","false"));
+  b.setAttribute("aria-pressed","true");urgencia=b.dataset.valor;calcular();
+});
+document.getElementById("zona").addEventListener("change",calcular);
+function calcular(){
+  const zonaSel=document.getElementById("zona");
+  const recargo=+zonaSel.value;
+  const f=urgencias[urgencia].factor;
+  const min=trabajo.min*f+recargo,max=trabajo.max*f+recargo;
+  document.getElementById("monto").textContent=fmt(min)+" – "+fmt(max);
+  document.getElementById("detalle").textContent=trabajo.nombre+" · "+urgencias[urgencia].txt+" · "+zonaSel.options[zonaSel.selectedIndex].text.replace(/\s*\(.*\)/,"")+".";
+  return{min,max,zona:zonaSel.options[zonaSel.selectedIndex].text};
+}
+document.getElementById("btnEnviar").addEventListener("click",()=>{
+  const r=calcular();
+  const msg="Hola ResuelveRD, necesito un técnico.\nTrabajo: "+trabajo.nombre+
+    "\nUrgencia: "+urgencias[urgencia].txt+
+    "\nZona: "+r.zona+
+    "\nEstimado de la página: "+fmt(r.min)+" – "+fmt(r.max)+
+    "\n¿Me confirman la hora de llegada?";
+  window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg),"_blank");
+});
+document.getElementById("waDirecto").href="https://wa.me/"+WA+"?text="+encodeURIComponent("Hola ResuelveRD, necesito un técnico a domicilio.");
+calcular();
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script></body></html>
