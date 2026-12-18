@@ -1,0 +1,207 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Madera Viva — Muebles de madera en Santo Domingo</title>
+<meta name="description" content="Muebles de madera maciza hechos en RD: salas, comedores, dormitorios y oficinas. Cotiza tu selección.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+:root{--blanco:#fdfbf7;--madera:#9a5b33;--madera2:#6f3f20;--arena:#efe6d8;--tinta:#2e2118;--gris:#7d6a58;--linea:#e6dac7}
+body{font-family:"Public Sans",system-ui,sans-serif;background:var(--blanco);color:var(--tinta);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92%);margin:auto}
+h1,h2,h3,.logo{font-family:Fraunces,serif;line-height:1.08;font-weight:600}
+header{position:sticky;top:0;z-index:60;background:#fdfbf7f0;backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 0}
+.logo{font-size:1.5rem}.logo span{color:var(--madera);font-style:italic}
+.nav nav{display:none;gap:28px;font-weight:600;font-size:.95rem}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--madera2);color:#fff;font-weight:700;padding:14px 26px;border-radius:4px;border:0;cursor:pointer;font-size:.98rem;transition:background .2s}
+.btn:hover{background:var(--madera)}
+.hero{padding:44px 0 0}
+.hero .wrap{display:grid;gap:32px}
+.kicker{letter-spacing:.26em;text-transform:uppercase;font-size:.74rem;font-weight:800;color:var(--madera)}
+h1{font-size:clamp(2.7rem,10vw,5.4rem);margin:14px 0}
+h1 em{color:var(--madera)}
+.lead{font-size:1.1rem;color:var(--gris);max-width:31rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn.borde{background:transparent;color:var(--madera2);border:1.5px solid var(--madera2)}
+.hero-foto img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-foto figcaption{display:flex;justify-content:space-between;gap:12px;padding:10px 2px;font-size:.86rem;color:var(--gris);border-bottom:1px solid var(--linea)}
+.cifras{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:34px 0 6px;text-align:left}
+.cifras b{font-family:Fraunces,serif;font-size:1.9rem;display:block;color:var(--madera2)}
+.cifras span{font-size:.86rem;color:var(--gris);font-weight:600}
+section{padding:64px 0}
+.sec-head{display:grid;gap:8px;margin-bottom:28px}
+h2{font-size:clamp(2rem,7vw,3.2rem)}h2 em{color:var(--madera)}
+.filtros{display:flex;gap:8px;overflow-x:auto;padding-bottom:14px;scrollbar-width:none}
+.filtros::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;background:#fff;border:1.5px solid var(--linea);padding:10px 20px;border-radius:999px;cursor:pointer;font-family:inherit;font-weight:700;color:var(--tinta)}
+.chip[aria-pressed="true"]{background:var(--madera2);border-color:var(--madera2);color:#fff}
+.lista{border-top:1px solid var(--linea)}
+.item{display:grid;grid-template-columns:44px 1fr auto;gap:14px;align-items:center;padding:20px 4px;border-bottom:1px solid var(--linea)}
+.num{font-family:Fraunces,serif;font-style:italic;color:var(--madera);font-size:1.15rem}
+.item h3{font-size:1.4rem}
+.item .meta{color:var(--gris);font-size:.92rem}
+.item .amb{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:800;color:var(--madera)}
+.derecha{text-align:right;display:grid;gap:8px;justify-items:end}
+.precio{font-family:Fraunces,serif;font-size:1.35rem;font-weight:700;white-space:nowrap}
+.elegir{display:inline-flex;align-items:center;gap:7px;font-weight:700;font-size:.88rem;cursor:pointer;background:var(--arena);padding:8px 14px;border-radius:999px}
+.elegir input{width:17px;height:17px;accent-color:var(--madera2)}
+.editorial{display:grid;gap:18px}
+.editorial figure{position:relative;overflow:hidden}
+.editorial img{width:100%;height:100%;aspect-ratio:16/10;object-fit:cover}
+.editorial figcaption{position:absolute;left:18px;bottom:18px;background:#fdfbf7ee;padding:12px 18px;max-width:82%}
+.editorial figcaption b{font-family:Fraunces,serif;font-size:1.25rem;display:block}
+.editorial figcaption span{font-size:.88rem;color:var(--gris)}
+.cotiza{background:var(--tinta);color:#f3ead9;border-radius:6px;padding:34px 24px;display:grid;gap:20px}
+.cotiza h2{color:#fff}.cotiza p{color:#cbb99e;max-width:34rem}
+.resumen{border:1px solid #4a3826;padding:20px;display:grid;gap:10px}
+.resumen .vacio{color:#a68f6f;font-style:italic}
+.resumen li{list-style:none;display:flex;justify-content:space-between;gap:12px;font-size:.96rem}
+.resumen .total{border-top:1px solid #4a3826;padding-top:12px;font-weight:800;display:flex;justify-content:space-between}
+.resumen .total b{font-family:Fraunces,serif;font-size:1.7rem;color:#e8b877}
+.cotiza .btn{background:#e8b877;color:#2e2118;justify-content:center}
+.cotiza .btn:disabled{opacity:.45;cursor:not-allowed}
+.nota{font-size:.86rem;color:#a68f6f}
+footer{padding:36px 0 46px;text-align:center;color:var(--gris);border-top:1px solid var(--linea)}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .65s,transform .65s}
+.reveal.in{opacity:1;transform:none}
+@media(min-width:860px){
+ .nav nav{display:flex}
+ .hero{padding-top:64px}.hero .wrap{grid-template-columns:1fr 1.1fr;align-items:center}
+ .editorial{grid-template-columns:1.5fr 1fr}
+ .editorial figure:last-child img{aspect-ratio:auto;height:100%}
+ .cotiza{grid-template-columns:1.1fr .9fr;padding:48px;align-items:center}
+ .item{grid-template-columns:64px 1fr auto;padding:24px 8px}
+}
+</style></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="#">Madera <span>Viva</span></a>
+<nav><a href="#catalogo">Catálogo</a><a href="#ambientes">Ambientes</a><a href="#cotizar">Cotizar</a></nav>
+<a class="btn" href="#cotizar" style="padding:11px 20px">Cotizar muebles</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<div>
+<span class="kicker">Taller y tienda · Santo Domingo</span>
+<h1>Muebles de madera que <em>heredan</em> tus hijos</h1>
+<p class="lead">Trabajamos caoba, roble y pino tratado en nuestro taller. Cada pieza se hace a pedido, con garantía de 5 años y entrega en tu casa.</p>
+<div class="hero-cta"><a class="btn" href="#catalogo">Explorar catálogo</a><a class="btn borde" href="#cotizar">Armar mi cotización</a></div>
+<div class="cifras">
+<div><b>18 años</b><span>de taller familiar</span></div>
+<div><b>5 años</b><span>de garantía escrita</span></div>
+<div><b>15 días</b><span>entrega promedio</span></div>
+</div>
+</div>
+<figure class="hero-foto">
+<img src="assets/hero.jpg" alt="Sala luminosa con sofá claro y muebles de madera">
+<figcaption><span>Sala Roble Claro, exhibida en tienda</span><span>Foto de ambiente</span></figcaption>
+</figure>
+</div></div>
+
+<section id="catalogo"><div class="wrap">
+<div class="sec-head reveal"><span class="kicker">Catálogo 2026</span><h2>Elige por <em>ambiente</em></h2>
+<p style="color:var(--gris)">Marca las piezas que te gusten y abajo te armamos la cotización completa para enviarla por WhatsApp.</p></div>
+<div class="filtros" id="filtros">
+<button class="chip" data-valor="todos" aria-pressed="true">Todos</button>
+<button class="chip" data-valor="sala" aria-pressed="false">Sala</button>
+<button class="chip" data-valor="comedor" aria-pressed="false">Comedor</button>
+<button class="chip" data-valor="dormitorio" aria-pressed="false">Dormitorio</button>
+<button class="chip" data-valor="oficina" aria-pressed="false">Oficina</button>
+</div>
+<div class="lista" id="lista"></div>
+</div></section>
+
+<section id="ambientes" style="padding-top:0"><div class="wrap">
+<div class="sec-head reveal"><span class="kicker">Inspiración</span><h2>Ambientes que ya <em>viven</em> en casas dominicanas</h2></div>
+<div class="editorial reveal">
+<figure><img src="assets/sala.jpg" alt="Sala con sofá beige y mesa de centro de madera"><figcaption><b>Sala en roble y lino</b><span>Entregada en Los Cacicazgos</span></figcaption></figure>
+<figure><img src="assets/comedor.jpg" alt="Comedor de madera con sillas tapizadas"><figcaption><b>Comedor para 6</b><span>Caoba con acabado natural</span></figcaption></figure>
+</div>
+</div></section>
+
+<section id="cotizar" style="padding-top:0"><div class="wrap">
+<div class="cotiza reveal">
+<div>
+<span class="kicker" style="color:#e8b877">Cotización sin compromiso</span>
+<h2>Tu selección, en un solo mensaje</h2>
+<p>Revisa las piezas marcadas y envíanos la cotización. Te respondemos con disponibilidad, tiempo de fabricación y opciones de pago en cuotas.</p>
+<p class="nota" style="margin-top:14px">Entrega e instalación gratis en el Distrito Nacional en compras desde RD$30,000.</p>
+</div>
+<div class="resumen">
+<ul id="resumenLista"><li class="vacio">Aún no marcaste piezas. Sube al catálogo y elige las tuyas.</li></ul>
+<div class="total"><span>Total estimado</span><b id="total">RD$0</b></div>
+<button class="btn" id="btnCotizar" disabled>Enviar cotización por WhatsApp</button>
+</div>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<p><b>Madera Viva</b> · Av. ficticia 210, Santo Domingo · WhatsApp 809-555-0144 · Lun–Sáb 9:00 a. m.–6:00 p. m.</p>
+<p style="margin-top:6px;font-size:.82rem">Página de muestra — negocio ficticio</p>
+</div></footer>
+
+<script>
+const WA="18095550144";
+const muebles=[
+{id:1,nombre:"Sofá Roble Claro 3 plazas",amb:"sala",ambTxt:"Sala",meta:"Estructura de roble · tapizado en lino lavable",precio:68500},
+{id:2,nombre:"Mesa de centro Tronco",amb:"sala",ambTxt:"Sala",meta:"Madera maciza de una pieza · 110 × 60 cm",precio:18900},
+{id:3,nombre:"Librero Escalera",amb:"sala",ambTxt:"Sala",meta:"Pino tratado · 5 niveles · 180 cm de alto",precio:24750},
+{id:4,nombre:"Comedor Caoba para 6",amb:"comedor",ambTxt:"Comedor",meta:"Mesa extensible + 6 sillas tapizadas",precio:92000},
+{id:5,nombre:"Aparador Buffet Largo",amb:"comedor",ambTxt:"Comedor",meta:"3 puertas · herrajes de bronce · 180 cm",precio:41800},
+{id:6,nombre:"Cama Queen Horizonte",amb:"dormitorio",ambTxt:"Dormitorio",meta:"Cabecero de tablones · base reforzada",precio:54900},
+{id:7,nombre:"Mesitas de noche Par",amb:"dormitorio",ambTxt:"Dormitorio",meta:"Gaveta con cierre suave · precio por el par",precio:13600},
+{id:8,nombre:"Gavetero de 6 gavetas",amb:"dormitorio",ambTxt:"Dormitorio",meta:"Caoba y pino · correderas metálicas",precio:38400},
+{id:9,nombre:"Escritorio Taller",amb:"oficina",ambTxt:"Oficina",meta:"Sobre de roble 140 cm · pasacables oculto",precio:29700},
+{id:10,nombre:"Silla de escritorio Cuero",amb:"oficina",ambTxt:"Oficina",meta:"Cuero genuino · base giratoria de madera",precio:21300}
+];
+const fmt=n=>"RD$"+n.toLocaleString("es-DO");
+const seleccion=new Set();
+let filtro="todos";
+function pintar(){
+  const lista=muebles.filter(m=>filtro==="todos"||m.amb===filtro);
+  document.getElementById("lista").innerHTML=lista.map((m,i)=>
+    '<div class="item"><span class="num">'+String(i+1).padStart(2,"0")+'</span>'+
+    '<div><span class="amb">'+m.ambTxt+'</span><h3>'+m.nombre+'</h3><p class="meta">'+m.meta+'</p></div>'+
+    '<div class="derecha"><span class="precio">'+fmt(m.precio)+'</span>'+
+    '<label class="elegir"><input type="checkbox" data-id="'+m.id+'" '+(seleccion.has(m.id)?"checked":"")+'> Cotizar</label></div></div>'
+  ).join("");
+  pintarResumen();
+}
+function pintarResumen(){
+  const ul=document.getElementById("resumenLista");
+  const btn=document.getElementById("btnCotizar");
+  if(!seleccion.size){
+    ul.innerHTML='<li class="vacio">Aún no marcaste piezas. Sube al catálogo y elige las tuyas.</li>';
+    document.getElementById("total").textContent="RD$0";btn.disabled=true;return;
+  }
+  let total=0;
+  ul.innerHTML=[...seleccion].map(id=>{
+    const m=muebles.find(x=>x.id===id);total+=m.precio;
+    return "<li><span>"+m.nombre+"</span><b>"+fmt(m.precio)+"</b></li>";
+  }).join("");
+  document.getElementById("total").textContent=fmt(total);
+  btn.disabled=false;
+}
+document.getElementById("lista").addEventListener("change",e=>{
+  const id=+e.target.dataset.id;
+  e.target.checked?seleccion.add(id):seleccion.delete(id);
+  pintarResumen();
+});
+document.getElementById("filtros").addEventListener("click",e=>{
+  const b=e.target.closest(".chip");if(!b)return;
+  document.querySelectorAll("#filtros .chip").forEach(c=>c.setAttribute("aria-pressed","false"));
+  b.setAttribute("aria-pressed","true");filtro=b.dataset.valor;pintar();
+});
+document.getElementById("btnCotizar").addEventListener("click",()=>{
+  let total=0;const lineas=[...seleccion].map(id=>{
+    const m=muebles.find(x=>x.id===id);total+=m.precio;
+    return "• "+m.nombre+" — "+fmt(m.precio);
+  });
+  const msg="Hola Madera Viva, quiero cotizar estas piezas:\n"+lineas.join("\n")+
+    "\nTotal estimado: "+fmt(total)+"\n¿Me confirman disponibilidad y tiempo de entrega?";
+  window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg),"_blank");
+});
+pintar();
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script></body></html>
