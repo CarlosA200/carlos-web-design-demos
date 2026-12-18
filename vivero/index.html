@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verde Vivo — Vivero y jardín en Jarabacoa</title>
+<meta name="description" content="Plantas tropicales, frutales, macetas y asesoría de jardín. Filtra por luz y tamaño y pide por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Outfit,sans-serif;color:#22331f;background:#f7f3e8;overflow-x:hidden}
+:root{--bosque:#1e4634;--terra:#c05f33;--arena:#f7f3e8}
+header{position:sticky;top:0;z-index:50;background:rgba(247,243,232,.94);backdrop-filter:blur(8px);display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;border-bottom:1px solid #e2d9c3}
+.logo{font-family:Fraunces,serif;font-size:1.45rem;font-weight:700;color:var(--bosque)}.logo em{color:var(--terra)}
+nav{display:none;gap:24px}nav a{color:#43543c;text-decoration:none;font-weight:600}
+.btn{display:inline-block;background:var(--terra);color:#fff;padding:13px 26px;border-radius:4px 18px 4px 18px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:.2s}.btn:hover{background:#a84e27}
+.btn.verde{background:var(--bosque)}
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff}
+.hero img.fondo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(20,45,32,.88))}
+.hero-in{position:relative;z-index:2;padding:60px 5vw;max-width:760px}
+h1{font-family:Fraunces,serif;font-size:clamp(2.6rem,9vw,4.8rem);line-height:1.02;font-weight:700}h1 em{color:#f2b183}
+.hero p{font-size:1.13rem;margin:18px 0 26px;color:#eef3e6}
+section{padding:66px 5vw}h2{font-family:Fraunces,serif;font-size:clamp(2rem,6vw,2.9rem);color:var(--bosque);margin-bottom:8px}h2 em{color:var(--terra)}
+.sub{color:#5c6b52;margin-bottom:28px;max-width:640px}
+.filtros{display:grid;gap:16px;background:#fff;border:1px solid #e2d9c3;border-radius:18px;padding:20px;margin-bottom:28px}
+.filtros b{display:block;margin-bottom:9px;color:var(--bosque)}
+.chips{display:flex;gap:9px;flex-wrap:wrap}
+.chips button{font-family:inherit;font-weight:600;padding:9px 17px;border-radius:999px;border:1.5px solid var(--bosque);background:#fff;color:var(--bosque);cursor:pointer}
+.chips button.activo{background:var(--bosque);color:#fff}
+.grid{display:grid;gap:18px}
+.card{background:#fff;border-radius:18px;overflow:hidden;border:1px solid #e8dfca;transition:.25s}.card:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(30,70,52,.16)}
+.card .top{height:120px;display:grid;place-items:center;font-size:3.4rem}
+.card .cuerpo{padding:20px}.card h3{font-family:Fraunces,serif;font-size:1.25rem;color:var(--bosque)}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.meta span{background:#eef3e6;color:#43543c;font-size:.8rem;font-weight:600;padding:4px 10px;border-radius:999px}
+.card p{color:#5c6b52;font-size:.94rem;margin-bottom:14px}
+.fila{display:flex;justify-content:space-between;align-items:center}
+.precio{font-family:Fraunces,serif;font-size:1.4rem;color:var(--terra);font-weight:700}
+.add{background:var(--bosque);color:#fff;border:0;padding:10px 17px;border-radius:4px 14px 4px 14px;font-weight:700;cursor:pointer;font-family:inherit}
+.sin{text-align:center;color:#5c6b52;padding:36px;font-size:1.05rem}
+.carrito{background:var(--bosque);color:#eef3e6;border-radius:24px;padding:32px;margin:0 5vw}
+.carrito h2{color:#fff}.carrito ul{list-style:none;padding:0;margin:16px 0}.carrito li{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px dashed rgba(255,255,255,.3)}
+.quitar{background:none;border:0;color:#f2b183;cursor:pointer;font-weight:700}
+.total{font-family:Fraunces,serif;font-size:1.7rem;margin:14px 0}
+.split{display:grid;gap:30px;align-items:center}.split img{width:100%;height:400px;object-fit:cover;border-radius:24px 4px 24px 4px}
+.servicios{display:grid;gap:16px}
+.scard{border-top:3px solid var(--terra);background:#fff;padding:24px;border-radius:0 0 16px 16px}.scard h3{font-family:Fraunces,serif;color:var(--bosque);margin-bottom:7px}.scard p{color:#5c6b52}
+footer{background:#142d20;color:#cfe0c8;padding:42px 5vw;text-align:center}footer a{color:#f2b183}
+.muestra{font-size:.82rem;opacity:.75;margin-top:14px}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;background:#25d366;color:#fff;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;font-size:1.7rem;text-decoration:none;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s}.reveal.visible{opacity:1;transform:none}
+@media(min-width:860px){nav{display:flex}.grid{grid-template-columns:repeat(3,1fr)}.filtros{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr 1fr}.servicios{grid-template-columns:repeat(3,1fr)}}
+</style></head><body>
+<header><div class="logo">🌿 Verde <em>Vivo</em></div><nav><a href="#plantas">Plantas</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a></nav><a class="btn" href="#plantas">Comprar</a></header>
+
+<div class="hero"><img class="fondo" src="assets/foto1.jpg" alt="Invernadero lleno de plantas verdes">
+<div class="hero-in"><h1>Tu casa, <em>más viva</em> que nunca</h1>
+<p>Plantas tropicales, frutales y de interior cultivadas en Jarabacoa. Te ayudamos a elegir según la luz de tu espacio y te las llevamos a casa.</p>
+<a class="btn" href="#plantas">Ver plantas</a> <a class="btn verde" href="https://wa.me/18095550144?text=Hola%20Verde%20Vivo%2C%20quiero%20una%20planta" target="_blank" rel="noopener">WhatsApp</a></div></div>
+
+<section id="plantas"><h2 class="reveal">Encuentra tu <em>planta ideal</em></h2><p class="sub reveal">Filtra por la luz que tienes y el tamaño que buscas. Agrega al carrito y pide por WhatsApp.</p>
+<div class="filtros reveal">
+<div><b>☀️ Luz disponible</b><div class="chips" id="f-luz"><button class="activo" data-v="todas">Toda</button><button data-v="sol">Sol directo</button><button data-v="media">Media sombra</button><button data-v="interior">Interior</button></div></div>
+<div><b>📏 Tamaño</b><div class="chips" id="f-tam"><button class="activo" data-v="todos">Todos</button><button data-v="pequena">Pequeña</button><button data-v="mediana">Mediana</button><button data-v="grande">Grande</button></div></div>
+</div>
+<div class="grid" id="grid"></div><p class="sin" id="sin" style="display:none">No hay plantas con esa combinación. Prueba otro filtro 🌱</p></section>
+
+<div class="carrito reveal"><h2>🧺 Tu canasta verde</h2><p id="vacio">Tu canasta está vacía. Elige tu primera planta.</p><ul id="lista"></ul>
+<div class="total" id="total"></div><button class="btn" id="pedir" disabled style="opacity:.5">Pedir por WhatsApp</button></div>
+
+<section id="servicios"><h2 class="reveal">Servicios del <em>vivero</em></h2><p class="sub reveal">Sembramos, diseñamos y cuidamos contigo.</p>
+<div class="servicios">
+<div class="scard reveal"><h3>🏡 Diseño de jardines</h3><p>Visita y propuesta según tu espacio y presupuesto. Desde <b>RD$8,500</b>.</p></div>
+<div class="scard reveal"><h3>🪴 Trasplante y macetas</h3><p>Macetas de barro y cerámica, tierra abonada y trasplante gratis al comprar.</p></div>
+<div class="scard reveal"><h3>🚚 Entrega e instalación</h3><p>Llevamos e instalamos tus plantas en Jarabacoa, La Vega y Santiago.</p></div>
+</div></section>
+
+<section class="split"><img class="reveal" src="assets/foto2.jpg" alt="Plantas tropicales en macetas de barro">
+<div class="reveal"><h2>Verde que <em>se queda</em></h2><p class="sub">“Me recomendaron la monstera para mi sala con poca luz y está hermosa. Se nota que saben de plantas de verdad.” — <b>Carmen R., Jarabacoa</b></p>
+<p class="sub">📍 Carretera Jarabacoa–Constanza km 3, Jarabacoa<br>🕘 Lun–Dom 8:00 a.m.–6:00 p.m.<br>📱 809-555-0144</p>
+<a class="btn verde" href="https://wa.me/18095550144?text=Hola%20Verde%20Vivo" target="_blank" rel="noopener">Escríbenos</a></div></section>
+
+<footer id="contacto"><p><b>Verde Vivo Vivero</b> · Jarabacoa, República Dominicana · <a href="https://wa.me/18095550144" target="_blank" rel="noopener">809-555-0144</a></p>
+<p class="muestra">Página de muestra — negocio ficticio</p></footer>
+<a class="wa" href="https://wa.me/18095550144?text=Hola%20Verde%20Vivo" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+<script>
+const plantas=[
+{n:"Monstera deliciosa",luz:"interior",tam:"grande",i:"🌿",bg:"#dcebd2",p:1850,d:"La reina del interior, hojas enormes y fácil cuidado."},
+{n:"Pothos dorado colgante",luz:"interior",tam:"pequena",i:"🍃",bg:"#e6efc8",p:450,d:"Perfecto para repisas, crece rapidísimo."},
+{n:"Sansevieria (lengua de suegra)",luz:"media",tam:"mediana",i:"🪴",bg:"#d8e6d0",p:750,d:"Casi indestructible, purifica el aire."},
+{n:"Palma areca",luz:"media",tam:"grande",i:"🌴",bg:"#cfe8c9",p:2400,d:"Toque tropical para salas amplias."},
+{n:"Helecho de Boston",luz:"media",tam:"mediana",i:"🌱",bg:"#e2efdb",p:680,d:"Frondoso y elegante, ama la humedad."},
+{n:"Buganvilia fucsia",luz:"sol",tam:"grande",i:"🌺",bg:"#f6d9e2",p:1200,d:"Flores todo el año para cercas y pérgolas."},
+{n:"Limón persa injertado",luz:"sol",tam:"mediana",i:"🍋",bg:"#f3ecc0",p:950,d:"Produce en maceta grande o en tierra."},
+{n:"Aguacate Hass injertado",luz:"sol",tam:"grande",i:"🥑",bg:"#d9e8bd",p:1500,d:"Fruta en 2–3 años con buen sol."},
+{n:"Suculenta echeveria",luz:"sol",tam:"pequena",i:"🌵",bg:"#f0e3cf",p:300,d:"Miniatura adorable, riego cada 15 días."},
+{n:"Orquídea phalaenopsis",luz:"interior",tam:"pequena",i:"🌸",bg:"#f3e2ee",p:1350,d:"Floración de meses junto a una ventana."},
+{n:"Crotón multicolor",luz:"sol",tam:"mediana",i:"🍂",bg:"#f6dfc4",p:820,d:"Hojas rojas y amarillas que alegran todo."},
+{n:"Ficus lyrata",luz:"interior",tam:"grande",i:"🌳",bg:"#d3e4c6",p:3200,d:"El árbol de interior más buscado."}];
+const luzTxt={sol:"☀️ Sol directo",media:"⛅ Media sombra",interior:"🏠 Interior"};
+const tamTxt={pequena:"Pequeña",mediana:"Mediana",grande:"Grande"};
+const grid=document.getElementById('grid'),lista=document.getElementById('lista'),totalEl=document.getElementById('total'),vacio=document.getElementById('vacio'),pedir=document.getElementById('pedir'),sin=document.getElementById('sin');
+let carrito=[],fLuz='todas',fTam='todos';const fmt=n=>'RD$'+n.toLocaleString('es-DO');
+function pintar(){const vis=plantas.filter(p=>(fLuz==='todas'||p.luz===fLuz)&&(fTam==='todos'||p.tam===fTam));
+sin.style.display=vis.length?'none':'block';
+grid.innerHTML=vis.map(p=>{const i=plantas.indexOf(p);return `<article class="card"><div class="top" style="background:${p.bg}">${p.i}</div><div class="cuerpo"><h3>${p.n}</h3><div class="meta"><span>${luzTxt[p.luz]}</span><span>${tamTxt[p.tam]}</span></div><p>${p.d}</p><div class="fila"><span class="precio">${fmt(p.p)}</span><button class="add" data-i="${i}">Agregar +</button></div></div></article>`}).join('');
+grid.querySelectorAll('.add').forEach(b=>b.onclick=()=>{carrito.push(plantas[+b.dataset.i]);pintarCarrito();b.textContent='¡En tu canasta! ✓';setTimeout(()=>b.textContent='Agregar +',1200)});}
+function pintarCarrito(){vacio.style.display=carrito.length?'none':'block';
+lista.innerHTML=carrito.map((p,i)=>`<li><span>${p.i} ${p.n}</span><span>${fmt(p.p)} <button class="quitar" data-i="${i}">✕</button></span></li>`).join('');
+lista.querySelectorAll('.quitar').forEach(b=>b.onclick=()=>{carrito.splice(+b.dataset.i,1);pintarCarrito()});
+const t=carrito.reduce((s,p)=>s+p.p,0);
+totalEl.textContent=carrito.length?`Total: ${fmt(t)}${t>=3000?' · Entrega gratis 🎉':' · Entrega RD$300'}`:'';
+pedir.disabled=!carrito.length;pedir.style.opacity=carrito.length?1:.5;}
+pedir.onclick=()=>{const t=carrito.reduce((s,p)=>s+p.p,0);
+const msg=`Hola Verde Vivo 🌿 Quiero pedir:\n`+carrito.map(p=>`• ${p.n} — ${fmt(p.p)}`).join('\n')+`\nTotal: ${fmt(t)}${t>=3000?' (entrega gratis)':' + entrega RD$300'}`;
+window.open('https://wa.me/18095550144?text='+encodeURIComponent(msg),'_blank')};
+function filtro(id,set){document.getElementById(id).addEventListener('click',e=>{if(e.target.tagName!=='BUTTON')return;e.currentTarget.querySelectorAll('button').forEach(b=>b.classList.remove('activo'));e.target.classList.add('activo');set(e.target.dataset.v);pintar()})}
+filtro('f-luz',v=>fLuz=v);filtro('f-tam',v=>fTam=v);
+pintar();pintarCarrito();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
