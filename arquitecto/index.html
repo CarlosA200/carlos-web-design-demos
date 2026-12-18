@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estudio Cota 9 — Arquitectura en Santo Domingo</title>
+<meta name="description" content="Diseño de viviendas, locales comerciales y remodelaciones. Proyectos, proceso y cotización estimada por metro cuadrado.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Inter,sans-serif;color:#1c1c1c;background:#e9e7e2;overflow-x:hidden}
+:root{--bronce:#b08d57;--negro:#141414;--concreto:#e9e7e2}
+header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:20px 5vw;color:#fff;mix-blend-mode:difference}
+.logo{font-family:Oswald;font-size:1.3rem;letter-spacing:.22em;text-transform:uppercase}.logo span{color:var(--bronce)}
+nav{display:none;gap:30px}nav a{color:#fff;text-decoration:none;letter-spacing:.18em;text-transform:uppercase;font-size:.8rem}
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;color:#fff}
+.hero img.fondo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(25%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(10,10,10,.86))}
+.hero-in{position:relative;z-index:2;padding:70px 5vw;width:100%}
+.kicker{letter-spacing:.34em;text-transform:uppercase;font-size:.8rem;color:var(--bronce);margin-bottom:16px}
+h1{font-family:Oswald;font-weight:500;text-transform:uppercase;font-size:clamp(2.7rem,10vw,6rem);line-height:1.02;letter-spacing:.01em}
+.hero p{font-weight:300;font-size:1.12rem;margin:20px 0 30px;max-width:560px;line-height:1.65;color:#e8e4da}
+.btn{display:inline-block;background:var(--bronce);color:#141414;padding:15px 32px;letter-spacing:.16em;text-transform:uppercase;font-size:.85rem;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:.25s}.btn:hover{background:#c9a46e}
+.btn.linea{background:transparent;color:#fff;border:1px solid #fff}
+section{padding:80px 5vw}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;border-bottom:2px solid var(--negro);padding-bottom:18px;margin-bottom:36px;flex-wrap:wrap}
+h2{font-family:Oswald;font-weight:500;text-transform:uppercase;font-size:clamp(2rem,6.5vw,3.2rem);line-height:1.05}
+.num{font-family:Oswald;color:var(--bronce);font-size:1.1rem;letter-spacing:.2em}
+.sub{color:#55524b;max-width:620px;line-height:1.65;font-weight:300}
+.filtros{display:flex;gap:0;flex-wrap:wrap;margin-bottom:34px;border:1px solid var(--negro);width:fit-content;max-width:100%}
+.filtros button{font-family:inherit;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem;padding:13px 22px;background:transparent;border:0;border-right:1px solid var(--negro);cursor:pointer;color:var(--negro)}
+.filtros button:last-child{border-right:0}
+.filtros button.activo{background:var(--negro);color:#fff}
+.grid{display:grid;gap:2px;background:#cfccc4;border:1px solid #cfccc4}
+.proyecto{background:var(--concreto);padding:0;overflow:hidden}
+.proyecto .visual{height:230px;display:grid;place-items:center;font-size:4.6rem;position:relative}
+.proyecto .visual::after{content:attr(data-ano);position:absolute;top:14px;right:16px;font-family:Oswald;letter-spacing:.2em;color:rgba(20,20,20,.55)}
+.proyecto .info{padding:24px;border-top:1px solid #cfccc4}
+.proyecto h3{font-family:Oswald;font-weight:500;text-transform:uppercase;font-size:1.35rem;letter-spacing:.04em}
+.proyecto .meta{color:var(--bronce);letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;margin:8px 0}
+.proyecto p{color:#55524b;font-weight:300;line-height:1.6;font-size:.95rem}
+.oscura{background:var(--negro);color:#ece8df}.oscura .sec-head{border-color:#ece8df}.oscura .sub{color:#b9b4a8}
+.cotizador{display:grid;gap:36px}
+label{letter-spacing:.16em;text-transform:uppercase;font-size:.8rem;display:block;margin-bottom:10px;color:#b9b4a8}
+select,input{width:100%;background:#1f1f1f;color:#fff;border:1px solid #3a3a3a;padding:15px;font-family:inherit;font-size:1rem;border-radius:0}
+select:focus,input:focus{outline:1px solid var(--bronce)}
+input[type=range]{padding:0;accent-color:var(--bronce)}
+.valor{color:var(--bronce);font-family:Oswald;font-size:1.2rem}
+.resultado{border:1px solid var(--bronce);padding:32px;text-align:left}
+.resultado .rango{font-family:Oswald;font-size:clamp(1.9rem,6vw,2.8rem);color:var(--bronce);line-height:1.15}
+.resultado p{color:#b9b4a8;font-weight:300;line-height:1.6;margin:12px 0 22px}
+.proceso{display:grid;gap:2px;background:#cfccc4;border:1px solid #cfccc4}
+.paso{background:var(--concreto);padding:30px}.paso .n{font-family:Oswald;font-size:2.4rem;color:var(--bronce)}
+.paso h3{font-family:Oswald;font-weight:500;text-transform:uppercase;letter-spacing:.06em;margin:10px 0 8px}
+.paso p{color:#55524b;font-weight:300;line-height:1.6}
+.split{display:grid;gap:36px;align-items:center}.split img{width:100%;height:440px;object-fit:cover;filter:grayscale(20%)}
+.cita{font-family:Oswald;font-weight:400;text-transform:uppercase;font-size:clamp(1.5rem,4.5vw,2.2rem);line-height:1.3;margin-bottom:18px}
+footer{background:var(--negro);color:#b9b4a8;padding:48px 5vw;text-align:center;font-weight:300}footer a{color:var(--bronce)}
+.muestra{font-size:.82rem;opacity:.7;margin-top:14px}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;background:#25d366;color:#fff;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;font-size:1.7rem;text-decoration:none;box-shadow:0 10px 24px rgba(0,0,0,.4)}
+.reveal{opacity:0;transform:translateY(26px);transition:.8s}.reveal.visible{opacity:1;transform:none}
+@media(min-width:880px){nav{display:flex}.grid{grid-template-columns:repeat(3,1fr)}.cotizador{grid-template-columns:1fr 1fr}.proceso{grid-template-columns:repeat(4,1fr)}.split{grid-template-columns:1.1fr .9fr}}
+</style></head><body>
+<header><div class="logo">Cota <span>9</span></div><nav><a href="#proyectos">Proyectos</a><a href="#cotizar">Cotizar</a><a href="#proceso">Proceso</a><a href="#contacto">Contacto</a></nav></header>
+
+<div class="hero"><img class="fondo" src="assets/foto1.jpg" alt="Casa moderna de concreto al atardecer">
+<div class="hero-in"><p class="kicker">Estudio de arquitectura · Santo Domingo</p>
+<h1>Concreto, luz<br>y proporción</h1>
+<p>Diseñamos viviendas, locales y remodelaciones que envejecen bien: materiales honestos, ventilación natural y espacios pensados para el clima caribeño.</p>
+<a class="btn" href="#cotizar">Cotizar mi proyecto</a> <a class="btn linea" href="#proyectos">Ver proyectos</a></div></div>
+
+<section id="proyectos"><div class="sec-head reveal"><h2>Proyectos</h2><span class="num">01 / Obra seleccionada</span></div>
+<div class="filtros reveal" id="filtros"><button class="activo" data-f="todos">Todos</button><button data-f="vivienda">Vivienda</button><button data-f="comercial">Comercial</button><button data-f="remodelacion">Remodelación</button></div>
+<div class="grid" id="grid"></div></section>
+
+<section class="oscura" id="cotizar"><div class="sec-head reveal"><h2>Cotización estimada</h2><span class="num">02 / Por m²</span></div>
+<p class="sub reveal" style="margin-bottom:36px">Mueve los controles y obtén un rango de inversión para diseño + construcción. Es una estimación inicial; el presupuesto final sale del anteproyecto.</p>
+<div class="cotizador reveal">
+<div>
+<label>Tipo de proyecto</label>
+<select id="tipo"><option value="vivienda">Vivienda nueva</option><option value="comercial">Local comercial</option><option value="remodelacion">Remodelación</option></select>
+<label style="margin-top:26px">Área de construcción: <span class="valor" id="areaVal">180 m²</span></label>
+<input type="range" id="area" min="40" max="800" step="10" value="180">
+<label style="margin-top:26px">Nivel de terminaciones</label>
+<select id="nivel"><option value="esencial">Esencial — materiales locales</option><option value="media" selected>Media — equilibrio diseño/costo</option><option value="alta">Alta — materiales premium</option></select>
+<label style="margin-top:26px">Ubicación</label>
+<select id="zona"><option>Santo Domingo</option><option>Santiago</option><option>Punta Cana / Bávaro</option><option>Otra provincia</option></select>
+</div>
+<div class="resultado">
+<p style="letter-spacing:.2em;text-transform:uppercase;font-size:.8rem;color:#b9b4a8">Inversión estimada</p>
+<div class="rango" id="rango">RD$ —</div>
+<p id="detalle"></p>
+<button class="btn" id="enviar">Enviar por WhatsApp</button>
+</div></div></section>
+
+<section id="proceso"><div class="sec-head reveal"><h2>Proceso</h2><span class="num">03 / Cómo trabajamos</span></div>
+<div class="proceso">
+<div class="paso reveal"><div class="n">01</div><h3>Escucha</h3><p>Visita al terreno, programa de necesidades y presupuesto realista.</p></div>
+<div class="paso reveal"><div class="n">02</div><h3>Anteproyecto</h3><p>Plantas, renders y estimado de obra antes de comprometerte.</p></div>
+<div class="paso reveal"><div class="n">03</div><h3>Planos y permisos</h3><p>Planos constructivos y gestión ante el ayuntamiento.</p></div>
+<div class="paso reveal"><div class="n">04</div><h3>Supervisión</h3><p>Acompañamiento en obra hasta la entrega de llaves.</p></div>
+</div></section>
+
+<section class="split"><img class="reveal" src="assets/foto2.jpg" alt="Maqueta de un proyecto sobre la mesa del estudio">
+<div class="reveal"><p class="cita">“Entendieron exactamente la casa que queríamos y el presupuesto se respetó.”</p>
+<p class="sub">— Familia Herrera, Casa Loma, Jarabacoa</p>
+<p class="sub" style="margin-top:22px">📍 Calle El Conde 210, Zona Colonial, Santo Domingo<br>🕘 Lun–Vie 9:00 a.m.–6:00 p.m. (con cita)<br>📱 809-555-0177</p>
+<a class="btn" href="https://wa.me/18095550177?text=Hola%20Estudio%20Cota%209%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener" style="margin-top:24px">Agendar reunión</a></div></section>
+
+<footer id="contacto"><p><b>Estudio Cota 9 Arquitectura</b> · Santo Domingo, República Dominicana · <a href="https://wa.me/18095550177" target="_blank" rel="noopener">809-555-0177</a></p>
+<p class="muestra">Página de muestra — negocio ficticio</p></footer>
+<a class="wa" href="https://wa.me/18095550177?text=Hola%20Estudio%20Cota%209" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+<script>
+const proyectos=[
+{n:"Casa Loma",t:"vivienda",i:"🏠",bg:"#d8d2c4",ano:"2025",meta:"Vivienda · Jarabacoa · 240 m²",d:"Concreto visto y madera local orientados a la brisa de la montaña."},
+{n:"Casa Patio",t:"vivienda",i:"🌴",bg:"#cfd4c2",ano:"2024",meta:"Vivienda · Santo Domingo · 310 m²",d:"Un patio interior que ventila e ilumina toda la casa."},
+{n:"Villa Brisa",t:"vivienda",i:"🌊",bg:"#c9d2d6",ano:"2025",meta:"Vivienda · Las Terrenas · 380 m²",d:"Volúmenes blancos frente al mar, sombra profunda todo el día."},
+{n:"Café Meridian",t:"comercial",i:"☕",bg:"#ddd0bd",ano:"2024",meta:"Comercial · Piantini · 160 m²",d:"Barra de concreto y luz cálida para 48 comensales."},
+{n:"Oficinas Prisma",t:"comercial",i:"🏢",bg:"#d2d2d8",ano:"2023",meta:"Comercial · Naco · 620 m²",d:"Planta libre flexible para equipos que crecen."},
+{n:"Clínica Dental Aura",t:"comercial",i:"🦷",bg:"#d8e2de",ano:"2025",meta:"Comercial · Santiago · 210 m²",d:"Calma y luz natural en cada consultorio."},
+{n:"Apartamento Colonial",t:"remodelacion",i:"🪟",bg:"#e0d6c2",ano:"2024",meta:"Remodelación · Zona Colonial · 120 m²",d:"Fachada histórica restaurada, interior completamente nuevo."},
+{n:"Cocina Abierta Gascue",t:"remodelacion",i:"🍳",bg:"#e4d9ce",ano:"2025",meta:"Remodelación · Gascue · 45 m²",d:"Tres muros menos, una cocina que reúne a la familia."},
+{n:"Terraza Mirador",t:"remodelacion",i:"🌇",bg:"#dccdbb",ano:"2023",meta:"Remodelación · Arroyo Hondo · 90 m²",d:"Pérgola de acero y deck para atardeceres todo el año."}];
+const grid=document.getElementById('grid');
+function pintar(f='todos'){grid.innerHTML=proyectos.filter(p=>f==='todos'||p.t===f).map(p=>
+`<article class="proyecto"><div class="visual" style="background:${p.bg}" data-ano="${p.ano}">${p.i}</div><div class="info"><h3>${p.n}</h3><p class="meta">${p.meta}</p><p>${p.d}</p></div></article>`).join('');}
+document.getElementById('filtros').addEventListener('click',e=>{if(e.target.tagName!=='BUTTON')return;
+document.querySelectorAll('#filtros button').forEach(b=>b.classList.remove('activo'));e.target.classList.add('activo');pintar(e.target.dataset.f)});
+pintar();
+const tipo=document.getElementById('tipo'),area=document.getElementById('area'),nivel=document.getElementById('nivel'),zona=document.getElementById('zona');
+const precioM2={vivienda:52000,comercial:46000,remodelacion:34000};
+const factorNivel={esencial:.82,media:1,alta:1.38};
+const tipoTxt={vivienda:'Vivienda nueva',comercial:'Local comercial',remodelacion:'Remodelación'};
+const fmt=n=>'RD$'+Math.round(n).toLocaleString('es-DO');
+function cotizar(){const a=+area.value;document.getElementById('areaVal').textContent=a+' m²';
+const base=precioM2[tipo.value]*factorNivel[nivel.value]*a;
+document.getElementById('rango').textContent=fmt(base*.92)+' – '+fmt(base*1.12);
+document.getElementById('detalle').textContent=`${tipoTxt[tipo.value]} de ${a} m² en ${zona.value}, terminaciones nivel ${nivel.value}. Incluye diseño arquitectónico y construcción llave en mano. No incluye terreno ni permisos.`;}
+[tipo,area,nivel,zona].forEach(el=>el.oninput=cotizar);cotizar();
+document.getElementById('enviar').onclick=()=>{
+const msg=`Hola Estudio Cota 9 🏛️ Quiero cotizar un proyecto.\nTipo: ${tipoTxt[tipo.value]}\nÁrea: ${area.value} m²\nTerminaciones: ${nivel.value}\nUbicación: ${zona.value}\nEstimado en la página: ${document.getElementById('rango').textContent}\n¿Podemos agendar una reunión?`;
+window.open('https://wa.me/18095550177?text='+encodeURIComponent(msg),'_blank')};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
