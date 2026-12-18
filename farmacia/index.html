@@ -1,0 +1,242 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Farmacia VidaPlena — Domicilio en Santo Domingo Este</title><meta name="description" content="Medicamentos, cuidado personal y productos para tu familia con entrega a domicilio en 45 minutos. Busca, agrega y pide por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+:root{--verde:#0e7c4a;--verde2:#095c36;--verde-claro:#e6f4ec;--ink:#12291d;--gris:#5b6f64;--linea:#dce8df;--ambar:#f5a623}
+body{font-family:"Public Sans",system-ui,sans-serif;background:#fbfdfb;color:var(--ink);line-height:1.55;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}.wrap{width:min(1180px,94%);margin:auto}
+.barra-top{background:var(--verde2);color:#fff;font-size:.88rem;font-weight:600;padding:8px 0;text-align:center}
+header{position:sticky;top:0;z-index:60;background:#ffffffF2;backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:12px 0;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.3rem;letter-spacing:-.02em}
+.cruz{width:38px;height:38px;border-radius:11px;background:var(--verde);display:grid;place-items:center;color:#fff;font-size:1.4rem;font-weight:900;flex:none}
+.logo span{color:var(--verde)}
+.nav nav{display:none;gap:24px;font-weight:600}.nav nav a:hover{color:var(--verde)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--verde);color:#fff;font-weight:700;padding:12px 22px;border-radius:12px;border:2px solid var(--verde);cursor:pointer;font:inherit;transition:all .18s}
+.btn:hover{background:var(--verde2);border-color:var(--verde2)}
+.btn.linea{background:#fff;color:var(--verde2)}.btn.linea:hover{background:var(--verde-claro)}
+.btn-carrito{position:relative}
+.cuenta{position:absolute;top:-9px;right:-9px;background:var(--ambar);color:#3a2700;font-size:.78rem;font-weight:900;min-width:24px;height:24px;border-radius:999px;display:grid;place-items:center;padding:0 6px;border:2px solid #fff}
+.hero{padding:46px 0 56px;background:linear-gradient(180deg,var(--verde-claro),#fbfdfb)}
+.hero-grid{display:grid;gap:36px;align-items:center;grid-template-columns:minmax(0,1fr)}.hero-grid>*{min-width:0}
+.pill{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--linea);border-radius:999px;padding:6px 14px;font-weight:700;font-size:.88rem;color:var(--verde2)}
+.punto{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px #22c55e2b}
+.hero h1{font-size:clamp(2.3rem,7vw,3.9rem);font-weight:900;letter-spacing:-.03em;line-height:1.06;margin:16px 0}
+.hero h1 span{color:var(--verde)}
+.hero p{font-size:1.1rem;color:var(--gris);max-width:33rem}
+.buscador-hero{display:flex;gap:10px;margin-top:26px;background:#fff;border:2px solid var(--linea);border-radius:16px;padding:8px;box-shadow:0 14px 34px #0e7c4a14}
+.buscador-hero input{flex:1;border:0;font:inherit;font-size:1rem;padding:8px 10px;min-width:0;background:transparent;color:var(--ink)}
+.buscador-hero input:focus{outline:none}
+.hero-datos{display:flex;gap:28px;margin-top:26px;flex-wrap:wrap}
+.hero-datos b{font-size:1.35rem;font-weight:900;display:block}.hero-datos span{font-size:.85rem;color:var(--gris);font-weight:600}
+.hero-foto img{border-radius:24px;aspect-ratio:4/3;object-fit:cover;width:100%;box-shadow:0 24px 50px #12291d26}
+section{padding:60px 0}
+.sec-head{max-width:40rem;margin-bottom:28px}.sec-head h2{font-size:clamp(1.9rem,5vw,2.7rem);font-weight:900;letter-spacing:-.02em;margin:8px 0}
+.kicker{font-weight:800;text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;color:var(--verde)}
+.controles{display:grid;gap:14px;margin-bottom:24px}
+.buscador{display:flex;align-items:center;gap:10px;background:#fff;border:2px solid var(--linea);border-radius:14px;padding:12px 16px}
+.buscador input{flex:1;border:0;font:inherit;font-size:1rem;min-width:0;background:transparent;color:var(--ink)}
+.buscador input:focus{outline:none}
+.cats{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}.cats::-webkit-scrollbar{display:none}
+.cat{flex:none;border:2px solid var(--linea);background:#fff;border-radius:999px;padding:9px 18px;font:inherit;font-weight:700;cursor:pointer;color:var(--gris);transition:all .15s}
+.cat[aria-pressed="true"]{background:var(--verde);border-color:var(--verde);color:#fff}
+.resultados{font-weight:700;color:var(--gris);margin-bottom:16px}
+.grid{display:grid;gap:16px}
+.prod{background:#fff;border:1px solid var(--linea);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:6px;transition:box-shadow .2s,transform .2s}
+.prod:hover{box-shadow:0 16px 36px #12291d14;transform:translateY(-3px)}
+.prod .icono{font-size:2rem;background:var(--verde-claro);width:58px;height:58px;border-radius:16px;display:grid;place-items:center}
+.prod .cat-tag{font-size:.75rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--verde)}
+.prod h3{font-size:1.05rem;font-weight:800;line-height:1.3}
+.prod p{color:var(--gris);font-size:.92rem}
+.prod .fila{margin-top:auto;padding-top:12px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.precio{font-weight:900;font-size:1.2rem}.precio small{display:block;font-size:.75rem;color:var(--gris);font-weight:600}
+.agregar{background:var(--verde);color:#fff;border:0;border-radius:11px;padding:10px 16px;font:inherit;font-weight:700;cursor:pointer;transition:background .15s}
+.agregar:hover{background:var(--verde2)}.agregar.en-carrito{background:var(--verde-claro);color:var(--verde2)}
+.sin-resultados{grid-column:1/-1;text-align:center;padding:44px 20px;background:#fff;border:2px dashed var(--linea);border-radius:18px;color:var(--gris);font-weight:600}
+.servicios{display:grid;gap:16px}
+.serv{background:var(--verde-claro);border-radius:20px;padding:26px}
+.serv .icono{font-size:1.9rem}.serv h3{font-weight:900;margin:10px 0 6px}.serv p{color:#33503f}
+.receta{display:grid;gap:30px;align-items:center;background:#fff;border:1px solid var(--linea);border-radius:26px;padding:30px}
+.receta img{border-radius:18px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.drawer-fondo{position:fixed;inset:0;background:#12291d88;z-index:80;opacity:0;pointer-events:none;transition:opacity .25s}
+.drawer{position:fixed;top:0;right:0;height:100dvh;width:min(420px,94vw);background:#fff;z-index:90;transform:translateX(105%);transition:transform .3s;display:flex;flex-direction:column;box-shadow:-20px 0 50px #12291d33}
+body.carrito-abierto .drawer{transform:none}body.carrito-abierto .drawer-fondo{opacity:1;pointer-events:auto}
+.drawer header{position:static;display:flex;justify-content:space-between;align-items:center;padding:20px 22px;border-bottom:1px solid var(--linea)}
+.drawer h2{font-size:1.3rem;font-weight:900}
+.cerrar{background:var(--verde-claro);border:0;width:38px;height:38px;border-radius:50%;font-size:1.1rem;cursor:pointer;font-weight:900}
+.drawer-items{flex:1;overflow-y:auto;padding:18px 22px;display:grid;gap:14px;align-content:start}
+.item{display:flex;gap:12px;align-items:center;border:1px solid var(--linea);border-radius:14px;padding:12px}
+.item .icono{font-size:1.5rem;background:var(--verde-claro);width:46px;height:46px;border-radius:12px;display:grid;place-items:center;flex:none}
+.item b{font-size:.95rem;line-height:1.3;display:block}.item small{color:var(--gris);font-weight:600}
+.qty{display:inline-flex;align-items:center;gap:10px;margin-top:6px}
+.qty button{width:28px;height:28px;border-radius:8px;border:2px solid var(--linea);background:#fff;font-weight:900;cursor:pointer;line-height:1}
+.drawer-pie{border-top:1px solid var(--linea);padding:20px 22px;display:grid;gap:10px}
+.fila-total{display:flex;justify-content:space-between;font-weight:700;color:var(--gris)}
+.fila-total.grande{font-size:1.25rem;color:var(--ink);font-weight:900}
+.drawer-pie .btn{justify-content:center;width:100%}
+.nota{font-size:.86rem;color:var(--gris);text-align:center}
+footer{background:var(--ink);color:#cfe3d6;padding:44px 0 28px}
+footer .logo{color:#fff}
+.pie{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.muestra{opacity:.6;font-size:.85rem;margin-top:26px;border-top:1px solid #ffffff26;padding-top:16px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:none}
+@media(min-width:820px){.nav nav{display:flex}.hero-grid{grid-template-columns:1.05fr .95fr}.grid{grid-template-columns:repeat(3,1fr)}.servicios{grid-template-columns:repeat(3,1fr)}.receta{grid-template-columns:1fr 1fr;padding:40px}}
+@media(max-width:560px){.grid{grid-template-columns:1fr 1fr;gap:12px}.prod{padding:15px}.prod .fila{flex-direction:column;align-items:stretch}.agregar{width:100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<div class="barra-top">🛵 Domicilio gratis en pedidos desde RD$800 · Entrega promedio 45 minutos</div>
+<header><div class="wrap nav">
+<a class="logo" href="#"><span class="cruz">✚</span>Vida<span>Plena</span></a>
+<nav><a href="#catalogo">Productos</a><a href="#servicios">Servicios</a><a href="#receta">Tu receta</a><a href="#contacto">Contacto</a></nav>
+<button class="btn btn-carrito" id="abrirCarrito" type="button">🛒 Mi pedido<span class="cuenta" id="cuentaCarrito" hidden>0</span></button>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div>
+<span class="pill"><span class="punto"></span> Abierto ahora · hasta las 11 p.m.</span>
+<h1>Tu farmacia de barrio, <span>en tu puerta.</span></h1>
+<p>Busca tu medicamento o producto de cuidado, agrégalo al pedido y te lo llevamos a casa. Sin filas, sin salir, con farmacéutico que te orienta por WhatsApp.</p>
+<form class="buscador-hero" id="formHero">
+<input type="search" id="buscaHero" placeholder="Busca: acetaminofén, pañales, vitaminas…" aria-label="Buscar producto">
+<button class="btn" type="submit">Buscar</button>
+</form>
+<div class="hero-datos">
+<div><b>45 min</b><span>entrega promedio</span></div>
+<div><b>+2,400</b><span>productos en tienda</span></div>
+<div><b>7 días</b><span>a la semana</span></div>
+</div>
+</div>
+<div class="hero-foto"><img src="assets/foto2.jpg" alt="Farmacéutico entregando un pedido a una clienta en el mostrador"></div>
+</div></section>
+
+<section id="catalogo"><div class="wrap">
+<div class="sec-head reveal"><span class="kicker">Catálogo</span><h2>Busca y agrega a tu pedido</h2><p>Precios en pesos dominicanos. Los medicamentos con receta se confirman por WhatsApp antes de despachar.</p></div>
+<div class="controles reveal">
+<div class="buscador">🔎<input type="search" id="buscador" placeholder="Escribe el nombre del producto…" aria-label="Buscar en el catálogo"></div>
+<div class="cats" id="cats" role="group" aria-label="Categorías"></div>
+</div>
+<p class="resultados" id="resultados"></p>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="servicios" style="padding-top:8px"><div class="wrap">
+<div class="sec-head reveal"><span class="kicker">Más que medicamentos</span><h2>Servicios en tienda</h2></div>
+<div class="servicios">
+<div class="serv reveal"><div class="icono">🩺</div><h3>Toma de presión y glucosa</h3><p>Gratis todos los días, sin cita. Te entregamos tu registro impreso para tu médico.</p></div>
+<div class="serv reveal"><div class="icono">💉</div><h3>Vacunación</h3><p>Influenza, tétanos y más, aplicadas por personal certificado. Desde RD$450.</p></div>
+<div class="serv reveal"><div class="icono">📦</div><h3>Plan de medicamentos mensuales</h3><p>Te preparamos y llevamos tu tratamiento cada mes, con recordatorio por WhatsApp.</p></div>
+</div>
+</div></section>
+
+<section id="receta" style="padding-top:8px"><div class="wrap">
+<div class="receta reveal">
+<img src="assets/foto1.jpg" alt="Estanterías de medicamentos dentro de la farmacia">
+<div>
+<span class="kicker">¿Tienes receta?</span>
+<h2 style="font-size:clamp(1.8rem,4.5vw,2.4rem);font-weight:900;letter-spacing:-.02em;margin:8px 0">Mándanos la foto y lo preparamos</h2>
+<p style="color:var(--gris)">Envía la foto de tu receta por WhatsApp, verificamos disponibilidad y precio, y te lo llevamos a casa o lo recoges sin esperar.</p>
+<a class="btn" style="margin-top:20px" href="https://wa.me/18095550113?text=Hola%20Farmacia%20VidaPlena%2C%20les%20env%C3%ADo%20la%20foto%20de%20mi%20receta." target="_blank" rel="noopener">Enviar mi receta por WhatsApp</a>
+</div>
+</div>
+</div></section>
+</main>
+
+<footer id="contacto"><div class="wrap">
+<div class="pie">
+<div><div class="logo"><span class="cruz">✚</span>Vida<span>Plena</span></div><p style="margin-top:10px">Av. San Vicente de Paúl 88, Santo Domingo Este.<br>Lunes a sábado 7 a.m.–11 p.m. · Domingo 8 a.m.–10 p.m.</p></div>
+<div><p><b>Contacto</b><br>WhatsApp 809-555-0113<br>pedidos@vidaplena.do</p></div>
+</div>
+<p class="muestra">Página de muestra — negocio ficticio. Precios y datos de ejemplo. Esta página no sustituye la orientación de un profesional de la salud.</p>
+</div></footer>
+
+<div class="drawer-fondo" id="fondoCarrito"></div>
+<aside class="drawer" aria-label="Tu pedido">
+<header><h2>Tu pedido a domicilio</h2><button class="cerrar" id="cerrarCarrito" type="button" aria-label="Cerrar">✕</button></header>
+<div class="drawer-items" id="itemsCarrito"></div>
+<div class="drawer-pie">
+<div class="fila-total"><span>Subtotal</span><span id="subtotal">RD$0</span></div>
+<div class="fila-total"><span>Domicilio</span><span id="envio">RD$100</span></div>
+<div class="fila-total grande"><span>Total</span><span id="total">RD$0</span></div>
+<a class="btn" id="btnWhats" href="#" target="_blank" rel="noopener">Enviar pedido por WhatsApp</a>
+<p class="nota">Pagas al recibir: efectivo, tarjeta o transferencia.</p>
+</div>
+</aside>
+
+<script>
+const WA="18095550113",fmt=n=>"RD$"+n.toLocaleString("es-DO");
+const productos=[
+{n:"Acetaminofén 500 mg · 24 tabletas",c:"Medicamentos",p:185,e:"💊",d:"Para dolor y fiebre."},
+{n:"Ibuprofeno 400 mg · 20 tabletas",c:"Medicamentos",p:240,e:"💊",d:"Dolor e inflamación."},
+{n:"Antigripal día/noche · 12 cápsulas",c:"Medicamentos",p:320,e:"🤧",d:"Alivio de gripe y congestión."},
+{n:"Antiácido masticable · 30 tabletas",c:"Medicamentos",p:275,e:"🫧",d:"Acidez y reflujo ocasional."},
+{n:"Vitamina C 1000 mg efervescente",c:"Vitaminas",p:450,e:"🍊",d:"20 tabletas efervescentes."},
+{n:"Multivitamínico adulto · 60 cápsulas",c:"Vitaminas",p:890,e:"🌿",d:"Energía y defensas diarias."},
+{n:"Omega 3 · 90 cápsulas blandas",c:"Vitaminas",p:1_150,e:"🐟",d:"Salud del corazón."},
+{n:"Protector solar FPS 50 · 120 ml",c:"Cuidado personal",p:685,e:"🧴",d:"Piel sensible, sin grasa."},
+{n:"Crema hidratante corporal · 400 ml",c:"Cuidado personal",p:540,e:"🧴",d:"Con avena y vitamina E."},
+{n:"Champú anticaspa · 200 ml",c:"Cuidado personal",p:395,e:"🫧",d:"Uso diario, mentol fresco."},
+{n:"Pañales etapa 3 · 40 unidades",c:"Bebés",p:795,e:"👶",d:"De 7 a 12 kg, ultra absorbentes."},
+{n:"Toallitas húmedas · 80 unidades",c:"Bebés",p:210,e:"👶",d:"Sin alcohol, piel delicada."},
+{n:"Leche de fórmula etapa 1 · 800 g",c:"Bebés",p:1_680,e:"🍼",d:"De 0 a 6 meses."},
+{n:"Termómetro digital",c:"Equipos",p:350,e:"🌡️",d:"Lectura en 10 segundos."},
+{n:"Tensiómetro de brazo digital",c:"Equipos",p:2_450,e:"🩺",d:"Memoria para 2 usuarios."},
+{n:"Alcohol isopropílico 70% · 500 ml",c:"Primeros auxilios",p:165,e:"🧪",d:"Antiséptico para la piel."},
+{n:"Kit de curitas · 100 unidades",c:"Primeros auxilios",p:195,e:"🩹",d:"Surtidas, resistentes al agua."},
+{n:"Suero oral sabor coco · 500 ml",c:"Primeros auxilios",p:95,e:"🥥",d:"Hidratación rápida."}];
+const cats=["Todos",...new Set(productos.map(p=>p.c))];
+let catActiva="Todos",texto="",carrito=new Map();
+const $=s=>document.querySelector(s);
+const normaliza=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+$("#cats").innerHTML=cats.map(c=>`<button type="button" class="cat" data-cat="${c}" aria-pressed="${c==="Todos"}">${c}</button>`).join("");
+$("#cats").addEventListener("click",e=>{const b=e.target.closest(".cat");if(!b)return;catActiva=b.dataset.cat;
+ document.querySelectorAll(".cat").forEach(x=>x.setAttribute("aria-pressed",x===b));pintar()});
+function filtrados(){return productos.filter(p=>(catActiva==="Todos"||p.c===catActiva)&&normaliza(p.n+" "+p.d).includes(normaliza(texto)))}
+function pintar(){
+ const lista=filtrados();
+ $("#resultados").textContent=lista.length?`${lista.length} producto${lista.length>1?"s":""}${catActiva!=="Todos"?" en "+catActiva:""}${texto?` para “${texto}”`:""}`:"";
+ $("#grid").innerHTML=lista.length?lista.map(p=>{const i=productos.indexOf(p),en=carrito.get(i)||0;
+  return `<article class="prod"><div class="icono">${p.e}</div><span class="cat-tag">${p.c}</span><h3>${p.n}</h3><p>${p.d}</p>
+  <div class="fila"><div class="precio">${fmt(p.p)}<small>a domicilio hoy</small></div>
+  <button type="button" class="agregar${en?" en-carrito":""}" data-add="${i}">${en?`✓ En tu pedido (${en})`:"Agregar"}</button></div></article>`}).join("")
+ :`<div class="sin-resultados">No encontramos “${texto}” en esta categoría.<br>Escríbenos por WhatsApp y te lo conseguimos.</div>`;
+}
+$("#buscador").addEventListener("input",e=>{texto=e.target.value.trim();pintar()});
+$("#formHero").addEventListener("submit",e=>{e.preventDefault();texto=$("#buscaHero").value.trim();$("#buscador").value=texto;pintar();
+ document.querySelector("#catalogo").scrollIntoView({behavior:"smooth"})});
+$("#grid").addEventListener("click",e=>{const b=e.target.closest("[data-add]");if(!b)return;const i=+b.dataset.add;
+ carrito.set(i,(carrito.get(i)||0)+1);pintar();renderCarrito()});
+function totales(){let sub=0,cant=0;carrito.forEach((q,i)=>{sub+=productos[i].p*q;cant+=q});
+ const envio=sub===0?0:(sub>=800?0:100);return{sub,envio,total:sub+envio,cant}}
+function renderCarrito(){
+ const cont=$("#itemsCarrito"),t=totales();
+ if(!carrito.size)cont.innerHTML=`<p style="color:var(--gris);font-weight:600;text-align:center;padding:30px 10px">Tu pedido está vacío.<br>Busca un producto y agrégalo.</p>`;
+ else cont.innerHTML=[...carrito.entries()].map(([i,q])=>{const p=productos[i];
+  return `<div class="item"><div class="icono">${p.e}</div><div style="flex:1;min-width:0"><b>${p.n}</b><small>${fmt(p.p)} c/u</small>
+  <div class="qty"><button type="button" data-menos="${i}" aria-label="Quitar uno">−</button><b>${q}</b><button type="button" data-mas="${i}" aria-label="Agregar uno">+</button></div></div>
+  <b>${fmt(p.p*q)}</b></div>`}).join("");
+ $("#subtotal").textContent=fmt(t.sub);
+ $("#envio").textContent=t.sub===0?"—":(t.envio===0?"¡Gratis! 🎉":fmt(t.envio));
+ $("#total").textContent=fmt(t.total);
+ const badge=$("#cuentaCarrito");badge.hidden=t.cant===0;badge.textContent=t.cant;
+ const lineas=[...carrito.entries()].map(([i,q])=>`• ${q} × ${productos[i].n} — ${fmt(productos[i].p*q)}`);
+ const msg=carrito.size?`Hola Farmacia VidaPlena, quiero pedir a domicilio:\n${lineas.join("\n")}\nSubtotal: ${fmt(t.sub)}\nDomicilio: ${t.envio===0?"gratis":fmt(t.envio)}\nTotal: ${fmt(t.total)}\nNombre y dirección: `
+ :"Hola Farmacia VidaPlena, quiero hacer un pedido a domicilio.";
+ $("#btnWhats").href=`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
+}
+$("#itemsCarrito").addEventListener("click",e=>{
+ const mas=e.target.closest("[data-mas]"),menos=e.target.closest("[data-menos]");
+ if(mas){const i=+mas.dataset.mas;carrito.set(i,carrito.get(i)+1)}
+ if(menos){const i=+menos.dataset.menos,q=carrito.get(i)-1;q<=0?carrito.delete(i):carrito.set(i,q)}
+ if(mas||menos){pintar();renderCarrito()}
+});
+$("#abrirCarrito").onclick=()=>document.body.classList.add("carrito-abierto");
+$("#cerrarCarrito").onclick=()=>document.body.classList.remove("carrito-abierto");
+$("#fondoCarrito").onclick=()=>document.body.classList.remove("carrito-abierto");
+document.addEventListener("keydown",e=>{if(e.key==="Escape")document.body.classList.remove("carrito-abierto")});
+pintar();renderCarrito();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script></body></html>
