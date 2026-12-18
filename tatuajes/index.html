@@ -1,0 +1,243 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tinta Negra Studio — Tatuajes en Santo Domingo</title><meta name="description" content="Estudio de tatuajes en la Zona Colonial: blackwork, fine line, tradicional y realismo. Mira el flash, filtra por estilo y cotiza tu idea.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+:root{--negro:#0d0d0f;--carbon:#17171b;--rojo:#b91c1c;--rojo2:#7f1d1d;--hueso:#ece5d8;--gris:#9a958c;--linea:#2b2b31}
+body{font-family:"Barlow",system-ui,sans-serif;background:var(--negro);color:var(--hueso);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}.wrap{width:min(1140px,92%);margin:auto}
+h1,h2,.bebas{font-family:"Bebas Neue",sans-serif;font-weight:400;letter-spacing:.03em;line-height:1}
+header{position:sticky;top:0;z-index:60;background:#0d0d0ff2;backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:12px 0;gap:12px}
+.logo{font-family:"Bebas Neue";font-size:1.9rem;letter-spacing:.06em}.logo span{color:var(--rojo)}
+.nav nav{display:none;gap:28px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:.85rem}
+.nav nav a:hover{color:var(--rojo)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--rojo);color:#fff;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.9rem;padding:14px 28px;border:2px solid var(--rojo);cursor:pointer;font-family:"Barlow";transition:all .2s;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+.btn:hover{background:var(--rojo2);border-color:var(--rojo2)}
+.btn.linea{background:transparent;color:var(--hueso);border-color:var(--hueso)}.btn.linea:hover{border-color:var(--rojo);color:var(--rojo)}
+.hero{position:relative;padding:70px 0 80px;overflow:hidden}
+.hero::before{content:"TINTA";position:absolute;right:-30px;top:6px;font-family:"Bebas Neue";font-size:clamp(9rem,26vw,20rem);color:transparent;-webkit-text-stroke:1px #ffffff14;line-height:1;pointer-events:none}
+.hero-grid{display:grid;gap:42px;align-items:center;position:relative}
+.eyebrow{letter-spacing:.32em;text-transform:uppercase;font-size:.76rem;font-weight:700;color:var(--rojo)}
+.hero h1{font-size:clamp(3.6rem,13vw,7rem);margin:16px 0}
+.hero h1 .rojo{color:var(--rojo)}
+.hero h1 .hueco{color:transparent;-webkit-text-stroke:2px var(--hueso)}
+.hero p{font-size:1.12rem;color:var(--gris);max-width:31rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:16px;margin-top:30px}
+.hero-datos{display:flex;gap:34px;margin-top:36px;flex-wrap:wrap}
+.hero-datos b{font-family:"Bebas Neue";font-size:2rem;display:block;line-height:1}
+.hero-datos span{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gris)}
+.hero-foto{position:relative}
+.hero-foto img{width:100%;aspect-ratio:4/3.6;object-fit:cover;filter:grayscale(35%) contrast(1.06);border:1px solid var(--linea)}
+.hero-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(200deg,transparent 55%,#0d0d0fcc)}
+.sello{position:absolute;z-index:2;bottom:18px;left:18px;background:var(--rojo);color:#fff;font-family:"Bebas Neue";font-size:1.3rem;letter-spacing:.08em;padding:8px 18px;transform:rotate(-2deg)}
+section{padding:70px 0}
+.sec-head{max-width:42rem;margin-bottom:36px}
+.sec-head h2{font-size:clamp(2.6rem,8vw,4.2rem);margin:10px 0}
+.sec-head h2 span{color:var(--rojo)}
+.sec-head p{color:var(--gris);font-size:1.08rem}
+.filtros{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:32px}
+.filtro{border:2px solid var(--linea);background:transparent;color:var(--gris);padding:11px 24px;font:inherit;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.84rem;cursor:pointer;transition:all .2s}
+.filtro:hover{border-color:var(--hueso);color:var(--hueso)}
+.filtro[aria-pressed="true"]{background:var(--rojo);border-color:var(--rojo);color:#fff}
+.flash-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.flash{background:var(--hueso);color:#17171b;padding:22px 16px 18px;text-align:center;position:relative;transition:transform .25s;animation:aparece .45s both}
+@keyframes aparece{from{opacity:0;transform:translateY(16px) rotate(-1deg)}to{opacity:1;transform:none}}
+.flash:nth-child(odd){transform:rotate(-.8deg)}.flash:nth-child(even){transform:rotate(.8deg)}
+.flash:hover{transform:rotate(0) translateY(-5px)}
+.flash::before{content:"";position:absolute;top:10px;left:50%;transform:translateX(-50%);width:12px;height:12px;border-radius:50%;background:var(--rojo);box-shadow:inset 0 -2px 3px #0007}
+.flash svg{width:min(130px,60%);height:auto;margin:16px auto 8px}
+.flash h3{font-family:"Bebas Neue";font-size:1.5rem;letter-spacing:.05em}
+.flash .estilo{font-size:.76rem;letter-spacing:.22em;text-transform:uppercase;color:var(--rojo);font-weight:700}
+.flash .precio{font-weight:700;margin-top:4px}
+.flash button{margin-top:12px;background:#17171b;color:var(--hueso);border:0;padding:10px 20px;font:inherit;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;cursor:pointer}
+.flash button:hover{background:var(--rojo)}
+.cotiza{display:grid;gap:36px;background:var(--carbon);border:1px solid var(--linea);padding:34px}
+.cotiza h2{font-size:clamp(2.4rem,7vw,3.6rem);margin:10px 0}
+.cotiza p{color:var(--gris)}
+label.campo{display:block;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;margin:24px 0 12px;color:var(--hueso)}
+.opciones{display:flex;flex-wrap:wrap;gap:10px}
+.op{border:2px solid var(--linea);background:transparent;color:var(--gris);padding:11px 20px;font:inherit;font-weight:600;cursor:pointer;transition:all .18s}
+.op small{display:block;font-size:.78rem;font-weight:500}
+.op[aria-pressed="true"]{border-color:var(--rojo);color:#fff;background:#b91c1c26}
+input[type=range]{width:100%;accent-color:var(--rojo);height:36px}
+.rango-fila{display:flex;justify-content:space-between;font-weight:600;color:var(--gris);font-size:.9rem}
+textarea{width:100%;font:inherit;padding:14px 16px;background:var(--negro);border:2px solid var(--linea);color:var(--hueso);resize:vertical;min-height:84px}
+textarea:focus{outline:1px solid var(--rojo)}
+.estimado{background:var(--negro);border:1px dashed var(--rojo);padding:24px;text-align:center}
+.estimado .rango{font-family:"Bebas Neue";font-size:clamp(2.4rem,8vw,3.4rem);color:var(--rojo);line-height:1.05}
+.estimado p{font-size:.92rem}
+.artistas{display:grid;gap:20px}
+.artista{border:1px solid var(--linea);background:var(--carbon);padding:30px}
+.artista .inicial{font-family:"Bebas Neue";font-size:3rem;color:transparent;-webkit-text-stroke:2px var(--rojo);line-height:1}
+.artista h3{font-family:"Bebas Neue";font-size:1.9rem;margin:12px 0 4px;letter-spacing:.04em}
+.artista .esp{color:var(--rojo);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem}
+.artista p{color:var(--gris);margin-top:10px}
+.estudio{display:grid;gap:36px;align-items:center}
+.estudio img{width:100%;aspect-ratio:16/11;object-fit:cover;border:1px solid var(--linea)}
+.reglas{list-style:none;padding:0;display:grid;gap:14px;margin-top:22px}
+.reglas li{display:flex;gap:14px;color:var(--gris)}
+.reglas b{color:var(--hueso)}
+.reglas .x{color:var(--rojo);font-weight:900}
+footer{border-top:1px solid var(--linea);padding:48px 0 30px;text-align:center}
+.muestra{opacity:.55;font-size:.85rem;margin-top:24px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .65s,transform .65s}.reveal.in{opacity:1;transform:none}
+@media(min-width:840px){.nav nav{display:flex}.hero-grid{grid-template-columns:1.05fr .95fr}.flash-grid{grid-template-columns:repeat(4,1fr)}.cotiza{grid-template-columns:1.1fr .9fr;padding:46px}.artistas{grid-template-columns:repeat(3,1fr)}.estudio{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="#">Tinta <span>Negra</span></a>
+<nav><a href="#flash">Flash</a><a href="#cotiza">Cotiza tu idea</a><a href="#artistas">Artistas</a><a href="#estudio">El estudio</a></nav>
+<a class="btn" href="#cotiza">Cotizar</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div>
+<span class="eyebrow">Estudio de tatuajes · Zona Colonial</span>
+<h1>Tu piel,<br><span class="hueco">tu historia,</span><br><span class="rojo">nuestra tinta.</span></h1>
+<p>Diseños únicos, higiene de quirófano y artistas que escuchan antes de tatuar. Mira el flash del mes o cotiza tu idea en segundos.</p>
+<div class="hero-cta"><a class="btn" href="#cotiza">Cotizar mi tatuaje</a><a class="btn linea" href="#flash">Ver el flash</a></div>
+<div class="hero-datos">
+<div><b>+9 años</b><span>tatuando</span></div>
+<div><b>3 artistas</b><span>residentes</span></div>
+<div><b>100%</b><span>material desechable</span></div>
+</div>
+</div>
+<div class="hero-foto">
+<img src="assets/foto2.jpg" alt="Brazos con tatuajes blackwork de manga completa">
+<div class="sello">Flash desde RD$1,500</div>
+</div>
+</div></section>
+
+<section id="flash"><div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">Flash del mes</span><h2>Diseños listos <span>para tatuar</span></h2><p>Cada diseño se tatúa una sola vez. Filtra por estilo y aparta el tuyo antes de que otro lo lleve en la piel.</p></div>
+<div class="filtros reveal" id="filtros" role="group" aria-label="Filtrar por estilo"></div>
+<div class="flash-grid" id="flashGrid"></div>
+</div></section>
+
+<section id="cotiza" style="padding-top:8px"><div class="wrap">
+<div class="cotiza reveal">
+<div>
+<span class="eyebrow">Cotización exprés</span>
+<h2>¿Cuánto cuesta tu idea?</h2>
+<p>Elige estilo, tamaño y zona del cuerpo. Te damos un rango estimado al instante; el precio final se confirma con el diseño en mano.</p>
+<label class="campo">Estilo</label>
+<div class="opciones" id="opEstilo"></div>
+<label class="campo">Tamaño aproximado: <span id="cmTxt" style="color:var(--rojo)"></span></label>
+<input type="range" id="cm" min="3" max="40" value="12" step="1" aria-label="Tamaño en centímetros">
+<div class="rango-fila"><span>3 cm · mini</span><span>40 cm · pieza grande</span></div>
+<label class="campo">Zona del cuerpo</label>
+<div class="opciones" id="opZona"></div>
+<label class="campo" for="idea">Cuéntanos tu idea</label>
+<textarea id="idea" placeholder="Ej.: una rosa con una daga, en blanco y negro, con la fecha de mi hija…"></textarea>
+</div>
+<div>
+<div class="estimado">
+<span class="eyebrow">Rango estimado</span>
+<div class="rango" id="rangoPrecio"></div>
+<p id="detalleEst"></p>
+<p style="margin-top:12px">Incluye diseño personalizado, sesión y retoque a los 30 días. Apartas tu fecha con RD$1,000, descontables del total.</p>
+</div>
+<a class="btn" id="btnWhats" href="#" target="_blank" rel="noopener" style="width:100%;justify-content:center;margin-top:20px">Enviar cotización por WhatsApp</a>
+<p style="margin-top:14px;font-size:.92rem">Solo tatuamos mayores de 18 años con cédula. Si traes referencias, mejor todavía.</p>
+</div>
+</div>
+</div></section>
+
+<section id="artistas" style="padding-top:8px"><div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">El equipo</span><h2>Manos que <span>firman</span></h2></div>
+<div class="artistas">
+<div class="artista reveal"><div class="inicial">R</div><h3>Reinaldo «Rey» Cruz</h3><div class="esp">Blackwork · Dotwork</div><p>Fundador del estudio. Piezas grandes en negro sólido y geometría sagrada.</p></div>
+<div class="artista reveal"><div class="inicial">V</div><h3>Valeria Núñez</h3><div class="esp">Fine line · Botánico</div><p>Líneas finísimas, flores y lettering delicado que envejece bonito.</p></div>
+<div class="artista reveal"><div class="inicial">D</div><h3>Darío Mejía</h3><div class="esp">Tradicional · Neo-trad</div><p>Color sólido y contornos gruesos, de la vieja escuela con giro propio.</p></div>
+</div>
+</div></section>
+
+<section id="estudio" style="padding-top:8px"><div class="wrap estudio">
+<img class="reveal" src="assets/foto1.jpg" alt="Interior del estudio Tinta Negra con estaciones de trabajo">
+<div class="reveal">
+<span class="eyebrow">El estudio</span>
+<h2 style="font-size:clamp(2.4rem,7vw,3.8rem);margin:10px 0">Limpio, serio <span style="color:var(--rojo)">y sin poses</span></h2>
+<ul class="reglas">
+<li><span class="x">✕</span><span><b>Higiene primero:</b> agujas y material 100% desechables, abiertos frente a ti.</span></li>
+<li><span class="x">✕</span><span><b>Diseño único:</b> ningún diseño personalizado se repite en otra piel.</span></li>
+<li><span class="x">✕</span><span><b>Retoque incluido:</b> a los 30 días revisamos y retocamos sin costo.</span></li>
+<li><span class="x">✕</span><span><b>Estamos en:</b> Calle Arzobispo Meriño 210, Zona Colonial. Martes a sábado 11 a.m.–8 p.m.</span></li>
+</ul>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="logo">Tinta <span>Negra</span></div>
+<p style="color:var(--gris);margin-top:10px">Calle Arzobispo Meriño 210, Zona Colonial, Santo Domingo · WhatsApp 809-555-0116</p>
+<p class="muestra">Página de muestra — negocio ficticio. Precios y datos de ejemplo. Solo mayores de 18 años.</p>
+</div></footer>
+
+<script>
+const WA="18095550116",fmt=n=>"RD$"+n.toLocaleString("es-DO");
+const trazo='fill="none" stroke="#17171b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"';
+const flash=[
+{n:"Rosa y daga",e:"Tradicional",p:3500,svg:`<path d="M60 18 q22 6 18 28 q-4 20 -26 20 q-20 -2 -18 -24 q2 -20 26 -24Z" ${trazo}/><path d="M60 66 L60 118 M44 84 L76 84 M60 118 l-8 18 M60 118 l8 18" ${trazo}/><path d="M38 44 q22 -14 44 0" stroke="#b91c1c" stroke-width="5" fill="none"/>`},
+{n:"Luna y ojo",e:"Fine line",p:2200,svg:`<path d="M78 16 a44 44 0 1 0 26 76 a36 36 0 1 1 -26 -76Z" ${trazo}/><circle cx="58" cy="62" r="10" ${trazo}/><circle cx="58" cy="62" r="3.5" fill="#17171b"/><path d="M96 30 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3Z" fill="#b91c1c"/>`},
+{n:"Serpiente",e:"Blackwork",p:4800,svg:`<path d="M34 112 q50 -6 44 -34 q-6 -26 -34 -22 q-26 4 -20 -24 q4 -18 30 -16" ${trazo}/><path d="M54 16 q16 -8 24 4 q-8 12 -24 8Z" fill="#17171b"/><circle cx="66" cy="20" r="2.6" fill="#ece5d8"/><path d="M40 96 l14 6 M52 70 l14 4 M44 42 l13 2" ${trazo}/>`},
+{n:"Golondrina",e:"Tradicional",p:3000,svg:`<path d="M22 70 q34 -38 62 -34 q-8 16 -4 26 q18 -12 30 -10 q-16 26 -44 30 l6 34 l-16 -26 q-24 2 -34 -20Z" ${trazo}/><circle cx="76" cy="46" r="3.5" fill="#17171b"/><path d="M40 66 q16 8 32 4" stroke="#b91c1c" stroke-width="5" fill="none"/>`},
+{n:"Rama de olivo",e:"Fine line",p:1800,svg:`<path d="M60 124 q-4 -52 14 -104" ${trazo}/><path d="M62 96 q-24 -4 -30 -26 q22 0 30 26ZM66 72 q24 -6 28 -28 q-22 2 -28 28ZM70 48 q-22 -6 -26 -28 q20 2 26 28Z" ${trazo}/>`},
+{n:"Calavera floral",e:"Blackwork",p:5500,svg:`<path d="M34 62 a26 30 0 1 1 52 0 q0 16 -10 22 l0 14 l-32 0 l0 -14 q-10 -6 -10 -22Z" ${trazo}/><circle cx="48" cy="62" r="8" fill="#17171b"/><circle cx="72" cy="62" r="8" fill="#17171b"/><path d="M60 74 l-5 10 l10 0Z" fill="#17171b"/><path d="M48 108 l0 -10 M60 108 l0 -10 M72 108 l0 -10" ${trazo}/><circle cx="88" cy="30" r="9" stroke="#b91c1c" stroke-width="5" fill="none"/>`},
+{n:"Ancla clásica",e:"Tradicional",p:2800,svg:`<circle cx="60" cy="22" r="10" ${trazo}/><path d="M60 32 L60 112 M36 48 L84 48 M24 84 q4 30 36 30 q32 0 36 -30 M24 84 l-8 -14 M24 84 l16 -4 M96 84 l8 -14 M96 84 l-16 -4" ${trazo}/>`},
+{n:"Mariposa",e:"Fine line",p:2000,svg:`<path d="M60 40 q-34 -30 -44 -6 q-8 22 30 26 q-30 8 -24 28 q6 18 38 -8 M60 40 q34 -30 44 -6 q8 22 -30 26 q30 8 24 28 q-6 18 -38 -8 M60 34 L60 104" ${trazo}/><path d="M60 34 q-10 -16 -22 -18 M60 34 q10 -16 22 -18" ${trazo}/>`}];
+const estilos=["Todos",...new Set(flash.map(f=>f.e))];
+let filtro="Todos";
+const $=s=>document.querySelector(s);
+$("#filtros").innerHTML=estilos.map(e=>`<button type="button" class="filtro" data-e="${e}" aria-pressed="${e==="Todos"}">${e}</button>`).join("");
+function pintarFlash(){
+ const lista=flash.filter(f=>filtro==="Todos"||f.e===filtro);
+ $("#flashGrid").innerHTML=lista.map((f,i)=>`<article class="flash" style="animation-delay:${i*60}ms">
+ <svg viewBox="0 0 120 140" aria-hidden="true">${f.svg}</svg>
+ <div class="estilo">${f.e}</div><h3>${f.n}</h3><div class="precio">${fmt(f.p)}</div>
+ <button type="button" data-flash="${f.n}" data-precio="${f.p}">Apartar este diseño</button></article>`).join("");
+}
+$("#filtros").addEventListener("click",e=>{const b=e.target.closest(".filtro");if(!b)return;filtro=b.dataset.e;
+ document.querySelectorAll(".filtro").forEach(x=>x.setAttribute("aria-pressed",x===b));pintarFlash()});
+$("#flashGrid").addEventListener("click",e=>{const b=e.target.closest("[data-flash]");if(!b)return;
+ const msg=`Hola Tinta Negra Studio, quiero apartar el flash «${b.dataset.flash}» (${fmt(+b.dataset.precio)}). ¿Sigue disponible?`;
+ window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,"_blank")});
+/* Cotizador */
+const estilosCot=[
+{id:"fineline",n:"Fine line",base:1500,cm:180},
+{id:"tradicional",n:"Tradicional / color",base:2200,cm:260},
+{id:"blackwork",n:"Blackwork",base:2000,cm:240},
+{id:"realismo",n:"Realismo",base:4500,cm:520}];
+const zonas=[
+{id:"brazo",n:"Brazo / antebrazo",mult:1},
+{id:"pierna",n:"Pierna / muslo",mult:1},
+{id:"espalda",n:"Espalda / pecho",mult:1.25},
+{id:"costillas",n:"Costillas / cuello",mult:1.35},
+{id:"mano",n:"Mano / dedos",mult:1.2}];
+let cot={estilo:estilosCot[0],zona:zonas[0],cm:12};
+$("#opEstilo").innerHTML=estilosCot.map(e=>`<button type="button" class="op" data-id="${e.id}" aria-pressed="false">${e.n}</button>`).join("");
+$("#opZona").innerHTML=zonas.map(z=>`<button type="button" class="op" data-id="${z.id}" aria-pressed="false">${z.n}</button>`).join("");
+function redondear(n){return Math.round(n/100)*100}
+function cotizar(){
+ cot.cm=+$("#cm").value;
+ $("#cmTxt").textContent=cot.cm+" cm";
+ const centro=(cot.estilo.base+cot.estilo.cm*cot.cm)*cot.zona.mult;
+ const bajo=redondear(centro*.85),alto=redondear(centro*1.2);
+ $("#rangoPrecio").textContent=`${fmt(bajo)} – ${fmt(alto)}`;
+ $("#detalleEst").textContent=`${cot.estilo.n} de ${cot.cm} cm en ${cot.zona.n.toLowerCase()}. Sesión estimada: ${cot.cm<=10?"1 a 2 horas":cot.cm<=20?"2 a 4 horas":"por sesiones"}.`;
+ document.querySelectorAll("#opEstilo .op").forEach(b=>b.setAttribute("aria-pressed",b.dataset.id===cot.estilo.id));
+ document.querySelectorAll("#opZona .op").forEach(b=>b.setAttribute("aria-pressed",b.dataset.id===cot.zona.id));
+ const idea=$("#idea").value.trim();
+ const msg=`Hola Tinta Negra Studio, quiero cotizar un tatuaje:\n• Estilo: ${cot.estilo.n}\n• Tamaño: ${cot.cm} cm aprox.\n• Zona: ${cot.zona.n}${idea?`\n• Idea: ${idea}`:""}\nRango estimado en la web: ${fmt(bajo)} – ${fmt(alto)}`;
+ $("#btnWhats").href=`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
+}
+$("#opEstilo").addEventListener("click",e=>{const b=e.target.closest(".op");if(b){cot.estilo=estilosCot.find(x=>x.id===b.dataset.id);cotizar()}});
+$("#opZona").addEventListener("click",e=>{const b=e.target.closest(".op");if(b){cot.zona=zonas.find(x=>x.id===b.dataset.id);cotizar()}});
+$("#cm").addEventListener("input",cotizar);
+$("#idea").addEventListener("input",cotizar);
+pintarFlash();cotizar();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script></body></html>
