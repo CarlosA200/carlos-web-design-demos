@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VÉRTICE — Boutique editorial, Santo Domingo</title>
+<meta name="description" content="VÉRTICE: colección cápsula de vestidos, conjuntos y accesorios. Elige tu talla y pide por WhatsApp con envío a todo el país.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Archivo,system-ui,sans-serif;background:#faf8f5;color:#111;line-height:1.55;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit}.wrap{width:min(1240px,92%);margin:auto}
+.serif{font-family:"Bodoni Moda",serif}.tag{font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:600}
+.tag.red{color:#c8102e}
+header{position:sticky;top:0;z-index:30;background:rgba(250,248,245,.92);backdrop-filter:blur(8px);border-bottom:1px solid #111}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 0}
+.logo{font-family:"Bodoni Moda";font-size:30px;letter-spacing:.34em;text-decoration:none}.logo span{color:#c8102e}
+.nav nav{display:none;gap:28px;font-size:13px;letter-spacing:.14em;text-transform:uppercase}.nav nav a{text-decoration:none}
+.cartbtn{background:#111;color:#fff;border:1px solid #111;padding:11px 18px;cursor:pointer;font:600 13px Archivo;letter-spacing:.1em;text-transform:uppercase}
+.cartbtn:hover{background:#c8102e;border-color:#c8102e}
+.hero{padding:34px 0 10px;position:relative}
+.hero h1{font-family:"Bodoni Moda";font-weight:400;font-size:clamp(64px,17vw,210px);line-height:.98;padding-bottom:.08em;letter-spacing:.01em}
+.hero h1 em{color:#c8102e}
+.hero-grid{display:grid;gap:22px;margin-top:-6px}
+.hero-img{position:relative}.hero-img img{width:100%;height:62svh;object-fit:cover;object-position:top}
+.hero-img figcaption{position:absolute;left:0;bottom:0;background:#faf8f5;padding:8px 14px}
+.hero-side{display:flex;flex-direction:column;justify-content:flex-end;gap:18px}
+.hero-side p.big{font-family:"Bodoni Moda";font-size:clamp(26px,4vw,38px);line-height:1.15}
+.btn{display:inline-block;background:#111;color:#fff;text-decoration:none;padding:15px 26px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:13px;border:1px solid #111;cursor:pointer;text-align:center}
+.btn:hover{background:#c8102e;border-color:#c8102e}
+.marquee{border-block:1px solid #111;padding:12px 0;margin:44px 0 0;overflow:hidden;white-space:nowrap;font-family:"Bodoni Moda";font-size:22px}
+.marquee div{display:inline-block;animation:mq 26s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:74px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap;margin-bottom:26px}
+.sec-head h2{font-family:"Bodoni Moda";font-weight:400;font-size:clamp(46px,9vw,92px);line-height:.95}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:30px}
+.fbtn{border:1px solid #111;background:transparent;padding:10px 18px;cursor:pointer;font:600 13px Archivo;letter-spacing:.1em;text-transform:uppercase}
+.fbtn.on{background:#111;color:#fff}
+.grid{display:grid;gap:34px 20px;grid-template-columns:1fr}
+.prod figure{overflow:hidden;background:#eee}.prod img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;transition:transform .6s}
+.prod:hover img{transform:scale(1.04)}
+.prod .meta{display:flex;justify-content:space-between;gap:12px;margin-top:14px;align-items:baseline}
+.prod h3{font-family:"Bodoni Moda";font-weight:600;font-size:24px}
+.price{font-weight:700;white-space:nowrap}
+.sizes{display:flex;gap:7px;margin:12px 0;align-items:center;flex-wrap:wrap}
+.sizes span{font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-right:4px}
+.sz{width:42px;height:42px;border:1px solid #bbb;background:#fff;cursor:pointer;font:600 14px Archivo}
+.sz.on{background:#c8102e;border-color:#c8102e;color:#fff}
+.add{width:100%;background:transparent;border:1px solid #111;padding:13px;cursor:pointer;font:600 13px Archivo;letter-spacing:.14em;text-transform:uppercase}
+.add:hover{background:#111;color:#fff}
+.manifiesto{background:#111;color:#faf8f5}
+.manifiesto .grid2{display:grid;gap:30px;align-items:center}
+.manifiesto img{width:100%;height:56svh;object-fit:cover}
+.manifiesto h2{font-family:"Bodoni Moda";font-weight:400;font-size:clamp(44px,8vw,84px);line-height:1}
+.manifiesto h2 em{color:#ff4d6a}
+.manifiesto p{color:#ccc;max-width:520px;margin-top:18px;font-size:17px}
+.cols{display:grid;gap:20px}.col{border-top:2px solid #111;padding-top:18px}
+.col h3{font-family:"Bodoni Moda";font-size:30px;font-weight:600;margin-bottom:8px}.col p{color:#555}
+footer{background:#111;color:#eee;padding:52px 0 30px}
+footer .logo{color:#fff}.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.muestra{margin-top:30px;font-size:12px;color:#888;text-align:center}
+.drawer{position:fixed;top:0;right:0;height:100dvh;width:min(420px,92vw);background:#fff;z-index:50;transform:translateX(105%);transition:transform .35s;display:flex;flex-direction:column;box-shadow:-12px 0 40px rgba(0,0,0,.2)}
+.drawer.open{transform:none}
+.drawer header{position:static;display:flex;justify-content:space-between;align-items:center;padding:20px;border-bottom:1px solid #ddd;background:#fff}
+.drawer h2{font-family:"Bodoni Moda";font-size:30px;font-weight:600}
+.x{background:none;border:0;font-size:26px;cursor:pointer;line-height:1}
+.items{flex:1;overflow:auto;padding:18px 20px;display:flex;flex-direction:column;gap:16px}
+.item{display:flex;gap:14px;border-bottom:1px solid #eee;padding-bottom:16px}
+.item img{width:64px;height:84px;object-fit:cover}
+.item h4{font-family:"Bodoni Moda";font-size:19px}.item p{color:#666;font-size:14px}
+.qty{display:flex;gap:8px;align-items:center;margin-top:6px}.qty button{width:28px;height:28px;border:1px solid #bbb;background:#fff;cursor:pointer}
+.del{margin-left:auto;background:none;border:0;color:#c8102e;cursor:pointer;font:600 12px Archivo;text-transform:uppercase}
+.empty{color:#777;text-align:center;margin-top:40px}
+.dfoot{padding:20px;border-top:1px solid #111}
+.total{display:flex;justify-content:space-between;font-size:19px;font-weight:700;margin-bottom:14px}
+.dfoot .btn{width:100%}.dfoot small{display:block;color:#777;margin-top:10px;text-align:center}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:40;opacity:0;pointer-events:none;transition:opacity .3s}.scrim.on{opacity:1;pointer-events:auto}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,80px);background:#111;color:#fff;padding:13px 22px;z-index:60;transition:transform .35s;font-weight:600}
+.toast.show{transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .65s,transform .65s}.reveal.in{opacity:1;transform:none}
+@media(min-width:760px){.nav nav{display:flex}.hero-grid{grid-template-columns:1.25fr .75fr;align-items:end}.hero-img img{height:74svh}
+.grid{grid-template-columns:repeat(3,1fr)}.prod:nth-child(3n+2){margin-top:56px}.manifiesto .grid2{grid-template-columns:1fr 1fr}.cols{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){.reveal{transition:none;opacity:1;transform:none}.marquee div{animation:none}html{scroll-behavior:auto}}
+</style></head><body>
+<header><div class="wrap nav"><a class="logo" href="#">VÉRTICE<span>.</span></a>
+<nav><a href="#coleccion">Colección</a><a href="#manifiesto">Manifiesto</a><a href="#envios">Envíos</a><a href="#contacto">Contacto</a></nav>
+<button class="cartbtn" id="openCart" type="button">Bolsa (<span id="count">0</span>)</button></div></header>
+
+<div class="hero wrap">
+<p class="tag red">Colección cápsula 01 — Santo Domingo</p>
+<h1>Vestir<br>es un <em>ángulo.</em></h1>
+<div class="hero-grid">
+<figure class="hero-img reveal"><img src="assets/hero.jpg" alt="Modelo con vestido negro de la colección VÉRTICE"><figcaption class="tag">Look 01 · Vestido Ónix</figcaption></figure>
+<div class="hero-side reveal">
+<p class="big">Piezas limitadas, cortes precisos y una sola regla: que nadie más lleve lo mismo que tú.</p>
+<p style="color:#555">Siete piezas. Tallas S a XL. Pide por WhatsApp y recíbelo en tu puerta en todo el país.</p>
+<div><a class="btn" href="#coleccion">Ver la colección</a></div>
+</div></div>
+<div class="marquee" aria-hidden="true"><div>VÉRTICE — COLECCIÓN 01 — ENVÍOS A TODO RD — CAMBIOS EN 7 DÍAS — VÉRTICE — COLECCIÓN 01 — ENVÍOS A TODO RD — CAMBIOS EN 7 DÍAS —&nbsp;</div></div>
+</div>
+
+<section id="coleccion"><div class="wrap">
+<div class="sec-head reveal"><div><p class="tag red">01 / La colección</p><h2>Piezas del<br>momento</h2></div>
+<p style="max-width:340px;color:#555">Elige talla, añade a tu bolsa y confirma el pedido por WhatsApp. Sin registros ni contraseñas.</p></div>
+<div class="filters" id="filters" role="group" aria-label="Filtrar por categoría"></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section class="manifiesto" id="manifiesto"><div class="wrap grid2">
+<div class="reveal"><p class="tag" style="color:#ff4d6a">02 / Manifiesto</p>
+<h2>No seguimos<br>la moda.<br><em>La inclinamos.</em></h2>
+<p>VÉRTICE nace en Santo Domingo con colecciones cortas: pocas piezas, bien cortadas, pensadas para el calor y para la noche. Cuando una pieza se agota, no vuelve.</p>
+<p>Compra con calma: cambio de talla en 7 días y asesoría de estilo por WhatsApp antes de pagar.</p></div>
+<img class="reveal" src="assets/perchero.jpg" alt="Perchero con prendas de la boutique" loading="lazy">
+</div></section>
+
+<section id="envios"><div class="wrap">
+<div class="sec-head reveal"><div><p class="tag red">03 / Envíos y cambios</p><h2>Sin fricción</h2></div></div>
+<div class="cols">
+<div class="col reveal"><h3>Envío nacional</h3><p>Santo Domingo en 24 h (RD$ 250). Interior del país en 2–3 días laborables (RD$ 350). Envío gratis en pedidos desde RD$ 6,000.</p></div>
+<div class="col reveal"><h3>Cambio de talla</h3><p>7 días para cambiar talla con la etiqueta puesta. Te enviamos la nueva y recogemos la anterior en la misma visita.</p></div>
+<div class="col reveal"><h3>Pago flexible</h3><p>Transferencia, tarjeta por enlace de pago o efectivo contra entrega en Santo Domingo. Confirmas todo por WhatsApp.</p></div>
+</div></div></section>
+
+<section id="contacto" style="padding-top:0"><div class="wrap">
+<div class="sec-head reveal"><div><p class="tag red">04 / Contacto</p><h2>Escríbenos</h2></div></div>
+<div class="cols">
+<div class="col reveal"><h3>WhatsApp</h3><p><a href="https://wa.me/18095550134" target="_blank" rel="noopener" style="font-weight:700;color:#c8102e">809-555-0134</a><br>Lunes a sábado, 9 a.m. – 7 p.m.</p></div>
+<div class="col reveal"><h3>Tienda</h3><p>Calle El Conde 214, Zona Colonial,<br>Santo Domingo, R.D.</p></div>
+<div class="col reveal"><h3>Horario</h3><p>Lunes a sábado<br>10:00 a.m. – 7:00 p.m.</p></div>
+</div></div></section>
+
+<footer><div class="wrap"><div class="foot">
+<div><p class="logo">VÉRTICE<span>.</span></p><p style="color:#aaa;margin-top:8px">Colecciones cortas desde Santo Domingo.</p></div>
+<div><p class="tag" style="color:#888">Contacto</p><p style="margin-top:8px">809-555-0134<br>Calle El Conde 214, Zona Colonial</p></div>
+</div><p class="muestra">Página de muestra — negocio ficticio</p></div></footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Bolsa de compra">
+<header><h2>Tu bolsa</h2><button class="x" id="closeCart" type="button" aria-label="Cerrar bolsa">×</button></header>
+<div class="items" id="items"></div>
+<div class="dfoot"><div class="total"><span>Total</span><span id="total">RD$ 0</span></div>
+<a class="btn" id="waOrder" href="#" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+<small>El envío se confirma por WhatsApp según tu ciudad.</small></div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const PRODUCTS=[
+{id:1,n:"Vestido Lienzo",cat:"Vestidos",price:4850,img:"assets/p1.jpg",d:"Estampado pictórico, escote corazón"},
+{id:2,n:"Camisa Alba",cat:"Conjuntos",price:2650,img:"assets/p2.jpg",d:"Popelín blanco, corte relajado"},
+{id:3,n:"Vestido Brisa",cat:"Vestidos",price:3950,img:"assets/p3.jpg",d:"Ligero, para el día a día"},
+{id:4,n:"Enterizo Nocta",cat:"Conjuntos",price:4450,img:"assets/p4.jpg",d:"Una pieza, cero esfuerzo"},
+{id:5,n:"Bolso Cuero Mini",cat:"Accesorios",price:3250,img:"assets/p5.jpg",d:"Cuero suave, correa ajustable"},
+{id:6,n:"Gafas Eclipse",cat:"Accesorios",price:1450,img:"assets/p6.jpg",d:"Montura bold, protección UV400"},
+{id:7,n:"Blazer Bosque",cat:"Conjuntos",price:5250,img:"assets/p7.jpg",d:"Sastre verde, hombro marcado"}];
+const SIZES=["S","M","L","XL"],money=v=>"RD$ "+v.toLocaleString("es-DO");
+const chosen={},cart=[];
+PRODUCTS.forEach(p=>chosen[p.id]="M");
+const grid=document.getElementById("grid"),filters=document.getElementById("filters");
+["Todo","Vestidos","Conjuntos","Accesorios"].forEach((c,i)=>{
+ const b=document.createElement("button");b.type="button";b.className="fbtn"+(i===0?" on":"");b.textContent=c;
+ b.onclick=()=>{[...filters.children].forEach(x=>x.classList.remove("on"));b.classList.add("on");render(c)};
+ filters.appendChild(b)});
+function render(cat="Todo"){grid.innerHTML="";
+ PRODUCTS.filter(p=>cat==="Todo"||p.cat===cat).forEach(p=>{
+  const el=document.createElement("article");el.className="prod reveal in";
+  el.innerHTML=`<figure><img src="${p.img}" alt="${p.n}" loading="lazy"></figure>
+   <div class="meta"><div><p class="tag red">${p.cat}</p><h3>${p.n}</h3><p style="color:#666;font-size:14px">${p.d}</p></div><p class="price">${money(p.price)}</p></div>
+   <div class="sizes"><span>Talla</span>${SIZES.map(s=>`<button type="button" class="sz${chosen[p.id]===s?" on":""}" data-p="${p.id}" data-s="${s}" aria-label="Talla ${s} de ${p.n}">${s}</button>`).join("")}</div>
+   <button type="button" class="add" data-add="${p.id}">Añadir a la bolsa</button>`;
+  grid.appendChild(el)});
+ grid.querySelectorAll(".sz").forEach(b=>b.onclick=()=>{chosen[b.dataset.p]=b.dataset.s;
+  b.parentElement.querySelectorAll(".sz").forEach(x=>x.classList.toggle("on",x===b))});
+ grid.querySelectorAll("[data-add]").forEach(b=>b.onclick=()=>add(+b.dataset.add))}
+function add(id){const size=chosen[id],found=cart.find(i=>i.id===id&&i.size===size);
+ if(found)found.qty++;else cart.push({id,size,qty:1});
+ update();toast(PRODUCTS.find(p=>p.id===id).n+" · talla "+size+" añadido")}
+function update(){const box=document.getElementById("items");
+ document.getElementById("count").textContent=cart.reduce((a,i)=>a+i.qty,0);
+ if(!cart.length){box.innerHTML='<p class="empty">Tu bolsa está vacía.<br>La colección te espera.</p>'}
+ else box.innerHTML=cart.map((i,idx)=>{const p=PRODUCTS.find(x=>x.id===i.id);
+  return `<div class="item"><img src="${p.img}" alt=""><div><h4>${p.n}</h4><p>Talla ${i.size} · ${money(p.price)}</p>
+  <div class="qty"><button type="button" data-q="${idx},-1">−</button><b>${i.qty}</b><button type="button" data-q="${idx},1">+</button>
+  <button type="button" class="del" data-del="${idx}">Quitar</button></div></div></div>`}).join("");
+ box.querySelectorAll("[data-q]").forEach(b=>b.onclick=()=>{const[idx,d]=b.dataset.q.split(",").map(Number);
+  cart[idx].qty+=d;if(cart[idx].qty<1)cart.splice(idx,1);update()});
+ box.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{cart.splice(+b.dataset.del,1);update()});
+ const total=cart.reduce((a,i)=>a+PRODUCTS.find(p=>p.id===i.id).price*i.qty,0);
+ document.getElementById("total").textContent=money(total);
+ const lines=cart.map(i=>{const p=PRODUCTS.find(x=>x.id===i.id);return `• ${p.n} — talla ${i.size} x${i.qty} — ${money(p.price*i.qty)}`});
+ const msg=cart.length?`Hola VÉRTICE, quiero pedir:\n${lines.join("\n")}\nTotal: ${money(total)}\n¿Me confirman disponibilidad y envío?`
+  :"Hola VÉRTICE, quiero información de la colección.";
+ document.getElementById("waOrder").href="https://wa.me/18095550134?text="+encodeURIComponent(msg)}
+const drawer=document.getElementById("drawer"),scrim=document.getElementById("scrim");
+function toggle(open){drawer.classList.toggle("open",open);scrim.classList.toggle("on",open)}
+document.getElementById("openCart").onclick=()=>toggle(true);
+document.getElementById("closeCart").onclick=()=>toggle(false);
+scrim.onclick=()=>toggle(false);
+let toastT;function toast(t){const el=document.getElementById("toast");el.textContent=t;el.classList.add("show");
+ clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove("show"),2200)}
+render();update();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script></body></html>
