@@ -1,0 +1,249 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Óptica Prisma — Lentes y examen visual en Santo Domingo</title><meta name="description" content="Monturas, cristales y examen visual computarizado en Santo Domingo. Encuentra la forma ideal para tu rostro y agenda tu cita.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+:root{--azul:#0b2545;--azul2:#123a6b;--ambar:#f0a830;--hueso:#f7f3ea;--ink:#16283d;--gris:#5d7186;--linea:#e3dccb}
+body{font-family:"Manrope",system-ui,sans-serif;background:var(--hueso);color:var(--ink);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}.wrap{width:min(1140px,92%);margin:auto}
+.serif{font-family:"Instrument Serif",serif;font-weight:400}
+header{position:sticky;top:0;z-index:60;background:#0b2545f2;backdrop-filter:blur(8px);color:#fff}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:12px}
+.logo{font-family:"Instrument Serif";font-size:1.7rem;letter-spacing:.01em}.logo em{color:var(--ambar);font-style:italic}
+.nav nav{display:none;gap:26px;font-weight:600}.nav nav a{opacity:.85}.nav nav a:hover{opacity:1;color:var(--ambar)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--ambar);color:#2a1a00;font-weight:800;padding:13px 24px;border-radius:999px;border:2px solid var(--ambar);cursor:pointer;font:inherit;transition:all .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px #f0a83044}
+.btn.linea{background:transparent;color:inherit;border-color:currentColor}
+.btn.azul{background:var(--azul);border-color:var(--azul);color:#fff}
+.hero{background:radial-gradient(700px 420px at 90% -10%,#1d4e89,transparent),var(--azul);color:#eef3fa;padding:56px 0 70px}
+.hero-grid{display:grid;gap:40px;align-items:center}
+.eyebrow{letter-spacing:.24em;text-transform:uppercase;font-size:.78rem;font-weight:800;color:var(--ambar)}
+.hero h1{font-family:"Instrument Serif";font-weight:400;font-size:clamp(2.7rem,8.5vw,4.8rem);line-height:1.04;margin:16px 0}
+.hero h1 em{color:var(--ambar)}
+.hero p{font-size:1.12rem;color:#c4d3e6;max-width:32rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.hero-datos{display:flex;gap:30px;margin-top:34px;flex-wrap:wrap}
+.hero-datos b{font-family:"Instrument Serif";font-size:1.7rem;display:block;color:#fff}
+.hero-datos span{font-size:.85rem;color:#9db4cc;font-weight:600}
+.hero-foto{position:relative}
+.hero-foto img{border-radius:28px;aspect-ratio:4/3.4;object-fit:cover;width:100%;border:1px solid #ffffff2e}
+.tarjeta-flotante{position:absolute;bottom:18px;left:18px;right:18px;background:#fffffff2;color:var(--ink);border-radius:18px;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:14px;box-shadow:0 20px 44px #0006}
+.tarjeta-flotante b{font-family:"Instrument Serif";font-size:1.35rem;display:block;line-height:1.15}
+.tarjeta-flotante span{color:var(--gris);font-weight:600;font-size:.9rem}
+section{padding:68px 0}
+.sec-head{max-width:40rem;margin-bottom:36px}
+.sec-head h2{font-family:"Instrument Serif";font-weight:400;font-size:clamp(2.1rem,5.5vw,3.2rem);line-height:1.1;margin:10px 0}
+.sec-head .eyebrow{color:#b97a12}
+.selector{background:#fff;border:1px solid var(--linea);border-radius:30px;padding:30px;display:grid;gap:34px;box-shadow:0 24px 60px #0b254514;grid-template-columns:minmax(0,1fr)}.selector>*{min-width:0}
+.escenario{background:linear-gradient(180deg,#fdfaf2,#f3ecdb);border-radius:22px;padding:30px 18px;text-align:center}
+#monturaSvg{width:min(360px,100%);height:auto}
+.nombre-montura{font-family:"Instrument Serif";font-size:1.9rem;margin-top:8px}
+.precio-montura{font-weight:800;color:#b97a12;font-size:1.15rem}
+.ideal{color:var(--gris);font-weight:600;max-width:26rem;margin:6px auto 0}
+.grupo{margin-bottom:24px}.grupo h3{font-size:.88rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gris);margin-bottom:12px}
+.formas{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px}
+.forma{border:2px solid var(--linea);background:var(--hueso);border-radius:16px;padding:14px 10px;font:inherit;font-weight:800;cursor:pointer;color:var(--ink);transition:all .18s}
+.forma svg{width:64px;height:26px;display:block;margin:0 auto 6px}
+.forma small{display:block;font-weight:600;color:var(--gris)}
+.forma[aria-pressed="true"]{border-color:var(--ambar);background:#fdf3df;transform:translateY(-2px);box-shadow:0 10px 22px #f0a8302e}
+.colores{display:flex;gap:12px;flex-wrap:wrap}
+.color{width:46px;height:46px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px var(--linea);cursor:pointer;transition:all .15s;padding:0}
+.color[aria-pressed="true"]{box-shadow:0 0 0 3px var(--ambar);transform:scale(1.12)}
+.cristales{display:grid;gap:10px}
+.cristal{display:flex;justify-content:space-between;gap:12px;align-items:center;border:2px solid var(--linea);background:var(--hueso);border-radius:16px;padding:14px 18px;font:inherit;cursor:pointer;text-align:left;color:var(--ink);transition:all .18s;width:100%}
+.cristal b{display:block}.cristal small{color:var(--gris);font-weight:600}
+.cristal .p{font-weight:800;color:#b97a12;white-space:nowrap}
+.cristal[aria-pressed="true"]{border-color:var(--ambar);background:#fdf3df}
+.total-vivo{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:2px dashed var(--linea);padding-top:20px}
+.total-vivo b{font-family:"Instrument Serif";font-size:2.1rem}
+.cita{display:grid;gap:34px;background:var(--azul);color:#eef3fa;border-radius:30px;padding:34px}
+.cita h2{font-family:"Instrument Serif";font-weight:400;font-size:clamp(2rem,5vw,2.9rem);line-height:1.12;margin:10px 0}
+.cita p{color:#c4d3e6}
+.dias,.horas{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 22px}
+.dia,.hora{border:2px solid #ffffff3d;background:transparent;color:#fff;border-radius:14px;padding:10px 16px;font:inherit;font-weight:700;cursor:pointer;transition:all .15s}
+.dia small{display:block;font-weight:600;opacity:.75}
+.dia[aria-pressed="true"],.hora[aria-pressed="true"]{background:var(--ambar);border-color:var(--ambar);color:#2a1a00}
+label.campo{display:block;font-weight:700;margin-bottom:8px}
+input[type=text]{width:100%;font:inherit;padding:13px 16px;border-radius:14px;border:2px solid #ffffff3d;background:#ffffff14;color:#fff}
+input[type=text]::placeholder{color:#9db4cc}
+.resumen-cita{background:#ffffff14;border:1px dashed #ffffff55;border-radius:16px;padding:16px 18px;font-weight:600;margin:20px 0}
+.grid3{display:grid;gap:20px}
+.card{background:#fff;border:1px solid var(--linea);border-radius:24px;overflow:hidden}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card .cuerpo{padding:24px}.card h3{font-family:"Instrument Serif";font-weight:400;font-size:1.55rem;margin-bottom:6px}
+.card p{color:var(--gris)}
+.card .precio{font-weight:800;color:#b97a12;margin-top:12px}
+footer{background:var(--azul);color:#c4d3e6;padding:46px 0 30px}
+footer .logo{color:#fff}
+.pie{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.muestra{opacity:.6;font-size:.85rem;margin-top:26px;border-top:1px solid #ffffff26;padding-top:16px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .65s,transform .65s}.reveal.in{opacity:1;transform:none}
+@media(min-width:820px){.nav nav{display:flex}.hero-grid{grid-template-columns:1.05fr .95fr}.selector{grid-template-columns:.95fr 1.05fr;padding:40px}.cita{grid-template-columns:1fr 1fr;padding:44px}.grid3{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="#">Óptica <em>Prisma</em></a>
+<nav><a href="#monturas">Monturas</a><a href="#cita">Examen visual</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a></nav>
+<a class="btn" href="#cita">Agendar examen</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div>
+<span class="eyebrow">Óptica y examen visual · Piantini</span>
+<h1>Ver bien también es <em>verse bien.</em></h1>
+<p>Examen visual computarizado, monturas para cada rostro y cristales listos en 48 horas. Prueba las formas aquí y agenda tu cita en un minuto.</p>
+<div class="hero-cta"><a class="btn" href="#monturas">Encontrar mi montura</a><a class="btn linea" href="#cita" style="color:#fff">Agendar examen — RD$500</a></div>
+<div class="hero-datos">
+<div><b>48 h</b><span>cristales listos</span></div>
+<div><b>+300</b><span>monturas en tienda</span></div>
+<div><b>1 año</b><span>de garantía</span></div>
+</div>
+</div>
+<div class="hero-foto">
+<img src="assets/foto2.jpg" alt="Mujer luciendo montura negra de pasta gruesa">
+<div class="tarjeta-flotante"><div><b>Examen visual completo</b><span>Computarizado + prueba de cristales</span></div><b style="color:#b97a12">RD$500</b></div>
+</div>
+</div></section>
+
+<section id="monturas"><div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">Selector de monturas</span><h2>Encuentra la forma de tu rostro</h2><p>Elige forma, color y tipo de cristal. El precio total se calcula en vivo, sin compromiso.</p></div>
+<div class="selector reveal">
+<div class="escenario">
+<svg id="monturaSvg" viewBox="0 0 400 170" role="img" aria-label="Vista previa de la montura elegida"></svg>
+<div class="nombre-montura" id="nombreMontura"></div>
+<div class="precio-montura" id="precioMontura"></div>
+<p class="ideal" id="idealMontura"></p>
+</div>
+<div>
+<div class="grupo"><h3>1 · Forma de la montura</h3><div class="formas" id="formas"></div></div>
+<div class="grupo"><h3>2 · Color</h3><div class="colores" id="colores"></div><p id="colorNombre" style="font-weight:700;margin-top:10px"></p></div>
+<div class="grupo"><h3>3 · Tipo de cristal</h3><div class="cristales" id="cristales"></div></div>
+<div class="total-vivo">
+<div>Total estimado<br><b id="totalVivo"></b></div>
+<a class="btn azul" id="btnWhatsMontura" href="#" target="_blank" rel="noopener">Quiero esta montura</a>
+</div>
+</div>
+</div>
+</div></section>
+
+<section id="cita" style="padding-top:6px"><div class="wrap">
+<div class="cita reveal">
+<div>
+<span class="eyebrow">Examen visual</span>
+<h2>Agenda tu cita en un minuto</h2>
+<p>El examen incluye medida computarizada, prueba con cristales de ensayo y revisión de la salud de tus ojos. Dura unos 25 minutos y cuesta RD$500, descontables de tus lentes.</p>
+<p style="margin-top:16px">📍 Av. Winston Churchill 155, Piantini, Santo Domingo<br>🕐 Lunes a sábado 9 a.m.–7 p.m.</p>
+</div>
+<div>
+<h3 style="font-size:.88rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ambar)">Elige el día</h3>
+<div class="dias" id="dias"></div>
+<h3 style="font-size:.88rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ambar)">Elige la hora</h3>
+<div class="horas" id="horas"></div>
+<label class="campo" for="nombre">Tu nombre</label>
+<input type="text" id="nombre" placeholder="Ej.: María Fernández" autocomplete="name">
+<div class="resumen-cita" id="resumenCita"></div>
+<a class="btn" id="btnWhatsCita" href="#" target="_blank" rel="noopener" style="width:100%;justify-content:center">Confirmar cita por WhatsApp</a>
+</div>
+</div>
+</div></section>
+
+<section id="servicios" style="padding-top:6px"><div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">En tienda</span><h2>Todo para tus ojos</h2></div>
+<div class="grid3">
+<article class="card reveal"><img src="assets/foto1.jpg" alt="Vitrina con decenas de monturas para elegir"><div class="cuerpo"><h3>Monturas y cristales</h3><p>Acetato italiano, metal ligero y titanio. Cristales monofocales, bifocales y progresivos.</p><div class="precio">Monturas desde RD$1,900</div></div></article>
+<article class="card reveal"><div class="cuerpo" style="padding-top:30px"><div style="font-size:2.3rem">🕶️</div><h3>Lentes de sol</h3><p>Polarizados y con protección UV400, también con tu medida incorporada.</p><div class="precio">Desde RD$1,450</div></div></article>
+<article class="card reveal"><div class="cuerpo" style="padding-top:30px"><div style="font-size:2.3rem">👁️</div><h3>Lentes de contacto</h3><p>Diarios, mensuales y de colores, con adaptación y primera prueba incluida.</p><div class="precio">Caja desde RD$950</div></div></article>
+</div>
+</div></section>
+</main>
+
+<footer id="contacto"><div class="wrap">
+<div class="pie">
+<div><div class="logo">Óptica <em>Prisma</em></div><p style="margin-top:8px">Av. Winston Churchill 155, Piantini, Santo Domingo.<br>Lunes a sábado 9 a.m.–7 p.m.</p></div>
+<div><p><b>Contacto</b><br>WhatsApp 809-555-0114<br>citas@opticaprisma.do</p></div>
+</div>
+<p class="muestra">Página de muestra — negocio ficticio. Precios y datos de ejemplo.</p>
+</div></footer>
+
+<script>
+const WA="18095550114",fmt=n=>"RD$"+n.toLocaleString("es-DO");
+const formas=[
+{id:"redonda",n:"Redonda",p:2400,ideal:"Suaviza rostros cuadrados y angulosos; un clásico con mucha personalidad."},
+{id:"cuadrada",n:"Cuadrada",p:2200,ideal:"Aporta estructura a rostros redondos y ovalados. La más pedida en oficina."},
+{id:"aviador",n:"Aviador",p:2900,ideal:"Equilibra rostros en forma de corazón y da un aire atemporal."},
+{id:"cat",n:"Cat eye",p:2600,ideal:"Levanta la mirada y estiliza rostros redondos y ovalados."},
+{id:"rectangular",n:"Rectangular",p:1900,ideal:"Discreta y ligera; favorece rostros redondos y alargados."},
+{id:"ovalada",n:"Ovalada",p:2100,ideal:"Suave y versátil, ideal para rostros cuadrados o en diamante."}];
+const colores=[{n:"Negro mate",c:"#1c1c22"},{n:"Carey",c:"#8a4b21"},{n:"Azul profundo",c:"#123a6b"},
+{n:"Ámbar miel",c:"#d98a1f"},{n:"Verde botella",c:"#14532d"},{n:"Borgoña",c:"#6d1f2c"}];
+const cristales=[
+{id:"monofocal",n:"Monofocal antirreflejo",d:"Para una sola distancia, con filtro de luz azul",p:1800},
+{id:"progresivo",n:"Progresivo premium",d:"Lejos, intermedio y cerca sin líneas visibles",p:6500},
+{id:"fotocromatico",n:"Fotocromático",d:"Se oscurece con el sol, claro en interiores",p:3400},
+{id:"sinmedida",n:"Sin medida (solo montura)",d:"Para llevarla con tus cristales actuales",p:0}];
+let sel={forma:formas[1],color:colores[0],cristal:cristales[0]};
+const $=s=>document.querySelector(s);
+function lenteSVG(forma,color,escala){
+ const g=escala?`transform="translate(200 85) scale(${escala}) translate(-200 -85)"`:"";
+ const puente=`<path d="M182 62 Q200 48 218 62" fill="none" stroke="${color}" stroke-width="9" stroke-linecap="round"/>`;
+ const patillas=`<path d="M52 58 L14 44" stroke="${color}" stroke-width="9" stroke-linecap="round"/><path d="M348 58 L386 44" stroke="${color}" stroke-width="9" stroke-linecap="round"/>`;
+ let izq="",der="";
+ const espejo=s=>s.replace(/cx="(\d+)"/g,(m,v)=>`cx="${400-+v}"`).replace(/x="(\d+)"/g,(m,v)=>`x="${400-+v-130}"`);
+ if(forma==="redonda"){izq=`<circle cx="117" cy="88" r="58" fill="#bcd6f533" stroke="${color}" stroke-width="11"/>`}
+ else if(forma==="cuadrada"){izq=`<rect x="52" y="34" width="130" height="108" rx="20" fill="#bcd6f533" stroke="${color}" stroke-width="11"/>`}
+ else if(forma==="rectangular"){izq=`<rect x="52" y="48" width="130" height="80" rx="16" fill="#bcd6f533" stroke="${color}" stroke-width="10"/>`}
+ else if(forma==="ovalada"){izq=`<ellipse cx="117" cy="88" rx="66" ry="48" fill="#bcd6f533" stroke="${color}" stroke-width="10"/>`}
+ else if(forma==="aviador"){izq=`<path d="M52 40 L182 40 Q182 128 117 146 Q52 128 52 40 Z" fill="#bcd6f533" stroke="${color}" stroke-width="9"/>`}
+ else{izq=`<path d="M46 30 Q120 44 186 52 Q184 132 118 140 Q56 132 46 30 Z" fill="#bcd6f533" stroke="${color}" stroke-width="11"/>`}
+ if(forma==="redonda"||forma==="ovalada")der=izq.replace(/cx="117"/g,'cx="283"');
+ else if(forma==="cuadrada"||forma==="rectangular")der=izq.replace('x="52"','x="218"');
+ else der=izq.replace(/M(\d+)/g,(m,v)=>"M"+(400-+v)).replace(/Q(\d+)/g,(m,v)=>"Q"+(400-+v)).replace(/L(\d+)/g,(m,v)=>"L"+(400-+v));
+ return `<g ${g}>${patillas}${izq}${der}${puente}</g>`;
+}
+$("#formas").innerHTML=formas.map(f=>`<button type="button" class="forma" data-id="${f.id}" aria-pressed="false">
+<svg viewBox="0 0 400 170" aria-hidden="true">${lenteSVG(f.id,"#0b2545")}</svg>${f.n}<small>${fmt(f.p)}</small></button>`).join("");
+$("#colores").innerHTML=colores.map((c,i)=>`<button type="button" class="color" data-i="${i}" aria-pressed="false" aria-label="Color ${c.n}" style="background:${c.c}"></button>`).join("");
+$("#cristales").innerHTML=cristales.map(c=>`<button type="button" class="cristal" data-id="${c.id}" aria-pressed="false">
+<span><b>${c.n}</b><small>${c.d}</small></span><span class="p">${c.p?"+"+fmt(c.p):"incluido"}</span></button>`).join("");
+function dibujar(){
+ $("#monturaSvg").innerHTML=lenteSVG(sel.forma.id,sel.color.c);
+ $("#nombreMontura").textContent=`Montura ${sel.forma.n.toLowerCase()} · ${sel.color.n}`;
+ $("#precioMontura").textContent=`Montura ${fmt(sel.forma.p)} + cristal ${sel.cristal.p?fmt(sel.cristal.p):"sin medida"}`;
+ $("#idealMontura").textContent=sel.forma.ideal;
+ $("#colorNombre").textContent="Color: "+sel.color.n;
+ const total=sel.forma.p+sel.cristal.p;
+ $("#totalVivo").textContent=fmt(total);
+ document.querySelectorAll(".forma").forEach(b=>b.setAttribute("aria-pressed",b.dataset.id===sel.forma.id));
+ document.querySelectorAll(".color").forEach(b=>b.setAttribute("aria-pressed",colores[+b.dataset.i]===sel.color));
+ document.querySelectorAll(".cristal").forEach(b=>b.setAttribute("aria-pressed",b.dataset.id===sel.cristal.id));
+ const msg=`Hola Óptica Prisma, me interesa esta montura:\n• Forma: ${sel.forma.n}\n• Color: ${sel.color.n}\n• Cristal: ${sel.cristal.n}\nTotal estimado: ${fmt(total)}\n¿La tienen disponible?`;
+ $("#btnWhatsMontura").href=`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
+}
+$("#formas").addEventListener("click",e=>{const b=e.target.closest(".forma");if(b){sel.forma=formas.find(f=>f.id===b.dataset.id);dibujar()}});
+$("#colores").addEventListener("click",e=>{const b=e.target.closest(".color");if(b){sel.color=colores[+b.dataset.i];dibujar()}});
+$("#cristales").addEventListener("click",e=>{const b=e.target.closest(".cristal");if(b){sel.cristal=cristales.find(c=>c.id===b.dataset.id);dibujar()}});
+/* Cita */
+const dias=[];{let d=new Date();while(dias.length<6){d.setDate(d.getDate()+1);if(d.getDay()!==0)dias.push(new Date(d))}}
+const horas=["9:00 a.m.","10:30 a.m.","12:00 p.m.","2:00 p.m.","3:30 p.m.","5:00 p.m.","6:00 p.m."];
+let cita={dia:dias[0],hora:horas[1]};
+$("#dias").innerHTML=dias.map((d,i)=>`<button type="button" class="dia" data-i="${i}" aria-pressed="${i===0}">
+${d.toLocaleDateString("es-DO",{weekday:"short"})}<small>${d.getDate()} ${d.toLocaleDateString("es-DO",{month:"short"})}</small></button>`).join("");
+$("#horas").innerHTML=horas.map(h=>`<button type="button" class="hora" data-h="${h}" aria-pressed="${h===cita.hora}">${h}</button>`).join("");
+function resumenCita(){
+ const fecha=cita.dia.toLocaleDateString("es-DO",{weekday:"long",day:"numeric",month:"long"});
+ const nombre=$("#nombre").value.trim();
+ $("#resumenCita").innerHTML=`📅 Tu examen visual: <b>${fecha}</b> a las <b>${cita.hora}</b>${nombre?` para <b>${nombre}</b>`:""}. Costo RD$500, descontable de tus lentes.`;
+ const msg=`Hola Óptica Prisma, quiero agendar un examen visual:\n• Día: ${fecha}\n• Hora: ${cita.hora}${nombre?`\n• Nombre: ${nombre}`:""}`;
+ $("#btnWhatsCita").href=`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
+}
+$("#dias").addEventListener("click",e=>{const b=e.target.closest(".dia");if(!b)return;cita.dia=dias[+b.dataset.i];
+ document.querySelectorAll(".dia").forEach(x=>x.setAttribute("aria-pressed",x===b));resumenCita()});
+$("#horas").addEventListener("click",e=>{const b=e.target.closest(".hora");if(!b)return;cita.hora=b.dataset.h;
+ document.querySelectorAll(".hora").forEach(x=>x.setAttribute("aria-pressed",x===b));resumenCita()});
+$("#nombre").addEventListener("input",resumenCita);
+dibujar();resumenCita();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script></body></html>
