@@ -1,0 +1,212 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aura Estética Clínica — Tratamientos faciales y corporales en Santo Domingo</title><meta name="description" content="Clínica estética premium en Santo Domingo: faciales, láser, corporales y rejuvenecimiento. Filtra por tu objetivo y agenda tu valoración.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+:root{--nude:#f4ece2;--nude2:#eadfcf;--bronce:#a97c50;--bronce2:#8a6238;--ink:#3d2f24;--gris:#857262;--linea:#e2d4c0}
+body{font-family:"Jost",system-ui,sans-serif;background:var(--nude);color:var(--ink);line-height:1.65;overflow-x:hidden;font-weight:400}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+h1,h2,.serif{font-family:"Cormorant Garamond",serif;font-weight:600;line-height:1.12}
+header{position:sticky;top:0;z-index:60;background:#f4ece2ee;backdrop-filter:blur(10px);border-bottom:1px solid var(--linea)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:12px}
+.logo{font-family:"Cormorant Garamond";font-size:1.8rem;letter-spacing:.14em;text-transform:uppercase}
+.logo small{display:block;font-family:"Jost";font-size:.62rem;letter-spacing:.34em;color:var(--bronce);text-transform:uppercase;margin-top:-4px}
+.nav nav{display:none;gap:30px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;font-size:.85rem}
+.nav nav a:hover{color:var(--bronce2)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--nude);font-weight:500;letter-spacing:.12em;text-transform:uppercase;font-size:.85rem;padding:15px 30px;border:1px solid var(--ink);cursor:pointer;font-family:"Jost";transition:all .25s}
+.btn:hover{background:var(--bronce);border-color:var(--bronce);color:#fff}
+.btn.linea{background:transparent;color:var(--ink)}.btn.linea:hover{background:var(--ink);color:var(--nude)}
+.btn.bronce{background:var(--bronce);border-color:var(--bronce);color:#fff}.btn.bronce:hover{background:var(--ink);border-color:var(--ink)}
+.hero{padding:60px 0 76px}
+.hero-grid{display:grid;gap:44px;align-items:center}
+.eyebrow{letter-spacing:.34em;text-transform:uppercase;font-size:.74rem;font-weight:600;color:var(--bronce)}
+.hero h1{font-size:clamp(2.9rem,9vw,5rem);margin:20px 0}
+.hero h1 em{color:var(--bronce);font-style:italic}
+.hero p{font-size:1.14rem;color:var(--gris);max-width:30rem;font-weight:300}
+.hero-cta{display:flex;flex-wrap:wrap;gap:16px;margin-top:32px}
+.linea-oro{width:64px;height:1px;background:var(--bronce);margin:34px 0 0}
+.hero-datos{display:flex;gap:36px;margin-top:22px;flex-wrap:wrap}
+.hero-datos b{font-family:"Cormorant Garamond";font-size:1.8rem;display:block}
+.hero-datos span{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gris)}
+.hero-foto{position:relative}
+.hero-foto::before{content:"";position:absolute;inset:22px -14px -14px 22px;border:1px solid var(--bronce);z-index:0}
+.hero-foto img{position:relative;z-index:1;width:100%;aspect-ratio:4/4.3;object-fit:cover}
+section{padding:72px 0}
+.sec-head{max-width:40rem;margin-bottom:40px}
+.sec-head h2{font-size:clamp(2.2rem,6vw,3.4rem);margin:14px 0}
+.sec-head p{color:var(--gris);font-size:1.08rem;font-weight:300}
+.filtros{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.filtro{border:1px solid var(--bronce);background:transparent;color:var(--bronce2);border-radius:999px;padding:11px 24px;font:inherit;font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:.82rem;cursor:pointer;transition:all .22s}
+.filtro:hover{background:var(--nude2)}
+.filtro[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--nude)}
+.grid{display:grid;gap:22px}
+.trat{background:#fbf7ef;border:1px solid var(--linea);padding:32px;display:flex;flex-direction:column;gap:8px;transition:all .3s;animation:aparece .45s both}
+@keyframes aparece{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.trat:hover{border-color:var(--bronce);transform:translateY(-4px);box-shadow:0 24px 44px #a97c5022}
+.trat .obj{font-size:.74rem;letter-spacing:.26em;text-transform:uppercase;color:var(--bronce);font-weight:600}
+.trat h3{font-family:"Cormorant Garamond";font-size:1.75rem;font-weight:600;line-height:1.15}
+.trat p{color:var(--gris);font-weight:300}
+.trat .meta{display:flex;gap:18px;font-size:.9rem;font-weight:500;color:var(--bronce2);margin-top:6px;flex-wrap:wrap}
+.trat .pie{margin-top:auto;padding-top:18px;border-top:1px solid var(--linea);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.precio{font-family:"Cormorant Garamond";font-size:1.6rem;font-weight:700}
+.precio small{font-family:"Jost";font-size:.78rem;color:var(--gris);font-weight:400;display:block;letter-spacing:.08em;text-transform:uppercase}
+.elegir{background:none;border:0;border-bottom:1px solid var(--bronce);color:var(--bronce2);font:inherit;font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:.8rem;cursor:pointer;padding:4px 0}
+.elegir:hover{color:var(--ink)}
+.cita{display:grid;gap:40px;background:#fbf7ef;border:1px solid var(--linea);padding:36px}
+.cita h2{font-size:clamp(2rem,5vw,3rem);margin:12px 0}
+.cita p{color:var(--gris);font-weight:300}
+label.campo{display:block;font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:.8rem;margin:20px 0 10px;color:var(--bronce2)}
+select,input[type=text]{width:100%;font:inherit;padding:14px 16px;border:1px solid var(--linea);background:var(--nude);color:var(--ink);border-radius:0}
+select:focus,input:focus{outline:1px solid var(--bronce)}
+.dias,.horas{display:flex;flex-wrap:wrap;gap:10px}
+.dia,.hora{border:1px solid var(--linea);background:var(--nude);padding:10px 16px;font:inherit;font-weight:500;cursor:pointer;transition:all .18s;color:var(--ink)}
+.dia small{display:block;font-size:.78rem;color:var(--gris)}
+.dia[aria-pressed="true"],.hora[aria-pressed="true"]{background:var(--ink);color:var(--nude);border-color:var(--ink)}
+.dia[aria-pressed="true"] small{color:var(--nude2)}
+.resumen{background:var(--nude);border:1px dashed var(--bronce);padding:18px 20px;margin:24px 0;font-weight:500}
+.experiencia{display:grid;gap:40px;align-items:center}
+.experiencia img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.lista{list-style:none;padding:0;display:grid;gap:16px;margin-top:24px}
+.lista li{display:flex;gap:14px;align-items:flex-start}
+.lista .n{font-family:"Cormorant Garamond";font-size:1.4rem;color:var(--bronce);line-height:1.2}
+.lista b{display:block;font-weight:600}
+.lista span{color:var(--gris);font-weight:300}
+footer{background:var(--ink);color:#d8c9b4;padding:52px 0 32px;text-align:center}
+footer .logo{color:var(--nude)}
+.muestra{opacity:.55;font-size:.85rem;margin-top:28px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media(min-width:840px){.nav nav{display:flex}.hero-grid{grid-template-columns:1.05fr .95fr}.grid{grid-template-columns:repeat(3,1fr)}.cita{grid-template-columns:1fr 1fr;padding:48px}.experiencia{grid-template-columns:.95fr 1.05fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="#">Aura<small>Estética clínica</small></a>
+<nav><a href="#tratamientos">Tratamientos</a><a href="#experiencia">La experiencia</a><a href="#cita">Valoración</a></nav>
+<a class="btn" href="#cita">Agendar valoración</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div>
+<span class="eyebrow">Clínica estética · Naco, Santo Domingo</span>
+<h1>La belleza, tratada con <em>ciencia y calma.</em></h1>
+<p>Protocolos faciales y corporales diseñados por médicos estéticos, en un espacio pensado para que respires. Tu primera valoración es sin costo.</p>
+<div class="hero-cta"><a class="btn bronce" href="#tratamientos">Ver tratamientos</a><a class="btn linea" href="#cita">Valoración gratuita</a></div>
+<div class="linea-oro"></div>
+<div class="hero-datos">
+<div><b>+6,000</b><span>pacientes atendidas</span></div>
+<div><b>12 años</b><span>de experiencia</span></div>
+<div><b>4.9 ★</b><span>valoración promedio</span></div>
+</div>
+</div>
+<div class="hero-foto"><img src="assets/foto1.jpg" alt="Tratamiento facial con tecnología en la clínica Aura"></div>
+</div></section>
+
+<section id="tratamientos"><div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">Tratamientos</span><h2>¿Qué quieres mejorar hoy?</h2><p>Filtra por tu objetivo y descubre el protocolo indicado, con precio y duración claros desde el inicio.</p></div>
+<div class="filtros reveal" id="filtros" role="group" aria-label="Filtrar por objetivo"></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="experiencia" style="padding-top:8px"><div class="wrap experiencia">
+<img class="reveal" src="assets/foto2.jpg" alt="Masaje facial relajante durante un tratamiento">
+<div class="reveal">
+<span class="eyebrow">La experiencia Aura</span>
+<h2 style="font-size:clamp(2.2rem,6vw,3.4rem);margin:14px 0">Un ritual, no una cita más</h2>
+<ul class="lista">
+<li><span class="n">01</span><div><b>Valoración médica sin costo</b><span>Escuchamos tu objetivo y revisamos tu piel antes de recomendar nada.</span></div></li>
+<li><span class="n">02</span><div><b>Plan a tu medida</b><span>Protocolo, sesiones y precio total por escrito. Sin sorpresas.</span></div></li>
+<li><span class="n">03</span><div><b>Seguimiento real</b><span>Te escribimos después de cada sesión para ver cómo responde tu piel.</span></div></li>
+</ul>
+</div>
+</div></section>
+
+<section id="cita" style="padding-top:8px"><div class="wrap">
+<div class="cita reveal">
+<div>
+<span class="eyebrow">Valoración gratuita</span>
+<h2>Agenda tu primera visita</h2>
+<p>Elige tratamiento, día y hora. Te confirmamos por WhatsApp en horario laboral. Si no sabes qué necesitas, elige «Valoración general» y lo decidimos contigo.</p>
+<p style="margin-top:18px">📍 Calle Rafael Augusto Sánchez 88, Naco, Santo Domingo<br>🕐 Lunes a viernes 9 a.m.–7 p.m. · Sábado 9 a.m.–3 p.m.</p>
+</div>
+<div>
+<label class="campo" for="tratSel">Tratamiento de interés</label>
+<select id="tratSel"></select>
+<label class="campo">Día</label>
+<div class="dias" id="dias"></div>
+<label class="campo">Hora</label>
+<div class="horas" id="horas"></div>
+<label class="campo" for="nombre">Tu nombre</label>
+<input type="text" id="nombre" placeholder="Ej.: Laura Peña" autocomplete="name">
+<div class="resumen" id="resumen"></div>
+<a class="btn bronce" id="btnWhats" href="#" target="_blank" rel="noopener" style="width:100%;justify-content:center">Confirmar por WhatsApp</a>
+</div>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="logo">Aura<small>Estética clínica</small></div>
+<p style="margin-top:16px">Calle Rafael Augusto Sánchez 88, Naco, Santo Domingo · WhatsApp 809-555-0115</p>
+<p class="muestra">Página de muestra — negocio ficticio. Precios y datos de ejemplo. Los resultados pueden variar según cada paciente.</p>
+</div></footer>
+
+<script>
+const WA="18095550115",fmt=n=>"RD$"+n.toLocaleString("es-DO");
+const tratamientos=[
+{n:"Limpieza facial profunda",obj:"Piel luminosa",p:2500,dur:"60 min",d:"Extracción suave, exfoliación enzimática y mascarilla calmante. Ideal para empezar."},
+{n:"HydraGlow facial",obj:"Piel luminosa",p:4200,dur:"75 min",d:"Hidratación profunda con ácido hialurónico para un brillo inmediato, sin downtime."},
+{n:"Peeling químico suave",obj:"Manchas y textura",p:3800,dur:"45 min",d:"Renueva la superficie de la piel y unifica el tono de forma progresiva."},
+{n:"Láser para manchas",obj:"Manchas y textura",p:6500,dur:"40 min",d:"Tecnología láser de última generación para manchas solares y melasma."},
+{n:"Radiofrecuencia facial",obj:"Firmeza y rejuvenecimiento",p:5500,dur:"60 min",d:"Estimula colágeno para una piel más firme y un óvalo facial definido."},
+{n:"Bioestimuladores de colágeno",obj:"Firmeza y rejuvenecimiento",p:18500,dur:"50 min",d:"Rejuvenecimiento natural y progresivo, aplicado por médico estético."},
+{n:"Depilación láser cuerpo completo",obj:"Depilación láser",p:4900,dur:"90 min",d:"Diodo de triple onda, apto para pieles morenas. Precio por sesión."},
+{n:"Depilación láser axilas + bikini",obj:"Depilación láser",p:2200,dur:"35 min",d:"El dúo más pedido, con gel frío para mayor comodidad."},
+{n:"Masaje reductor corporal",obj:"Corporal",p:3200,dur:"60 min",d:"Drenaje y modelado con maderoterapia y aparatología combinada."},
+{n:"Tratamiento anticelulítico",obj:"Corporal",p:4600,dur:"70 min",d:"Ondas de choque y radiofrecuencia para piel más lisa y uniforme."},
+{n:"Facial para acné activo",obj:"Manchas y textura",p:3400,dur:"60 min",d:"Protocolo antiinflamatorio con luz LED azul y ácidos suaves."},
+{n:"Ritual Aura signature",obj:"Piel luminosa",p:7800,dur:"110 min",d:"Nuestro facial completo: limpieza, HydraGlow, masaje y mascarilla de oro."}];
+const objetivos=["Todos",...new Set(tratamientos.map(t=>t.obj))];
+let filtro="Todos";
+const $=s=>document.querySelector(s);
+$("#filtros").innerHTML=objetivos.map(o=>`<button type="button" class="filtro" data-obj="${o}" aria-pressed="${o==="Todos"}">${o}</button>`).join("");
+function pintar(){
+ const lista=tratamientos.filter(t=>filtro==="Todos"||t.obj===filtro);
+ $("#grid").innerHTML=lista.map((t,i)=>`<article class="trat" style="animation-delay:${i*60}ms">
+ <span class="obj">${t.obj}</span><h3>${t.n}</h3><p>${t.d}</p>
+ <div class="meta"><span>⏱ ${t.dur}</span><span>Valoración incluida</span></div>
+ <div class="pie"><div class="precio">${fmt(t.p)}<small>por sesión</small></div>
+ <button type="button" class="elegir" data-trat="${t.n}">Agendar →</button></div></article>`).join("");
+}
+$("#filtros").addEventListener("click",e=>{const b=e.target.closest(".filtro");if(!b)return;filtro=b.dataset.obj;
+ document.querySelectorAll(".filtro").forEach(x=>x.setAttribute("aria-pressed",x===b));pintar()});
+/* Cita */
+$("#tratSel").innerHTML=`<option>Valoración general (sin costo)</option>`+
+ tratamientos.map(t=>`<option>${t.n} — ${fmt(t.p)}</option>`).join("");
+const dias=[];{let d=new Date();while(dias.length<6){d.setDate(d.getDate()+1);if(d.getDay()!==0)dias.push(new Date(d))}}
+const horas=["9:00 a.m.","10:30 a.m.","12:00 p.m.","2:00 p.m.","3:30 p.m.","5:00 p.m.","6:00 p.m."];
+let cita={dia:dias[0],hora:horas[2]};
+$("#dias").innerHTML=dias.map((d,i)=>`<button type="button" class="dia" data-i="${i}" aria-pressed="${i===0}">
+${d.toLocaleDateString("es-DO",{weekday:"short"})}<small>${d.getDate()} ${d.toLocaleDateString("es-DO",{month:"short"})}</small></button>`).join("");
+$("#horas").innerHTML=horas.map(h=>`<button type="button" class="hora" data-h="${h}" aria-pressed="${h===cita.hora}">${h}</button>`).join("");
+function resumen(){
+ const fecha=cita.dia.toLocaleDateString("es-DO",{weekday:"long",day:"numeric",month:"long"});
+ const trat=$("#tratSel").value,nombre=$("#nombre").value.trim();
+ $("#resumen").innerHTML=`✨ Tu valoración: <b>${trat}</b>, el <b>${fecha}</b> a las <b>${cita.hora}</b>${nombre?`, a nombre de <b>${nombre}</b>`:""}.`;
+ const msg=`Hola Aura Estética Clínica, quiero agendar una valoración:\n• Tratamiento: ${trat}\n• Día: ${fecha}\n• Hora: ${cita.hora}${nombre?`\n• Nombre: ${nombre}`:""}`;
+ $("#btnWhats").href=`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
+}
+$("#dias").addEventListener("click",e=>{const b=e.target.closest(".dia");if(!b)return;cita.dia=dias[+b.dataset.i];
+ document.querySelectorAll(".dia").forEach(x=>x.setAttribute("aria-pressed",x===b));resumen()});
+$("#horas").addEventListener("click",e=>{const b=e.target.closest(".hora");if(!b)return;cita.hora=b.dataset.h;
+ document.querySelectorAll(".hora").forEach(x=>x.setAttribute("aria-pressed",x===b));resumen()});
+$("#tratSel").addEventListener("change",resumen);
+$("#nombre").addEventListener("input",resumen);
+$("#grid").addEventListener("click",e=>{const b=e.target.closest("[data-trat]");if(!b)return;
+ const opt=[...$("#tratSel").options].find(o=>o.text.startsWith(b.dataset.trat));
+ if(opt)$("#tratSel").value=opt.value;resumen();
+ document.querySelector("#cita").scrollIntoView({behavior:"smooth"})});
+pintar();resumen();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script></body></html>
