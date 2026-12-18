@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brisa Limpia RD — Limpieza de hogares en Santo Domingo</title>
+<meta name="description" content="Limpieza profesional de casas y apartamentos en Santo Domingo y Santiago. Calcula tu precio al instante y reserva por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+:root{--celeste:#2fb3d8;--celeste2:#8fdcf2;--azul:#0d5a78;--tinta:#123744;--fondo:#f2fbfe;--blanco:#fff;--menta:#3ecf9b}
+html{scroll-behavior:smooth}
+body{font-family:"Nunito Sans",system-ui,sans-serif;color:var(--tinta);background:var(--fondo);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1140px,92%);margin:auto}
+h1,h2,h3{font-family:"Quicksand",sans-serif;line-height:1.15;color:var(--azul)}
+header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid #d8f0f8}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:12px 0;gap:12px}
+.logo{font-family:"Quicksand",sans-serif;font-weight:700;font-size:1.35rem;color:var(--azul)}
+.logo span{color:var(--celeste)}
+.logo i{display:inline-block;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#fff 0 22%,var(--celeste2) 45%,var(--celeste));margin-right:7px;vertical-align:-1px}
+.nav nav{display:none;gap:26px;font-weight:700;font-size:.95rem}
+.btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--celeste),#1b8fb8);color:#fff;font-weight:800;padding:13px 24px;border-radius:999px;border:0;cursor:pointer;font-size:1rem;box-shadow:0 10px 24px rgba(47,179,216,.35);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:#fff;color:var(--azul);box-shadow:inset 0 0 0 2px var(--celeste2)}
+.btn.wa{background:linear-gradient(135deg,#25c05e,#128c4b);box-shadow:0 10px 24px rgba(37,192,94,.35)}
+.hero{position:relative;padding:56px 0 70px;overflow:hidden;background:linear-gradient(180deg,#e3f6fd,#f2fbfe)}
+.bubble{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 30%,rgba(255,255,255,.95) 0 18%,rgba(143,220,242,.35) 45%,rgba(47,179,216,.18));border:1px solid rgba(143,220,242,.7);animation:float 9s ease-in-out infinite;pointer-events:none}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-26px)}}
+.hero-grid{position:relative;display:grid;gap:36px;align-items:center}
+.eyebrow{display:inline-block;background:#fff;color:var(--azul);font-weight:800;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;padding:7px 14px;border-radius:999px;box-shadow:0 4px 14px rgba(13,90,120,.12)}
+.hero h1{font-size:clamp(2.2rem,6vw,3.7rem);margin:18px 0 14px}
+.hero h1 em{font-style:normal;color:var(--celeste)}
+.hero p{font-size:1.1rem;max-width:34rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-foto{position:relative}
+.hero-foto img{border-radius:36px;aspect-ratio:4/3;object-fit:cover;width:100%;box-shadow:0 30px 60px rgba(13,90,120,.22)}
+.sello{position:absolute;left:16px;bottom:16px;background:#fff;border-radius:18px;padding:12px 16px;box-shadow:0 14px 30px rgba(13,90,120,.2);font-weight:800;color:var(--azul)}
+.sello small{display:block;font-weight:600;color:#5b7d89}
+section{padding:64px 0}
+.sec-head{max-width:40rem;margin-bottom:36px}
+.sec-head h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:10px}
+.cards{display:grid;gap:18px}
+.card{background:#fff;border-radius:26px;padding:26px;box-shadow:0 12px 30px rgba(13,90,120,.08);border:1px solid #e2f3f9}
+.card .ico{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,#e3f6fd,var(--celeste2));display:grid;place-items:center;font-size:1.5rem;margin-bottom:14px}
+.card h3{margin-bottom:8px;font-size:1.15rem}
+.card .precio{margin-top:14px;font-weight:800;color:var(--celeste)}
+.calc{background:linear-gradient(160deg,#0d5a78,#0a4259);border-radius:36px;padding:34px 22px;color:#eaf7fc;position:relative;overflow:hidden}
+.calc h2{color:#fff}
+.calc-grid{display:grid;gap:28px;position:relative}
+.field label{display:block;font-weight:800;margin-bottom:10px}
+.stepper{display:flex;align-items:center;gap:14px}
+.stepper button{width:44px;height:44px;border-radius:50%;border:2px solid var(--celeste2);background:transparent;color:#fff;font-size:1.3rem;cursor:pointer;font-weight:700}
+.stepper output{font-family:"Quicksand",sans-serif;font-size:1.6rem;font-weight:700;min-width:2ch;text-align:center}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:2px solid rgba(143,220,242,.6);background:transparent;color:#eaf7fc;padding:10px 16px;border-radius:999px;cursor:pointer;font-weight:700;font-family:inherit;font-size:.95rem}
+.chip.on{background:var(--celeste);border-color:var(--celeste);color:#fff}
+.extras{display:grid;gap:10px}
+.extras label{display:flex;gap:10px;align-items:center;background:rgba(255,255,255,.08);padding:12px 14px;border-radius:14px;cursor:pointer;font-weight:600}
+.extras input{width:20px;height:20px;accent-color:var(--menta)}
+.extras b{margin-left:auto;color:var(--celeste2)}
+.resumen{background:#fff;color:var(--tinta);border-radius:26px;padding:26px;align-self:start}
+.resumen h3{margin-bottom:14px}
+.resumen ul{list-style:none;padding:0;display:grid;gap:8px;font-size:.97rem}
+.resumen li{display:flex;justify-content:space-between;gap:12px}
+.resumen .total{border-top:2px dashed #cdeaf4;margin-top:16px;padding-top:16px;display:flex;justify-content:space-between;align-items:baseline}
+.resumen .total strong{font-family:"Quicksand",sans-serif;font-size:1.9rem;color:var(--azul)}
+.resumen .btn{width:100%;justify-content:center;margin-top:18px}
+.nota{font-size:.85rem;color:#5b7d89;margin-top:12px;text-align:center}
+.galeria{display:grid;gap:16px}
+.galeria figure{border-radius:26px;overflow:hidden;position:relative}
+.galeria img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover}
+.galeria figcaption{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.92);padding:8px 14px;border-radius:999px;font-weight:800;color:var(--azul);font-size:.9rem}
+.testi{display:grid;gap:18px}
+.testi blockquote{background:#fff;border-radius:26px;padding:26px;border:1px solid #e2f3f9;box-shadow:0 12px 30px rgba(13,90,120,.06)}
+.testi .estrellas{color:#ffb703;letter-spacing:2px}
+.testi footer{margin-top:12px;font-weight:800;color:var(--azul)}
+.testi footer small{display:block;color:#5b7d89;font-weight:600}
+footer.pie{background:var(--azul);color:#cdeaf4;padding:44px 0 30px}
+.pie-grid{display:grid;gap:26px}
+.pie h3{color:#fff;margin-bottom:10px}
+.muestra{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,255,.2);font-size:.85rem;opacity:.85}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media(min-width:760px){
+ .nav nav{display:flex}
+ .hero-grid{grid-template-columns:1.05fr .95fr}
+ .cards{grid-template-columns:repeat(3,1fr)}
+ .calc{padding:48px}
+ .calc-grid{grid-template-columns:1.15fr .85fr}
+ .galeria{grid-template-columns:1.2fr .8fr}
+ .galeria figure:first-child{grid-row:span 2}
+ .galeria figure:first-child img{aspect-ratio:auto;height:100%}
+ .testi{grid-template-columns:repeat(3,1fr)}
+ .pie-grid{grid-template-columns:2fr 1fr 1fr}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#"><i></i>Brisa<span>Limpia</span> RD</a>
+<nav><a href="#servicios">Servicios</a><a href="#calculadora">Calculadora</a><a href="#opiniones">Opiniones</a></nav>
+<a class="btn" href="#calculadora">Cotizar ahora</a>
+</div></header>
+
+<div class="hero">
+<span class="bubble" style="width:90px;height:90px;left:4%;top:12%"></span>
+<span class="bubble" style="width:46px;height:46px;left:14%;top:64%;animation-delay:-3s"></span>
+<span class="bubble" style="width:64px;height:64px;right:6%;top:8%;animation-delay:-5s"></span>
+<span class="bubble" style="width:34px;height:34px;right:20%;bottom:10%;animation-delay:-2s"></span>
+<div class="wrap hero-grid">
+<div>
+<span class="eyebrow">Santo Domingo · Santiago · Punta Cana</span>
+<h1>Tu casa brillando, <em>sin mover un dedo.</em></h1>
+<p>Equipo de limpieza profesional con productos incluidos, personal verificado y garantía de repaso gratis si algo no queda como esperabas.</p>
+<div class="hero-cta">
+<a class="btn" href="#calculadora">Calcular mi precio</a>
+<a class="btn ghost" href="https://wa.me/18095550141?text=Hola%20Brisa%20Limpia%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20limpieza" target="_blank" rel="noopener">WhatsApp 809-555-0141</a>
+</div>
+</div>
+<div class="hero-foto">
+<img src="assets/hero.jpg" alt="Profesional de Brisa Limpia aspirando una sala luminosa">
+<div class="sello">+2,400 hogares limpios<small>Calificación 4.9 de 5 · 618 reseñas</small></div>
+</div>
+</div>
+</div>
+
+<section id="servicios"><div class="wrap">
+<div class="sec-head reveal"><h2>Servicios que dejan la casa como nueva</h2><p>Desde la limpieza semanal hasta el detalle profundo antes de una mudanza o una fiesta.</p></div>
+<div class="cards">
+<article class="card reveal"><div class="ico">🧽</div><h3>Limpieza regular</h3><p>Cocina, baños, pisos, polvo y camas tendidas. Ideal cada semana o quincena para mantener todo en orden.</p><p class="precio">Desde RD$2,450 por visita</p></article>
+<article class="card reveal"><div class="ico">✨</div><h3>Limpieza profunda</h3><p>Detrás de los muebles, zócalos, ventanales, grasa de cocina y sarro de baños. La casa queda como el primer día.</p><p class="precio">Desde RD$4,900 por visita</p></article>
+<article class="card reveal"><div class="ico">📦</div><h3>Entrada / salida</h3><p>Antes de entregar o recibir una vivienda: gabinetes por dentro, closets, electrodomésticos y cada rincón.</p><p class="precio">Desde RD$5,600 por visita</p></article>
+<article class="card reveal"><div class="ico">🏢</div><h3>Oficinas y locales</h3><p>Planes fuera de horario para que tu equipo llegue cada mañana a un espacio impecable.</p><p class="precio">Cotización a la medida</p></article>
+<article class="card reveal"><div class="ico">🪟</div><h3>Ventanales y cristales</h3><p>Interior y exterior hasta tercer piso, con equipo de seguridad y acabado sin marcas.</p><p class="precio">Desde RD$1,800</p></article>
+<article class="card reveal"><div class="ico">👕</div><h3>Planchado y lavandería</h3><p>Ropa lavada, doblada y planchada en tu propia casa, lista para la semana.</p><p class="precio">Desde RD$950 por tanda</p></article>
+</div>
+</div></section>
+
+<section id="calculadora" style="padding-top:0"><div class="wrap">
+<div class="calc reveal">
+<span class="bubble" style="width:120px;height:120px;right:-30px;top:-30px"></span>
+<span class="bubble" style="width:56px;height:56px;left:38%;bottom:-16px;animation-delay:-4s"></span>
+<div class="sec-head"><h2>Calcula tu limpieza en 30 segundos</h2><p style="color:#cdeaf4">Precio final con productos y equipos incluidos. Sin sorpresas.</p></div>
+<div class="calc-grid">
+<div>
+<div class="field"><label>Habitaciones</label>
+<div class="stepper"><button type="button" data-step="hab,-1" aria-label="Menos habitaciones">−</button><output id="habOut">2</output><button type="button" data-step="hab,1" aria-label="Más habitaciones">+</button></div></div>
+<div class="field" style="margin-top:24px"><label>Baños</label>
+<div class="stepper"><button type="button" data-step="ban,-1" aria-label="Menos baños">−</button><output id="banOut">1</output><button type="button" data-step="ban,1" aria-label="Más baños">+</button></div></div>
+<div class="field" style="margin-top:24px"><label>Frecuencia</label>
+<div class="chips" id="frecChips">
+<button type="button" class="chip" data-frec="unica" data-desc="0">Una sola vez</button>
+<button type="button" class="chip on" data-frec="semanal" data-desc="0.20">Semanal −20%</button>
+<button type="button" class="chip" data-frec="quincenal" data-desc="0.12">Quincenal −12%</button>
+<button type="button" class="chip" data-frec="mensual" data-desc="0.05">Mensual −5%</button>
+</div></div>
+<div class="field" style="margin-top:24px"><label>Extras</label>
+<div class="extras" id="extras">
+<label><input type="checkbox" value="650" data-nombre="Interior de nevera"> Interior de nevera <b>+RD$650</b></label>
+<label><input type="checkbox" value="750" data-nombre="Interior de horno"> Interior de horno <b>+RD$750</b></label>
+<label><input type="checkbox" value="900" data-nombre="Ventanales interiores"> Ventanales interiores <b>+RD$900</b></label>
+<label><input type="checkbox" value="950" data-nombre="Planchado (1 tanda)"> Planchado (1 tanda) <b>+RD$950</b></label>
+</div></div>
+</div>
+<aside class="resumen">
+<h3>Tu cotización</h3>
+<ul id="detalle"></ul>
+<div class="total"><span>Por visita</span><strong id="total">RD$0</strong></div>
+<a class="btn wa" id="waBtn" href="#" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+<p class="nota">Pagas después del servicio. Cancela o reprograma gratis hasta 12 horas antes.</p>
+</aside>
+</div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="sec-head reveal"><h2>Así queda una casa Brisa Limpia</h2></div>
+<div class="galeria">
+<figure class="reveal"><img src="assets/foto2.jpg" alt="Cocina blanca impecable después de una limpieza profunda"><figcaption>Cocina profunda · Piantini</figcaption></figure>
+<figure class="reveal"><img src="assets/foto3.jpg" alt="Productos de limpieza y paños de microfibra"><figcaption>Productos incluidos</figcaption></figure>
+<figure class="reveal"><img src="assets/hero.jpg" alt="Sala aspirada y ordenada"><figcaption>Sala y pisos · Naco</figcaption></figure>
+</div>
+</div></section>
+
+<section id="opiniones" style="padding-top:0"><div class="wrap">
+<div class="sec-head reveal"><h2>Vecinos que ya no limpian los sábados</h2></div>
+<div class="testi">
+<blockquote class="reveal"><p class="estrellas">★★★★★</p><p>“Llegan puntuales, traen todo y la casa huele riquísimo. El plan semanal me cambió la vida.”</p><footer>Mariela R.<small>Piantini, Santo Domingo</small></footer></blockquote>
+<blockquote class="reveal"><p class="estrellas">★★★★★</p><p>“Pedí la profunda antes de mudarme y dejaron el apartamento como nuevo, hasta los gabinetes por dentro.”</p><footer>José A. Peña<small>Los Jardines, Santiago</small></footer></blockquote>
+<blockquote class="reveal"><p class="estrellas">★★★★★</p><p>“La calculadora me dio el precio exacto que pagué. Nada de ‘depende’ ni cargos escondidos.”</p><footer>Carmen D.<small>Bella Vista, Santo Domingo</small></footer></blockquote>
+</div>
+</div></section>
+
+<footer class="pie"><div class="wrap">
+<div class="pie-grid">
+<div><h3>Brisa Limpia RD</h3><p>Limpieza profesional de hogares y oficinas con personal verificado, productos incluidos y garantía de repaso.</p></div>
+<div><h3>Contacto</h3><p>WhatsApp 809-555-0141<br>hola@brisalimpia.example<br>Lun a Sáb · 7:00 a. m. – 7:00 p. m.</p></div>
+<div><h3>Zonas</h3><p>Santo Domingo · Santiago<br>Punta Cana · La Romana<br>San Cristóbal</p></div>
+</div>
+<p class="muestra">Página de muestra — negocio ficticio. Precios de ejemplo en pesos dominicanos (RD$).</p>
+</div></footer>
+
+<script>
+const fmt=n=>"RD$"+Math.round(n).toLocaleString("es-DO");
+let hab=2,ban=1,frec="semanal",desc=0.20;
+const frecTxt={unica:"una sola vez",semanal:"semanal",quincenal:"quincenal",mensual:"mensual"};
+function calc(){
+  const base=1500+hab*400+ban*350;
+  const descuento=base*desc;
+  let extrasTotal=0;const extrasSel=[];
+  document.querySelectorAll("#extras input:checked").forEach(c=>{extrasTotal+=+c.value;extrasSel.push(c.dataset.nombre);});
+  const total=base-descuento+extrasTotal;
+  document.getElementById("habOut").textContent=hab;
+  document.getElementById("banOut").textContent=ban;
+  let html=`<li><span>${hab} habitación(es) · ${ban} baño(s)</span><b>${fmt(base)}</b></li>`;
+  if(descuento>0)html+=`<li><span>Descuento ${frecTxt[frec]}</span><b>−${fmt(descuento)}</b></li>`;
+  extrasSel.forEach(n=>{const v=document.querySelector(`#extras input[data-nombre="${n}"]`).value;html+=`<li><span>${n}</span><b>+${fmt(+v)}</b></li>`;});
+  document.getElementById("detalle").innerHTML=html;
+  document.getElementById("total").textContent=fmt(total);
+  const msg=`Hola Brisa Limpia, quiero reservar una limpieza ${frecTxt[frec]} para ${hab} habitación(es) y ${ban} baño(s)${extrasSel.length?`, con extras: ${extrasSel.join(", ")}`:""}. La calculadora me dio ${fmt(total)} por visita.`;
+  document.getElementById("waBtn").href="https://wa.me/18095550141?text="+encodeURIComponent(msg);
+}
+document.querySelectorAll("[data-step]").forEach(b=>b.addEventListener("click",()=>{
+  const[k,d]=b.dataset.step.split(",");
+  if(k==="hab")hab=Math.min(8,Math.max(1,hab+ +d));else ban=Math.min(6,Math.max(1,ban+ +d));
+  calc();
+}));
+document.querySelectorAll("#frecChips .chip").forEach(c=>c.addEventListener("click",()=>{
+  document.querySelectorAll("#frecChips .chip").forEach(x=>x.classList.remove("on"));
+  c.classList.add("on");frec=c.dataset.frec;desc=+c.dataset.desc;calc();
+}));
+document.querySelectorAll("#extras input").forEach(c=>c.addEventListener("change",calc));
+calc();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("in")}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
