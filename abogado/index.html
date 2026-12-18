@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alcántara &amp; Asociados — Bufete de abogados en Santo Domingo</title>
+<meta name="description" content="Bufete ficticio en Santo Domingo. Consulta legal confidencial por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Archivo,sans-serif;background:#eef0f2;color:#16283f;overflow-x:hidden;line-height:1.6}
+img{max-width:100%;display:block}a{color:inherit}
+.rule{height:6px;background:#10243e}
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px clamp(18px,5vw,64px);border-bottom:1px solid #c9d1da}
+.logo{font-family:Newsreader,serif;font-size:1.5rem;font-weight:600;letter-spacing:.02em}.logo small{display:block;font-family:Archivo;font-size:.62rem;letter-spacing:.38em;text-transform:uppercase;color:#6b7a8c}
+.top nav{display:none;gap:28px;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase}.top nav a{text-decoration:none}
+.btn{background:#10243e;color:#fff!important;text-decoration:none;padding:13px 24px;font-weight:600;display:inline-block;letter-spacing:.04em}
+.btn:hover{background:#1d3a5f}
+.hero{display:grid;gap:0}
+.hero-text{padding:clamp(44px,8vw,90px) clamp(18px,5vw,64px)}
+.kicker{font-size:.72rem;letter-spacing:.36em;text-transform:uppercase;color:#8a6d3b;font-weight:700}
+h1{font-family:Newsreader,serif;font-weight:600;font-size:clamp(2.5rem,8vw,4.6rem);line-height:1.06;margin:16px 0}
+h1 em{color:#8a6d3b}
+.lede{font-family:Newsreader,serif;font-size:1.25rem;color:#3d4f66;max-width:540px}
+.lede::first-letter{font-size:2.6em;float:left;line-height:.85;padding:4px 10px 0 0;color:#10243e;font-weight:600}
+.stats{display:flex;gap:0;margin-top:38px;border-top:1px solid #c9d1da}
+.stats div{flex:1;padding:16px 12px 0 0}.stats b{font-family:Newsreader,serif;font-size:1.9rem;display:block}
+.stats span{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#6b7a8c}
+.hero-img{min-height:340px}.hero-img img{width:100%;height:100%;object-fit:cover;filter:saturate(.75)}
+section{padding:clamp(52px,8vw,96px) clamp(18px,5vw,64px)}
+h2{font-family:Newsreader,serif;font-weight:600;font-size:clamp(2rem,6vw,3.1rem);line-height:1.12;margin:12px 0 14px}
+.areas{display:grid;border-top:2px solid #10243e;margin-top:36px}
+.area{display:grid;gap:6px;padding:24px 4px;border-bottom:1px solid #c9d1da;cursor:pointer;background:transparent;border-left:0;border-right:0;border-top:0;text-align:left;font:inherit;color:inherit;width:100%}
+.area:hover{background:#e3e8ee}.area.sel{background:#10243e;color:#eef0f2}
+.area .num{font-family:Newsreader,serif;font-style:italic;color:#8a6d3b;font-size:1.1rem}
+.area h3{font-family:Newsreader,serif;font-size:1.55rem;font-weight:600}
+.area p{color:inherit;opacity:.75;max-width:560px}
+.area .fee{font-weight:700;letter-spacing:.05em}
+.consulta{background:#fff;border:1px solid #c9d1da;display:grid}
+.consulta .in{padding:clamp(26px,5vw,48px)}
+label{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:#6b7a8c;display:grid;gap:7px;margin-top:18px;font-weight:600}
+input,select,textarea{font:inherit;padding:12px;border:1px solid #c9d1da;background:#f7f8fa;color:#16283f;width:100%;border-radius:0}
+textarea{min-height:96px;resize:vertical}
+.resumen{background:#10243e;color:#eef0f2;padding:clamp(26px,5vw,48px)}
+.resumen h3{font-family:Newsreader,serif;font-size:1.6rem;margin-bottom:14px}
+.resumen .fee{font-family:Newsreader,serif;font-size:2.4rem;color:#d9b877}
+.resumen p{opacity:.85;margin:10px 0}
+.btn-gold{background:#8a6d3b;color:#fff!important;text-decoration:none;padding:15px 26px;font-weight:700;display:block;text-align:center;margin-top:20px}
+.process{display:grid;gap:0;border-top:2px solid #10243e;margin-top:36px}
+.step{display:grid;gap:4px;padding:22px 4px;border-bottom:1px solid #c9d1da}
+.step b{font-family:Newsreader,serif;font-size:1.3rem}.step span{color:#8a6d3b;font-weight:700;letter-spacing:.2em;font-size:.75rem}
+.split{display:grid;gap:34px}.split img{height:380px;width:100%;object-fit:cover;filter:saturate(.75)}
+details{border-bottom:1px solid #c9d1da;padding:18px 4px}summary{font-family:Newsreader,serif;font-size:1.2rem;cursor:pointer;font-weight:600}
+details p{margin-top:8px;color:#3d4f66}
+footer{background:#10243e;color:#c9d1da;padding:44px clamp(18px,5vw,64px);display:grid;gap:14px;font-size:.92rem}
+footer .logo{color:#fff}.muestra{opacity:.6;font-size:.8rem}
+.reveal{opacity:0;transform:translateY(22px);transition:.75s ease}.reveal.on{opacity:1;transform:none}
+@media(min-width:900px){.top nav{display:flex}.hero{grid-template-columns:1.05fr .95fr}.hero-img{min-height:640px}
+.area{grid-template-columns:70px 1fr auto;align-items:center;gap:24px}.consulta{grid-template-columns:1.2fr .8fr}
+.process{grid-template-columns:repeat(4,1fr)}.step{border-bottom:0;border-right:1px solid #c9d1da;padding:22px}
+.split{grid-template-columns:1fr 1fr;align-items:center}footer{grid-template-columns:2fr 1fr 1fr}}
+.top .btn{white-space:nowrap}@media(max-width:560px){.logo{font-size:1.18rem}.top .btn{padding:11px 14px;font-size:.88rem}}
+</style></head><body>
+<div class="rule"></div>
+<header class="top"><div class="logo">Alcántara &amp; Asociados<small>Abogados · Santo Domingo</small></div>
+<nav><a href="#areas">Áreas</a><a href="#proceso">Proceso</a><a href="#preguntas">Preguntas</a></nav>
+<a class="btn" href="#consulta">Consulta confidencial</a></header>
+
+<div class="hero"><div class="hero-text">
+<p class="kicker">Bufete boutique · Desde 2009</p>
+<h1>Su caso merece una estrategia, <em>no una improvisación</em></h1>
+<p class="lede">Defendemos patrimonios, empresas y familias dominicanas con rigor documental y comunicación clara en cada etapa del proceso.</p>
+<div class="stats"><div><b>15+</b><span>Años de práctica</span></div><div><b>480</b><span>Casos atendidos</span></div><div><b>24 h</b><span>Respuesta inicial</span></div></div>
+</div><div class="hero-img"><img src="assets/foto1.jpg" alt="Biblioteca jurídica clásica con columnas y estanterías"></div></div>
+
+<section id="areas"><p class="kicker reveal">Áreas de práctica</p>
+<h2 class="reveal">Seleccione su área legal</h2>
+<p class="reveal" style="max-width:560px;color:#3d4f66">Al elegir un área, su consulta queda preparada con el honorario de la primera sesión. Sin compromiso.</p>
+<div class="areas" id="areasList">
+<button class="area sel" data-name="Derecho civil y contratos" data-fee="3500"><span class="num">N.º 01</span><span><h3>Derecho civil y contratos</h3><p>Contratos, cobros, responsabilidad civil y disputas patrimoniales.</p></span><span class="fee">Consulta RD$3,500</span></button>
+<button class="area" data-name="Derecho inmobiliario" data-fee="4500"><span class="num">N.º 02</span><span><h3>Derecho inmobiliario</h3><p>Compraventas, títulos, deslindes y debida diligencia de inmuebles.</p></span><span class="fee">Consulta RD$4,500</span></button>
+<button class="area" data-name="Derecho laboral" data-fee="3000"><span class="num">N.º 03</span><span><h3>Derecho laboral</h3><p>Despidos, prestaciones, contratos de trabajo y defensa de empresas.</p></span><span class="fee">Consulta RD$3,000</span></button>
+<button class="area" data-name="Derecho de familia" data-fee="3000"><span class="num">N.º 04</span><span><h3>Derecho de familia</h3><p>Divorcios, guarda, pensión alimentaria y sucesiones.</p></span><span class="fee">Consulta RD$3,000</span></button>
+<button class="area" data-name="Derecho comercial" data-fee="5000"><span class="num">N.º 05</span><span><h3>Derecho comercial</h3><p>Constitución de sociedades, gobierno corporativo y franquicias.</p></span><span class="fee">Consulta RD$5,000</span></button>
+</div></section>
+
+<section id="consulta" style="padding-top:0"><div class="consulta">
+<div class="in"><p class="kicker">Primera consulta</p><h2>Cuéntenos su caso</h2>
+<label>Su nombre<input id="name" placeholder="Nombre y apellido"></label>
+<label>Modalidad<select id="mode"><option>Presencial — Piantini</option><option>Videollamada</option><option>Llamada telefónica</option></select></label>
+<label>¿Qué tan urgente es?<select id="urg"><option>Puede esperar unos días</option><option>Tengo una fecha límite cercana</option><option>Urgente: necesito respuesta hoy</option></select></label>
+<label>Resumen breve de su situación<textarea id="desc" placeholder="Describa los hechos principales. Todo lo que comparta es confidencial."></textarea></label>
+</div>
+<div class="resumen"><h3>Su consulta</h3>
+<p id="sumArea">Derecho civil y contratos</p>
+<p class="fee" id="sumFee">RD$3,500</p>
+<p id="sumMode">Presencial — Piantini · Puede esperar unos días</p>
+<p>La primera sesión dura 45 minutos e incluye revisión de documentos y ruta de acción por escrito.</p>
+<a class="btn-gold" id="wa" href="#" target="_blank" rel="noopener">Solicitar consulta por WhatsApp</a>
+<p style="font-size:.85rem">WhatsApp: 809-555-0143 · Lun–Vie 8:30 a.m.–6:00 p.m.</p></div>
+</div></section>
+
+<section id="proceso"><p class="kicker reveal">Método de trabajo</p><h2 class="reveal">Un proceso claro, paso a paso</h2>
+<div class="process">
+<div class="step reveal"><span>PASO 01</span><b>Escucha</b><p>Revisamos hechos y documentos en la primera consulta.</p></div>
+<div class="step reveal"><span>PASO 02</span><b>Estrategia</b><p>Recibe opciones, riesgos y costos por escrito.</p></div>
+<div class="step reveal"><span>PASO 03</span><b>Ejecución</b><p>Negociación o litigio, con informes en cada hito.</p></div>
+<div class="step reveal"><span>PASO 04</span><b>Cierre</b><p>Acuerdo o sentencia, y archivo ordenado de su caso.</p></div>
+</div></section>
+
+<section style="padding-top:0"><div class="split">
+<img class="reveal" src="assets/foto2.jpg" alt="Sala de lectura jurídica con estanterías de madera">
+<div class="reveal"><p class="kicker">El bufete</p><h2>Rigor de biblioteca, trato de persona</h2>
+<p style="color:#3d4f66">Somos un equipo pequeño a propósito: cada caso lo lleva un socio, no un pasante. Usted siempre sabrá quién trabaja su asunto y en qué punto está.</p>
+<img src="assets/foto3.jpg" alt="Interior amplio de una biblioteca de derecho" style="height:190px;margin-top:22px"></div>
+</div></section>
+
+<section id="preguntas" style="padding-top:0"><p class="kicker reveal">Preguntas frecuentes</p><h2 class="reveal">Antes de escribirnos</h2>
+<details class="reveal"><summary>¿La primera consulta tiene costo?</summary><p>Sí, según el área (RD$3,000–5,000). Incluye 45 minutos con un socio y la ruta de acción por escrito; si nos contrata, se descuenta de los honorarios.</p></details>
+<details class="reveal"><summary>¿Lo que comparta es confidencial?</summary><p>Absolutamente. El secreto profesional cubre todo lo que nos cuente, contrate o no nuestros servicios.</p></details>
+<details class="reveal"><summary>¿Atienden fuera de Santo Domingo?</summary><p>Sí, por videollamada para todo el país, y presencialmente en Santiago con cita previa.</p></details>
+</section>
+
+<footer><div><div class="logo">Alcántara &amp; Asociados</div><p>Av. Winston Churchill, Piantini, Santo Domingo</p></div>
+<div><p>WhatsApp: 809-555-0143</p><p>contacto@alcantaraasociados.example</p></div>
+<div><p>Lun–Vie 8:30 a.m.–6:00 p.m.</p><p class="muestra">Página de muestra — negocio ficticio</p></div></footer>
+
+<script>
+const $=id=>document.getElementById(id),fmt=n=>'RD$'+n.toLocaleString('es-DO');
+let area='Derecho civil y contratos',fee=3500;
+$('areasList').addEventListener('click',e=>{const b=e.target.closest('.area');if(!b)return;
+ document.querySelectorAll('.area').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');
+ area=b.dataset.name;fee=+b.dataset.fee;calc()});
+function calc(){
+ $('sumArea').textContent=area;$('sumFee').textContent=fmt(fee);
+ $('sumMode').textContent=$('mode').value+' · '+$('urg').value;
+ const name=$('name').value.trim(),desc=$('desc').value.trim();
+ const msg=`Hola Alcántara & Asociados, soy ${name||'un cliente'} y solicito una primera consulta de ${area} (${fmt(fee)}), modalidad ${$('mode').value.toLowerCase()}. Urgencia: ${$('urg').value.toLowerCase()}.${desc?' Mi caso: '+desc:''}`;
+ $('wa').href='https://wa.me/18095550143?text='+encodeURIComponent(msg);
+}
+['name','mode','urg','desc'].forEach(id=>$(id).addEventListener('input',calc));calc();
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
