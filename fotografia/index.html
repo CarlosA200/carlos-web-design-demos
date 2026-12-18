@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luz &amp; Sombra Studio — Fotografía en Santo Domingo</title>
+<meta name="description" content="Estudio de fotografía: retratos, bodas y producto. Portafolio en blanco y negro, paquetes claros y reserva por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Archivo:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+:root{--negro:#111;--gris:#6f6f6f;--linea:#e2e2e2;--papel:#fafafa;--blanco:#fff}
+html{scroll-behavior:smooth}
+body{font-family:"Archivo",system-ui,sans-serif;color:var(--negro);background:var(--papel);line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block;filter:grayscale(1) contrast(1.06)}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92%);margin:auto}
+.mono{font-family:"Space Mono",monospace;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase}
+header{position:sticky;top:0;z-index:60;background:rgba(250,250,250,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--linea)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:12px}
+.logo{font-family:"Libre Caslon Text",serif;font-size:1.4rem;font-weight:700}
+.logo span{font-style:italic;font-weight:400}
+.nav nav{display:none;gap:30px}
+.nav nav a{font-family:"Space Mono",monospace;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--negro);color:#fff;font-family:"Space Mono",monospace;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;padding:15px 28px;border:1px solid var(--negro);cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:#fff;color:var(--negro)}
+.btn.linea{background:transparent;color:var(--negro)}
+.btn.linea:hover{background:var(--negro);color:#fff}
+.btn.wa{background:#128c4b;border-color:#128c4b;color:#fff}
+.btn.wa:hover{background:#0d6e3a;color:#fff}
+.hero{padding:56px 0 70px;border-bottom:1px solid var(--linea)}
+.hero-grid{display:grid;gap:40px;align-items:end}
+.hero h1{font-family:"Libre Caslon Text",serif;font-weight:400;font-size:clamp(2.9rem,8vw,5.4rem);line-height:1.02;margin:18px 0}
+.hero h1 em{font-style:italic}
+.hero p{color:#444;font-size:1.12rem;max-width:31rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.hero-foto figure{position:relative}
+.hero-foto img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.hero-foto figcaption{display:flex;justify-content:space-between;padding-top:12px;color:var(--gris)}
+.datos{display:flex;gap:36px;margin-top:38px;flex-wrap:wrap;border-top:1px solid var(--linea);padding-top:24px}
+.datos div b{display:block;font-family:"Libre Caslon Text",serif;font-size:1.9rem;font-weight:700}
+.datos div span{color:var(--gris);font-size:.9rem}
+section{padding:70px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:34px;border-bottom:1px solid var(--negro);padding-bottom:18px}
+.sec-head h2{font-family:"Libre Caslon Text",serif;font-weight:400;font-size:clamp(2.1rem,5vw,3.2rem);line-height:1.05}
+.sec-head h2 em{font-style:italic}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.filtro{background:transparent;border:1px solid var(--negro);padding:10px 20px;font-family:"Space Mono",monospace;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.filtro.on{background:var(--negro);color:#fff}
+.galeria{display:grid;gap:18px}
+.obra{position:relative;overflow:hidden;background:#ddd}
+.obra img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s,filter .6s}
+.obra:hover img{transform:scale(1.04);filter:grayscale(0)}
+.obra .velo{position:absolute;inset:auto 0 0 0;padding:38px 18px 16px;background:linear-gradient(transparent,rgba(0,0,0,.78));color:#fff;display:flex;justify-content:space-between;align-items:end;gap:12px}
+.obra .velo h3{font-family:"Libre Caslon Text",serif;font-weight:400;font-size:1.35rem}
+.obra .velo span{font-family:"Space Mono",monospace;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;opacity:.85;white-space:nowrap}
+.obra.oculta{display:none}
+.obra .lienzo{aspect-ratio:4/3;display:grid;place-items:center;text-align:center;padding:24px;color:#fff}
+.obra .lienzo .big{font-family:"Libre Caslon Text",serif;font-style:italic;font-size:2rem;line-height:1.15}
+.paquetes{display:grid;gap:0;border:1px solid var(--negro)}
+.paq{padding:32px 28px;background:#fff;display:flex;flex-direction:column}
+.paq+.paq{border-top:1px solid var(--linea)}
+.paq .mono{color:var(--gris)}
+.paq h3{font-family:"Libre Caslon Text",serif;font-weight:400;font-size:2rem;margin:10px 0 4px}
+.paq .precio{font-family:"Libre Caslon Text",serif;font-size:2.2rem;font-weight:700}
+.paq ul{list-style:none;padding:0;margin:18px 0 26px;display:grid;gap:9px;color:#333}
+.paq li{padding-left:22px;position:relative}
+.paq li::before{content:"—";position:absolute;left:0;color:var(--gris)}
+.paq .btn{margin-top:auto;justify-content:center}
+.paq.destacado{background:var(--negro);color:#fff}
+.paq.destacado .mono{color:#aaa}
+.paq.destacado ul{color:#ddd}
+.paq.destacado .btn{background:#fff;color:var(--negro);border-color:#fff}
+.reserva{display:grid;gap:34px}
+.field{margin-bottom:22px}
+.field label{display:block;font-family:"Space Mono",monospace;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:10px}
+.field input,.field select{width:100%;padding:15px 16px;border:1px solid #bbb;background:#fff;font:inherit;color:var(--negro)}
+.extras{display:grid;gap:10px}
+.extras label{display:flex;gap:10px;align-items:center;border:1px solid var(--linea);background:#fff;padding:14px 16px;cursor:pointer;font-family:"Archivo",sans-serif;letter-spacing:0;text-transform:none;font-size:.98rem;margin:0}
+.extras input{width:20px;height:20px;accent-color:var(--negro)}
+.extras b{margin-left:auto;white-space:nowrap}
+.resumen{border:1px solid var(--negro);background:#fff;padding:28px;align-self:start}
+.resumen h3{font-family:"Libre Caslon Text",serif;font-weight:400;font-size:1.7rem;margin-bottom:16px}
+.resumen ul{list-style:none;padding:0;display:grid;gap:9px}
+.resumen li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--linea);padding-bottom:8px}
+.resumen .total{display:flex;justify-content:space-between;align-items:baseline;margin-top:18px}
+.resumen .total strong{font-family:"Libre Caslon Text",serif;font-size:2.1rem}
+.resumen .btn{width:100%;justify-content:center;margin-top:18px}
+.nota{font-size:.86rem;color:var(--gris);margin-top:12px;text-align:center}
+.cita{max-width:46rem;margin:auto;text-align:center}
+.cita blockquote{font-family:"Libre Caslon Text",serif;font-style:italic;font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.35}
+.cita footer{margin-top:20px;color:var(--gris)}
+footer.pie{background:var(--negro);color:#bbb;padding:52px 0 30px}
+.pie .logo{color:#fff}
+.pie-grid{display:grid;gap:26px;margin-top:28px}
+.pie h3{color:#fff;font-family:"Space Mono",monospace;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:10px}
+.muestra{margin-top:32px;padding-top:18px;border-top:1px solid #333;font-size:.85rem}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+@media(min-width:820px){
+ .nav nav{display:flex}
+ .hero-grid{grid-template-columns:1.1fr .9fr}
+ .galeria{grid-template-columns:repeat(3,1fr)}
+ .obra.alta img,.obra.alta .lienzo{aspect-ratio:3/4}
+ .paquetes{grid-template-columns:repeat(3,1fr)}
+ .paq+.paq{border-top:0;border-left:1px solid var(--linea)}
+ .reserva{grid-template-columns:1.15fr .85fr}
+ .pie-grid{grid-template-columns:2fr 1fr 1fr}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#">Luz <span>&amp;</span> Sombra</a>
+<nav><a href="#portafolio">Portafolio</a><a href="#paquetes">Paquetes</a><a href="#reserva">Reserva</a></nav>
+<a class="btn" href="#reserva">Reservar sesión</a>
+</div></header>
+
+<div class="hero"><div class="wrap hero-grid">
+<div>
+<p class="mono">Estudio fotográfico · Santo Domingo</p>
+<h1>Historias contadas en <em>luz y sombra</em></h1>
+<p>Retratos con carácter, bodas sin poses forzadas y producto que vende. Blanco y negro en la vitrina; tu galería, en el color que la vida tenga.</p>
+<div class="hero-cta">
+<a class="btn" href="#portafolio">Ver portafolio</a>
+<a class="btn linea" href="https://wa.me/18095550145?text=Hola%20Luz%20y%20Sombra%2C%20quiero%20reservar%20una%20sesi%C3%B3n" target="_blank" rel="noopener">WhatsApp 809-555-0145</a>
+</div>
+<div class="datos">
+<div><b>12 años</b><span>detrás de la cámara</span></div>
+<div><b>+480</b><span>sesiones entregadas</span></div>
+<div><b>72 h</b><span>entrega exprés</span></div>
+</div>
+</div>
+<div class="hero-foto">
+<figure>
+<img src="assets/hero.jpg" alt="Retrato editorial en blanco y negro">
+<figcaption><span class="mono">Serie Retratos · N.º 04</span><span class="mono">f/1.8 · 85 mm</span></figcaption>
+</figure>
+</div>
+</div></div>
+
+<section id="portafolio"><div class="wrap">
+<div class="sec-head reveal"><h2>Portafolio <em>seleccionado</em></h2><p class="mono">Pasa el cursor: el color aparece</p></div>
+<div class="filtros" id="filtros">
+<button class="filtro on" data-f="todos">Todo</button>
+<button class="filtro" data-f="retratos">Retratos</button>
+<button class="filtro" data-f="bodas">Bodas</button>
+<button class="filtro" data-f="producto">Producto</button>
+</div>
+<div class="galeria" id="galeria">
+<figure class="obra alta reveal" data-cat="retratos"><img src="assets/hero.jpg" alt="Retrato editorial de mujer"><div class="velo"><h3>Retrato editorial</h3><span>Retratos</span></div></figure>
+<figure class="obra reveal" data-cat="bodas"><img src="assets/foto2.jpg" alt="Pareja de novios al atardecer"><div class="velo"><h3>Atardecer en la loma</h3><span>Bodas</span></div></figure>
+<figure class="obra reveal" data-cat="producto"><img src="assets/foto3.jpg" alt="Set de fotografía de producto en estudio"><div class="velo"><h3>Estudio de producto</h3><span>Producto</span></div></figure>
+<figure class="obra reveal" data-cat="retratos"><div class="lienzo" style="background:linear-gradient(150deg,#2a2a2a,#000)"><div><p class="big">“La mirada<br>lo dice todo”</p><p class="mono" style="margin-top:14px;opacity:.7">Sesiones personales</p></div></div><div class="velo"><h3>Marca personal</h3><span>Retratos</span></div></figure>
+<figure class="obra reveal" data-cat="bodas"><div class="lienzo" style="background:linear-gradient(150deg,#4d4d4d,#161616)"><div><p class="big">El sí,<br>sin poses</p><p class="mono" style="margin-top:14px;opacity:.7">Cobertura completa</p></div></div><div class="velo"><h3>Bodas documentales</h3><span>Bodas</span></div></figure>
+<figure class="obra reveal" data-cat="producto"><div class="lienzo" style="background:linear-gradient(150deg,#1c1c1c,#3a3a3a)"><div><p class="big">Tu producto,<br>protagonista</p><p class="mono" style="margin-top:14px;opacity:.7">Catálogos y redes</p></div></div><div class="velo"><h3>Catálogo comercial</h3><span>Producto</span></div></figure>
+</div>
+</div></section>
+
+<section id="paquetes" style="padding-top:0"><div class="wrap">
+<div class="sec-head reveal"><h2>Paquetes <em>claros</em></h2><p class="mono">Sin letra pequeña</p></div>
+<div class="paquetes">
+<article class="paq reveal"><p class="mono">01 · Retrato</p><h3>Esencial</h3><p class="precio">RD$6,500</p>
+<ul><li>Sesión de 1 hora en estudio</li><li>2 cambios de ropa</li><li>15 fotos editadas</li><li>Galería digital en 5 días</li></ul>
+<button class="btn linea" data-paq="6500">Elegir Esencial</button></article>
+<article class="paq destacado reveal"><p class="mono">02 · El favorito</p><h3>Historia</h3><p class="precio">RD$14,900</p>
+<ul><li>Sesión de 3 horas, 2 locaciones</li><li>4 cambios de ropa</li><li>40 fotos editadas</li><li>Álbum digital + 10 impresas</li><li>Maquillaje profesional incluido</li></ul>
+<button class="btn" data-paq="14900">Elegir Historia</button></article>
+<article class="paq reveal"><p class="mono">03 · Boda</p><h3>Día Completo</h3><p class="precio">RD$48,000</p>
+<ul><li>Hasta 10 horas de cobertura</li><li>2 fotógrafos</li><li>400+ fotos editadas</li><li>Álbum impreso 30×30</li><li>Sesión preboda de regalo</li></ul>
+<button class="btn linea" data-paq="48000">Elegir Día Completo</button></article>
+</div>
+</div></section>
+
+<section id="reserva" style="padding-top:0"><div class="wrap">
+<div class="sec-head reveal"><h2>Reserva tu <em>fecha</em></h2><p class="mono">Respuesta en menos de 24 h</p></div>
+<div class="reserva">
+<div>
+<div class="field"><label for="paquete">Paquete</label>
+<select id="paquete">
+<option value="6500" data-nombre="Esencial (retrato)">Esencial — RD$6,500</option>
+<option value="14900" data-nombre="Historia" selected>Historia — RD$14,900</option>
+<option value="48000" data-nombre="Día Completo (boda)">Día Completo — RD$48,000</option>
+<option value="9800" data-nombre="Producto / catálogo">Producto / catálogo — RD$9,800</option>
+</select></div>
+<div class="field"><label for="fecha">Fecha de la sesión</label><input type="date" id="fecha"></div>
+<div class="field"><label for="lugar">Lugar</label>
+<select id="lugar">
+<option>Estudio Luz &amp; Sombra, Zona Colonial</option>
+<option>Exterior en Santo Domingo</option>
+<option>Playa / destino (cotizar traslado)</option>
+<option>Mi negocio u oficina</option>
+</select></div>
+<div class="field" style="margin-bottom:0"><label>Extras</label>
+<div class="extras" id="extras">
+<label><input type="checkbox" value="2500" data-nombre="Maquillaje profesional"> Maquillaje profesional <b>+RD$2,500</b></label>
+<label><input type="checkbox" value="1800" data-nombre="Entrega exprés 72 h"> Entrega exprés 72 horas <b>+RD$1,800</b></label>
+<label><input type="checkbox" value="4200" data-nombre="Álbum impreso adicional"> Álbum impreso adicional <b>+RD$4,200</b></label>
+</div></div>
+</div>
+<aside class="resumen">
+<h3>Tu reserva</h3>
+<ul id="detalle"></ul>
+<div class="total"><span>Total</span><strong id="total">RD$0</strong></div>
+<a class="btn wa" id="waBtn" href="#" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+<p class="nota">Aparta tu fecha con el 30%. Reprogramación gratuita hasta 7 días antes.</p>
+</aside>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="cita reveal">
+<blockquote>“No posamos ni una sola vez y las fotos parecen de revista. Cada vez que las vemos, volvemos a ese día.”</blockquote>
+<footer class="mono">Valentina &amp; Diego · Boda en La Romana</footer>
+</div>
+</div></section>
+
+<footer class="pie"><div class="wrap">
+<a class="logo" href="#">Luz <span>&amp;</span> Sombra <span style="font-size:1rem">Studio</span></a>
+<div class="pie-grid">
+<div><h3>Contacto</h3><p>WhatsApp 809-555-0145<br>hola@luzyombra.example</p></div>
+<div><h3>Estudio</h3><p>Zona Colonial, Santo Domingo<br>Mar a Sáb · con cita</p></div>
+<div><h3>Servicios</h3><p>Retratos · Bodas · Producto<br>Eventos · Marca personal</p></div>
+</div>
+<p class="muestra">Página de muestra — negocio ficticio. Precios de ejemplo en pesos dominicanos (RD$).</p>
+</div></footer>
+
+<script>
+const fmt=n=>"RD$"+Math.round(n).toLocaleString("es-DO");
+const fecha=document.getElementById("fecha");
+fecha.value=new Date(Date.now()+21*864e5).toISOString().slice(0,10);
+fecha.min=new Date().toISOString().slice(0,10);
+function calc(){
+  const paq=document.getElementById("paquete");
+  const base=+paq.value,nombre=paq.selectedOptions[0].dataset.nombre;
+  const lugar=document.getElementById("lugar").value;
+  let extrasTotal=0;const extrasSel=[];
+  document.querySelectorAll("#extras input:checked").forEach(c=>{extrasTotal+=+c.value;extrasSel.push(c.dataset.nombre);});
+  const total=base+extrasTotal;
+  let html=`<li><span>Paquete ${nombre}</span><b>${fmt(base)}</b></li>
+  <li><span>Fecha</span><b>${fecha.value||"Por definir"}</b></li>
+  <li><span>Lugar</span><b>${lugar.split(",")[0]}</b></li>`;
+  extrasSel.forEach(n=>{const v=document.querySelector(`#extras input[data-nombre="${n}"]`).value;html+=`<li><span>${n}</span><b>+${fmt(+v)}</b></li>`;});
+  document.getElementById("detalle").innerHTML=html;
+  document.getElementById("total").textContent=fmt(total);
+  const msg=`Hola Luz y Sombra, quiero reservar el paquete ${nombre} para el ${fecha.value||"(fecha por definir)"} en ${lugar}${extrasSel.length?`, con extras: ${extrasSel.join(", ")}`:""}. El total en la página es ${fmt(total)}.`;
+  document.getElementById("waBtn").href="https://wa.me/18095550145?text="+encodeURIComponent(msg);
+}
+document.querySelectorAll("#filtros .filtro").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll("#filtros .filtro").forEach(x=>x.classList.remove("on"));
+  b.classList.add("on");
+  document.querySelectorAll(".obra").forEach(o=>o.classList.toggle("oculta",b.dataset.f!=="todos"&&o.dataset.cat!==b.dataset.f));
+}));
+document.querySelectorAll("[data-paq]").forEach(b=>b.addEventListener("click",()=>{
+  document.getElementById("paquete").value=b.dataset.paq;calc();
+  document.getElementById("reserva").scrollIntoView({behavior:"smooth"});
+}));
+document.getElementById("paquete").addEventListener("change",calc);
+document.getElementById("lugar").addEventListener("change",calc);
+fecha.addEventListener("change",calc);
+document.querySelectorAll("#extras input").forEach(c=>c.addEventListener("change",calc));
+calc();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("in")}),{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
