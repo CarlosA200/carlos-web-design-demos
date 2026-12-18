@@ -1,0 +1,157 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Miga &amp; Café — Panadería y café en Santo Domingo</title><meta name="description" content="Café dominicano, pan de masa madre y dulces horneados cada mañana. Pide y recoge.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:"Nunito Sans",system-ui,sans-serif;color:#3d2a1e;line-height:1.55;overflow-x:hidden;
+background:#f6ead6;background-image:radial-gradient(#d9c39a55 1px,transparent 1px),radial-gradient(#c98f5f33 1px,transparent 1px);background-size:22px 22px,34px 34px;background-position:0 0,11px 17px}
+:root{--terra:#b4552d;--terra2:#8f3f1f;--cream:#fff8ea;--brown:#3d2a1e;--sage:#6b7f59}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:50;background:#fff8eaf2;backdrop-filter:blur(8px);border-bottom:2px dashed #c9a877}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:12px 0;gap:10px}
+.logo{font-family:"DM Serif Display",serif;font-size:1.45rem}.logo span{color:var(--terra)}
+.links{display:none;gap:22px;font-weight:700;font-size:.95rem}
+.pill{display:inline-flex;background:var(--terra);color:#fff;font-weight:900;padding:11px 18px;border-radius:999px;border:0;cursor:pointer;font:inherit}
+.pill:hover{background:var(--terra2)}
+.hero{padding:44px 0 60px}.hero-grid{display:grid;gap:30px;align-items:center}
+.stamp{display:inline-grid;place-items:center;width:104px;height:104px;border:2.5px solid var(--terra);border-radius:50%;color:var(--terra);text-align:center;font-weight:900;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;transform:rotate(-8deg);padding:12px;background:#fff8ea99}
+.stamp small{letter-spacing:.05em;font-weight:700;text-transform:none}
+h1,h2{font-family:"DM Serif Display",serif;font-weight:400;line-height:1.05}h1{font-size:clamp(2.8rem,10vw,5.2rem);margin:16px 0}h1 em{color:var(--terra)}
+.hero p.lead{font-size:1.12rem;max-width:52ch;color:#5b4230}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.badge{background:#fff;border:1.5px dashed #c9a877;border-radius:999px;padding:8px 14px;font-weight:800;font-size:.88rem}
+.hero-photo{position:relative}.hero-photo img{border-radius:28px 28px 28px 6px;height:420px;width:100%;object-fit:cover;box-shadow:14px 14px 0 #e3c9a0}
+.hero-photo figcaption{position:absolute;left:16px;bottom:16px;background:var(--cream);border-radius:14px;padding:10px 14px;font-weight:800;box-shadow:0 10px 24px #3d2a1e33}
+section{padding:64px 0}.kicker{letter-spacing:.24em;text-transform:uppercase;font-size:.72rem;font-weight:900;color:var(--terra)}
+h2{font-size:clamp(2rem,6vw,3.2rem);margin:8px 0 12px}.sub{color:#6b4f3a;max-width:60ch}
+.menu-layout{display:grid;gap:28px;margin-top:30px;align-items:start}
+.cat{margin-bottom:30px}.cat h3{font-family:"DM Serif Display",serif;font-size:1.7rem;display:flex;align-items:center;gap:12px}.cat h3:after{content:"";flex:1;border-top:2px dashed #c9a877}
+.item{display:flex;gap:14px;background:var(--cream);border:1px solid #e6d3ae;border-radius:20px;padding:14px;margin-top:14px;align-items:center}
+.item img{width:76px;height:76px;object-fit:cover;border-radius:14px;flex:none}
+.item .info{flex:1;min-width:0}.item h4{font-size:1.05rem}.item p{color:#7a5c44;font-size:.92rem}.price{font-weight:900;color:var(--terra2);white-space:nowrap}
+.add{background:var(--brown);color:#fff;border:0;border-radius:999px;padding:10px 16px;font:inherit;font-weight:900;cursor:pointer;white-space:nowrap}.add:active{transform:scale(.96)}
+/* ticket */
+.ticket{background:#fffdf4;border-radius:6px;padding:26px 22px;box-shadow:0 22px 44px #3d2a1e2b;position:relative;font-size:.98rem;
+background-image:repeating-linear-gradient(180deg,transparent 0 27px,#f1e4c855 27px 28px)}
+.ticket:before,.ticket:after{content:"";position:absolute;left:0;right:0;height:12px;background:radial-gradient(circle at 8px -3px,transparent 8px,#fffdf4 8.5px);background-size:18px 12px}
+.ticket:before{top:-11px;transform:rotate(180deg)}.ticket:after{bottom:-11px}
+.ticket h3{font-family:"DM Serif Display",serif;text-align:center;font-size:1.6rem}.ticket .center{text-align:center;color:#7a5c44;font-size:.88rem}
+.dash{border-top:2px dashed #c9a877;margin:16px 0}
+.line{display:flex;align-items:center;gap:8px;padding:7px 0}.line .nm{flex:1}.line .amt{font-weight:900;min-width:74px;text-align:right}
+.qty{display:inline-flex;align-items:center;gap:7px}.qty button{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--terra);background:#fff;color:var(--terra);font-weight:900;cursor:pointer;font:inherit;line-height:1}
+.total{display:flex;justify-content:space-between;font-size:1.25rem;font-weight:900}
+.slots{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.slot{border:1.5px solid #c9a877;background:#fff;border-radius:999px;padding:8px 13px;font:inherit;font-weight:800;cursor:pointer}.slot.on{background:var(--terra);color:#fff;border-color:var(--terra)}
+.ticket label{font-weight:900;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase;color:#7a5c44;display:grid;gap:7px;margin-top:14px}
+.ticket input{font:inherit;padding:12px;border:1.5px solid #dcc49a;border-radius:12px;background:#fff;width:100%}
+.send{width:100%;justify-content:center;margin-top:18px;background:#1f7a4d;font-size:1.02rem}.send:hover{background:#17613d}
+.err{color:#a1261b;font-weight:800;font-size:.9rem;margin-top:10px;min-height:1.2em}.empty{color:#7a5c44;text-align:center;padding:14px 0}
+.story{display:grid;gap:26px;align-items:center}.story img{border-radius:6px 28px 6px 28px;height:380px;width:100%;object-fit:cover;box-shadow:-14px 14px 0 #dfc096}
+.facts{display:grid;gap:14px;margin-top:24px}.fact{background:var(--cream);border-left:5px solid var(--terra);border-radius:12px;padding:16px 18px}.fact b{font-family:"DM Serif Display",serif;font-size:1.2rem}
+.visit{display:grid;gap:20px}.card{background:var(--brown);color:#f6ead6;border-radius:26px;padding:30px}.card h3{font-family:"DM Serif Display",serif;font-size:1.7rem;margin-bottom:10px}.card a{color:#f0b27a;font-weight:900}
+.hours{display:grid;gap:8px}.hours div{display:flex;justify-content:space-between;border-bottom:1px dashed #f6ead655;padding:7px 0}
+footer{padding:36px 0 90px;border-top:2px dashed #c9a877;color:#6b4f3a}.foot{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.cart-float{position:fixed;left:16px;right:16px;bottom:14px;z-index:60;background:var(--terra);color:#fff;font-weight:900;text-align:center;padding:15px;border-radius:999px;box-shadow:0 16px 34px #3d2a1e55}
+.reveal{opacity:0;transform:translateY(20px);transition:.65s ease}.reveal.in{opacity:1;transform:none}
+@media(min-width:820px){.links{display:flex}.hero-grid{grid-template-columns:1.05fr .95fr}.menu-layout{grid-template-columns:1.25fr .75fr}.ticket{position:sticky;top:92px}.story{grid-template-columns:1fr 1fr}.facts{grid-template-columns:repeat(3,1fr)}.visit{grid-template-columns:1fr 1fr}.cart-float{display:none}footer{padding-bottom:40px}}
+</style></head><body>
+<header><div class="wrap nav"><a class="logo" href="#">Miga <span>&amp;</span> Café</a><nav class="links"><a href="#menu">Menú</a><a href="#historia">Nuestra historia</a><a href="#visitanos">Visítanos</a></nav><a class="pill" href="#menu">Pedir para recoger</a></div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div><div class="stamp">Horneado<br>hoy<small>desde las 6 a.m.</small></div>
+<h1>Pan calientito, café <em>de verdad.</em></h1>
+<p class="lead">En una esquinita de Gazcue horneamos masa madre, croissants y dulces cada mañana, y servimos café dominicano de altura recién molido. Pide aquí, recoge sin fila.</p>
+<div class="badges"><span class="badge">☕ Café de Jarabacoa</span><span class="badge">🥐 Horno diario</span><span class="badge">🌾 Masa madre</span></div>
+<p style="margin-top:24px"><a class="pill" href="#menu">Ver el menú y pedir →</a></p></div>
+<figure class="hero-photo"><img src="assets/hero.jpg" alt="Interior cálido de Miga & Café"><figcaption>📍 Gazcue, Santo Domingo · desde 2019</figcaption></figure>
+</div></section>
+
+<section id="menu" style="padding-top:10px"><div class="wrap reveal"><p class="kicker">Menú del día</p><h2>Arma tu pedido</h2><p class="sub">Toca «Agregar», elige tu hora de recogida y envíanos el ticket por WhatsApp. Pagas al recoger: efectivo o tarjeta.</p>
+<div class="menu-layout"><div id="menuList"></div>
+<aside class="ticket" id="ticket" aria-label="Tu pedido">
+<h3>Miga &amp; Café</h3><p class="center">— ticket de recogida —<br>Gazcue · 809-555-0129</p>
+<div class="dash"></div><div id="cartLines"><p class="empty">Tu ticket está en blanco.<br>Agrega algo rico del menú 🥐</p></div>
+<div class="dash"></div><div class="total"><span>Total</span><span id="total">RD$0</span></div>
+<label>Hora de recogida</label><div class="slots" id="slots"></div>
+<label>Tu nombre<input id="custName" type="text" placeholder="Ej.: María" autocomplete="name"></label>
+<p class="err" id="err" aria-live="polite"></p>
+<button class="pill send" id="sendBtn">Enviar pedido por WhatsApp</button>
+<p class="center" style="margin-top:12px">¡Gracias por apoyar lo hecho a mano!</p>
+</aside></div></div></section>
+
+<section id="historia"><div class="wrap reveal"><div class="story">
+<img src="assets/cafe4.jpg" alt="Granos de café recién tostados">
+<div><p class="kicker">Historia y origen</p><h2>De Jarabacoa a tu taza</h2>
+<p class="sub">Compramos el grano directo a familias caficultoras de Jarabacoa y Constanza, lo tostamos en tandas pequeñas cada semana y lo molemos al momento de preparar tu café. El pan, por su parte, fermenta 18 horas con nuestra masa madre «La Miga», que cuidamos desde 2019.</p>
+<div class="facts">
+<div class="fact"><b>1,200 m</b><p>Altitud de los cafetales de donde viene nuestro grano.</p></div>
+<div class="fact"><b>18 horas</b><p>De fermentación lenta para cada pan de masa madre.</p></div>
+<div class="fact"><b>6:00 a.m.</b><p>La hora en que el horno enciende, todos los días.</p></div>
+</div></div></div></div></section>
+
+<section id="visitanos" style="padding-top:0"><div class="wrap reveal"><p class="kicker">Horario y ubicación</p><h2>Pásate por la esquina</h2>
+<div class="visit" style="margin-top:24px">
+<div class="card"><h3>📍 Dónde estamos</h3><p>Calle Rosa Duarte esq. Santiago,<br>Gazcue, Santo Domingo</p><p style="margin-top:14px">WhatsApp: <a href="https://wa.me/18095550129" target="_blank" rel="noopener">809-555-0129</a><br>Pedidos para recoger en 15–20 min.</p></div>
+<div class="card" style="background:var(--sage)"><h3>🕐 Horario</h3><div class="hours">
+<div><span>Lunes a viernes</span><b>7:00 a.m. – 7:00 p.m.</b></div>
+<div><span>Sábado</span><b>8:00 a.m. – 6:00 p.m.</b></div>
+<div><span>Domingo</span><b>8:00 a.m. – 2:00 p.m.</b></div></div>
+<p style="margin-top:14px">El pan de masa madre sale del horno a las 7:30 a.m. y suele volar antes del mediodía.</p></div>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><span><b>Miga &amp; Café</b> · Gazcue, Santo Domingo · 809-555-0129</span><span>Página de muestra — negocio ficticio</span></div></footer>
+<a class="cart-float" href="#ticket" id="cartFloat">🧾 Ver mi ticket · RD$0</a>
+<script>
+const fmt=n=>'RD$'+n.toLocaleString('es-DO');
+const menu=[
+ {cat:'☕ Cafés',items:[
+  {id:'espresso',name:'Espresso de la casa',desc:'Doble, con crema dorada y final achocolatado.',price:140,img:'assets/cafe3.jpg'},
+  {id:'latte',name:'Latte Miga',desc:'Leche vaporizada, arte latte y un toque de canela.',price:210,img:'assets/cafe1.jpg'},
+  {id:'capuchino',name:'Capuchino clásico',desc:'Espuma densa, cacao espolvoreado, como debe ser.',price:195,img:'assets/cafe6.jpg'}]},
+ {cat:'🥖 Panes',items:[
+  {id:'masa',name:'Pan de masa madre',desc:'Hogaza de 800 g, corteza crujiente, miga suave.',price:320,img:'assets/cafe5.jpg'},
+  {id:'croissant',name:'Croissant de mantequilla',desc:'27 capas, horneado esta mañana.',price:160,img:'assets/cafe2.jpg'},
+  {id:'panqueso',name:'Pan de queso y guayaba',desc:'El favorito de la casa: salado, dulce, tibio.',price:145,img:'assets/cafe2.jpg'}]},
+ {cat:'🍰 Dulces',items:[
+  {id:'bizcocho',name:'Bizcocho dominicano',desc:'Porción con suspiro, relleno de piña.',price:230,img:'assets/cafe6.jpg'},
+  {id:'tresleches',name:'Tres leches',desc:'Bien frío, con canela por encima.',price:250,img:'assets/cafe1.jpg'},
+  {id:'galletas',name:'Galletas de avena y pasas',desc:'Paquete de 4, recién horneadas.',price:180,img:'assets/cafe5.jpg'}]}
+];
+const byId={};menu.forEach(c=>c.items.forEach(i=>byId[i.id]=i));
+document.getElementById('menuList').innerHTML=menu.map(c=>`<div class="cat"><h3>${c.cat}</h3>${c.items.map(i=>`
+<div class="item"><img src="${i.img}" alt="${i.name}" loading="lazy"><div class="info"><h4>${i.name}</h4><p>${i.desc}</p><span class="price">${fmt(i.price)}</span></div>
+<button class="add" data-add="${i.id}">Agregar +</button></div>`).join('')}</div>`).join('');
+const cart={};let slot='';
+const slotList=['7:30 a.m.','8:00 a.m.','8:30 a.m.','9:00 a.m.','10:00 a.m.','12:00 p.m.','4:00 p.m.','5:30 p.m.'];
+const slotsEl=document.getElementById('slots');
+slotsEl.innerHTML=slotList.map(s=>`<button class="slot" data-slot="${s}">${s}</button>`).join('');
+slotsEl.querySelectorAll('.slot').forEach(b=>b.onclick=()=>{slotsEl.querySelectorAll('.slot').forEach(x=>x.classList.remove('on'));b.classList.add('on');slot=b.dataset.slot;err('')});
+function err(m){document.getElementById('err').textContent=m}
+function total(){return Object.entries(cart).reduce((s,[id,q])=>s+byId[id].price*q,0)}
+function renderCart(){
+ const entries=Object.entries(cart).filter(([,q])=>q>0);
+ document.getElementById('cartLines').innerHTML=entries.length?entries.map(([id,q])=>`
+ <div class="line"><span class="nm">${byId[id].name}<br><small style="color:#7a5c44">${fmt(byId[id].price)} c/u</small></span>
+ <span class="qty"><button data-dec="${id}" aria-label="Quitar uno">−</button><b>${q}</b><button data-inc="${id}" aria-label="Agregar uno">+</button></span>
+ <span class="amt">${fmt(byId[id].price*q)}</span></div>`).join('')
+ :'<p class="empty">Tu ticket está en blanco.<br>Agrega algo rico del menú 🥐</p>';
+ document.getElementById('total').textContent=fmt(total());
+ const n=entries.reduce((s,[,q])=>s+q,0);
+ document.getElementById('cartFloat').textContent=`🧾 Ver mi ticket (${n}) · ${fmt(total())}`;
+ document.querySelectorAll('[data-inc]').forEach(b=>b.onclick=()=>{cart[b.dataset.inc]++;renderCart()});
+ document.querySelectorAll('[data-dec]').forEach(b=>b.onclick=()=>{cart[b.dataset.dec]--;if(cart[b.dataset.dec]<=0)delete cart[b.dataset.dec];renderCart()});
+}
+document.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>{cart[b.dataset.add]=(cart[b.dataset.add]||0)+1;renderCart();err('')});
+renderCart();
+document.getElementById('sendBtn').onclick=()=>{
+ const entries=Object.entries(cart).filter(([,q])=>q>0);
+ const name=document.getElementById('custName').value.trim();
+ if(!entries.length)return err('Agrega al menos un producto a tu ticket.');
+ if(!slot)return err('Elige una hora de recogida.');
+ if(!name)return err('Escribe tu nombre para identificar el pedido.');
+ const lines=entries.map(([id,q])=>`• ${q} × ${byId[id].name} — ${fmt(byId[id].price*q)}`).join('\n');
+ const msg=`Hola Miga & Café ☕ Soy ${name}. Quiero pedir para recoger a las ${slot}:\n${lines}\nTotal: ${fmt(total())}`;
+ window.open('https://wa.me/18095550129?text='+encodeURIComponent(msg),'_blank');
+};
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
