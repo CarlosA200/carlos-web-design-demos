@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Patitas Felices RD — Tienda para mascotas en Santo Domingo</title>
+<meta name="description" content="Alimento, juguetes, grooming y accesorios para perros, gatos, aves y peces. Pedidos por WhatsApp con entrega en Santo Domingo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Nunito,sans-serif;color:#26351f;background:#fff8ec;overflow-x:hidden}
+:root{--n:#f97316;--v:#2e9e4f;--vd:#17663a;--crema:#fff8ec}
+header{position:sticky;top:0;z-index:50;background:rgba(255,248,236,.94);backdrop-filter:blur(8px);display:flex;justify-content:space-between;align-items:center;padding:12px 5vw;border-bottom:3px dotted #f5c48a}
+.logo{font-family:"Baloo 2";font-size:1.35rem;color:var(--vd)}.logo b{color:var(--n)}
+nav{display:none;gap:22px;font-weight:800}nav a{color:#26351f;text-decoration:none}
+.btn{display:inline-block;background:var(--n);color:#fff;padding:13px 24px;border-radius:999px;font-weight:800;text-decoration:none;border:0;cursor:pointer;box-shadow:0 6px 0 #c2540a;transition:.2s}.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #c2540a}
+.btn.verde{background:var(--v);box-shadow:0 6px 0 var(--vd)}
+.hero{padding:44px 5vw 60px;display:grid;gap:34px;background:radial-gradient(circle at 88% 12%,#ffe1b8 0 90px,transparent 91px),radial-gradient(circle at 6% 88%,#d8f3dc 0 110px,transparent 111px)}
+h1{font-family:"Baloo 2";font-size:clamp(2.4rem,9vw,4.6rem);line-height:1.02;color:var(--vd)}h1 span{color:var(--n)}
+.hero p{font-size:1.12rem;margin:18px 0 26px;max-width:520px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.chips span{background:#fff;border:2px solid #bfe6c9;padding:7px 14px;border-radius:999px;font-weight:800;font-size:.9rem}
+.hero-img{position:relative}.hero-img img{width:100%;height:420px;object-fit:cover;border-radius:46% 54% 52% 48%/38% 42% 58% 62%;border:8px solid #fff;box-shadow:0 24px 50px rgba(23,102,58,.25)}
+.sello{position:absolute;bottom:18px;left:6px;background:var(--v);color:#fff;font-family:"Baloo 2";padding:12px 18px;border-radius:20px;transform:rotate(-4deg)}
+section{padding:64px 5vw}h2{font-family:"Baloo 2";font-size:clamp(1.9rem,6vw,2.8rem);color:var(--vd);margin-bottom:8px}
+.sub{color:#5a6b52;margin-bottom:28px;max-width:620px}
+.filtros{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.filtros button{font-family:inherit;font-weight:800;padding:10px 20px;border-radius:999px;border:2px solid var(--v);background:#fff;color:var(--vd);cursor:pointer}
+.filtros button.activo{background:var(--v);color:#fff}
+.grid{display:grid;gap:18px}
+.card{background:#fff;border-radius:26px;padding:22px;border:2px solid #f3e3c8;transition:.25s}.card:hover{transform:translateY(-5px) rotate(-.4deg);border-color:#f5c48a}
+.icono{font-size:2.6rem;background:#fff3df;width:74px;height:74px;display:grid;place-items:center;border-radius:24px;margin-bottom:14px}
+.card h3{font-family:"Baloo 2";font-size:1.2rem}.card p{color:#5a6b52;font-size:.95rem;margin:6px 0 14px}
+.precio{font-family:"Baloo 2";font-size:1.35rem;color:var(--n)}
+.fila{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.add{background:var(--vd);color:#fff;border:0;padding:10px 16px;border-radius:999px;font-weight:800;cursor:pointer;font-family:inherit}
+.carrito{background:var(--vd);color:#fff;border-radius:34px;padding:30px;margin:0 5vw}
+.carrito h2{color:#fff}.carrito ul{list-style:none;padding:0;margin:16px 0}.carrito li{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px dashed rgba(255,255,255,.35)}
+.quitar{background:none;border:0;color:#ffd9a8;cursor:pointer;font-weight:800}
+.total{font-family:"Baloo 2";font-size:1.6rem;margin:14px 0}
+.servicios{background:#eaf7ec}.sgrid{display:grid;gap:18px}
+.scard{background:#fff;border-radius:26px;padding:26px}.scard h3{font-family:"Baloo 2";color:var(--vd);margin-bottom:8px}
+.gato{display:grid;gap:26px;align-items:center}.gato img{width:100%;height:380px;object-fit:cover;border-radius:34px}
+footer{background:#17301f;color:#d8f3dc;padding:44px 5vw;text-align:center}footer a{color:#ffb26b}
+.muestra{font-size:.82rem;opacity:.75;margin-top:16px}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;background:#25d366;color:#fff;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;font-size:1.7rem;text-decoration:none;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s}.reveal.visible{opacity:1;transform:none}
+@media(min-width:820px){nav{display:flex}.hero{grid-template-columns:1.05fr .95fr;align-items:center}.grid{grid-template-columns:repeat(3,1fr)}.sgrid{grid-template-columns:repeat(3,1fr)}.gato{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<header><div class="logo">🐾 Patitas <b>Felices</b> RD</div><nav><a href="#catalogo">Catálogo</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a></nav><a class="btn" href="#catalogo">Comprar</a></header>
+
+<div class="hero">
+ <div><h1>Todo para tu mascota, <span>sin salir de casa</span></h1>
+ <p>Alimento premium, juguetes, grooming y accesorios para perros, gatos, aves y peces en Santo Domingo. Pide por WhatsApp y te lo llevamos el mismo día.</p>
+ <a class="btn" href="#catalogo">Ver catálogo</a> <a class="btn verde" href="https://wa.me/18095550111?text=Hola%20Patitas%20Felices%2C%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener">WhatsApp</a>
+ <div class="chips"><span>🚚 Entrega hoy</span><span>💳 Pago al recibir</span><span>⭐ 4.9 de clientes</span></div></div>
+ <div class="hero-img"><img src="assets/foto1.jpg" alt="Perro feliz en la tienda Patitas Felices"><div class="sello">¡Envío gratis desde RD$1,500!</div></div>
+</div>
+
+<section id="catalogo"><h2 class="reveal">Catálogo por mascota</h2><p class="sub reveal">Filtra por tu compañero, agrega al carrito y envía tu pedido por WhatsApp en un toque.</p>
+<div class="filtros" id="filtros">
+<button class="activo" data-f="todos">Todos</button><button data-f="perros">🐶 Perros</button><button data-f="gatos">🐱 Gatos</button><button data-f="aves">🦜 Aves</button><button data-f="peces">🐠 Peces</button>
+</div><div class="grid" id="grid"></div></section>
+
+<div class="carrito reveal" id="carrito"><h2>🛒 Tu carrito</h2><p id="vacio">Todavía está vacío. Agrega algo rico para tu mascota.</p><ul id="lista"></ul>
+<div class="total" id="total"></div><button class="btn" id="pedir" disabled style="opacity:.5">Pedir por WhatsApp</button></div>
+
+<section class="servicios" id="servicios"><h2 class="reveal">Servicios con cariño</h2><p class="sub reveal">Más que una tienda: cuidamos a tu mascota como familia.</p>
+<div class="sgrid">
+<div class="scard reveal"><h3>✂️ Grooming completo</h3><p>Baño, corte, uñas y limpieza de oídos. Desde <b>RD$850</b> según tamaño. Reserva por WhatsApp.</p></div>
+<div class="scard reveal"><h3>🏠 Guardería por día</h3><p>Espacio amplio, juegos supervisados y fotos durante el día. <b>RD$600</b> por día.</p></div>
+<div class="scard reveal"><h3>🩺 Orientación veterinaria</h3><p>Aliados veterinarios para vacunas y chequeos. Primera orientación <b>gratis</b> en tienda.</p></div>
+</div></section>
+
+<section class="gato"><img class="reveal" src="assets/foto2.jpg" alt="Gatito mirando a la cámara">
+<div class="reveal"><h2>Clientes que ronronean de felicidad</h2><p class="sub">“Pedí la arena y el alimento a las 10 a.m. y antes del mediodía ya estaba en mi casa. El grooming dejó a mi gata preciosa.” — <b>Yolanda M., Piantini</b></p>
+<p class="sub">📍 Av. Winston Churchill 88, Santo Domingo<br>🕘 Lun–Sáb 8:00 a.m.–8:00 p.m. · Dom 9:00 a.m.–2:00 p.m.<br>📱 809-555-0111</p></div></section>
+
+<footer id="contacto"><p><b>Patitas Felices RD</b> · Santo Domingo, República Dominicana · <a href="https://wa.me/18095550111" target="_blank" rel="noopener">809-555-0111</a></p>
+<p class="muestra">Página de muestra — negocio ficticio</p></footer>
+<a class="wa" href="https://wa.me/18095550111?text=Hola%20Patitas%20Felices" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+<script>
+const productos=[
+{n:"Alimento premium perro adulto 7 kg",c:"perros",i:"🐶",p:2890,d:"Pollo y arroz, para razas medianas y grandes."},
+{n:"Collar ajustable con placa grabada",c:"perros",i:"🦴",p:650,d:"Nombre y teléfono grabados gratis."},
+{n:"Juguete mordedor reforzado",c:"perros",i:"🎾",p:420,d:"Caucho resistente para mordidas fuertes."},
+{n:"Arena aglomerante para gatos 10 kg",c:"gatos",i:"🐱",p:980,d:"Control de olores hasta por 30 días."},
+{n:"Rascador torre con casita",c:"gatos",i:"🗼",p:3450,d:"Tres niveles, sisal natural y peluche suave."},
+{n:"Alimento húmedo gato, caja x12",c:"gatos",i:"🥫",p:1140,d:"Atún y salmón en salsa, sin colorantes."},
+{n:"Mezcla de semillas para periquitos 1 kg",c:"aves",i:"🦜",p:380,d:"Mijo, alpiste y vitaminas esenciales."},
+{n:"Jaula amplia con comederos",c:"aves",i:"🕊️",p:2750,d:"60 cm, bandeja extraíble fácil de limpiar."},
+{n:"Alimento en escamas peces tropicales",c:"peces",i:"🐠",p:320,d:"Realza el color, envase de 100 g."},
+{n:"Filtro interno para acuario 40 L",c:"peces",i:"💧",p:1690,d:"Silencioso, con carbón activado incluido."},
+{n:"Shampoo hipoalergénico 500 ml",c:"perros",i:"🧴",p:540,d:"Avena y aloe, ideal piel sensible."},
+{n:"Hierba gatera premium 50 g",c:"gatos",i:"🌿",p:290,d:"100% natural, estimula el juego."}];
+const grid=document.getElementById('grid'),lista=document.getElementById('lista'),totalEl=document.getElementById('total'),vacio=document.getElementById('vacio'),pedir=document.getElementById('pedir');
+let carrito=[];
+const fmt=n=>'RD$'+n.toLocaleString('es-DO');
+function pintar(f='todos'){grid.innerHTML=productos.filter(p=>f==='todos'||p.c===f).map(p=>{const i=productos.indexOf(p);return `<article class="card"><div class="icono">${p.i}</div><h3>${p.n}</h3><p>${p.d}</p><div class="fila"><span class="precio">${fmt(p.p)}</span><button class="add" data-i="${i}">Agregar +</button></div></article>`}).join('');
+grid.querySelectorAll('.add').forEach(b=>b.onclick=()=>{carrito.push(productos[+b.dataset.i]);pintarCarrito();b.textContent='¡Agregado! ✓';setTimeout(()=>b.textContent='Agregar +',1200)});}
+function pintarCarrito(){vacio.style.display=carrito.length?'none':'block';
+lista.innerHTML=carrito.map((p,i)=>`<li><span>${p.i} ${p.n}</span><span>${fmt(p.p)} <button class="quitar" data-i="${i}">✕</button></span></li>`).join('');
+lista.querySelectorAll('.quitar').forEach(b=>b.onclick=()=>{carrito.splice(+b.dataset.i,1);pintarCarrito()});
+const t=carrito.reduce((s,p)=>s+p.p,0);
+totalEl.textContent=carrito.length?`Total: ${fmt(t)}${t>=1500?' · ¡Envío gratis! 🎉':' · Envío RD$200'}`:'';
+pedir.disabled=!carrito.length;pedir.style.opacity=carrito.length?1:.5;}
+pedir.onclick=()=>{const t=carrito.reduce((s,p)=>s+p.p,0);const msg=`Hola Patitas Felices RD 🐾 Quiero pedir:\n`+carrito.map(p=>`• ${p.n} — ${fmt(p.p)}`).join('\n')+`\nTotal: ${fmt(t)}${t>=1500?' (envío gratis)':' + envío RD$200'}`;
+window.open('https://wa.me/18095550111?text='+encodeURIComponent(msg),'_blank')};
+document.getElementById('filtros').addEventListener('click',e=>{if(e.target.tagName!=='BUTTON')return;document.querySelectorAll('#filtros button').forEach(b=>b.classList.remove('activo'));e.target.classList.add('activo');pintar(e.target.dataset.f)});
+pintar();pintarCarrito();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
