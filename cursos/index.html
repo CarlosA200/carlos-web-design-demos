@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Academia Chispa Digital — Cursos para niños y jóvenes</title>
+<meta name="description" content="Academia ficticia en Santo Domingo: programación, robótica, diseño y refuerzo escolar para niños y jóvenes.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:"Nunito Sans",sans-serif;background:#f4f1ff;color:#221147;overflow-x:hidden;line-height:1.55}
+img{max-width:100%;display:block}a{color:inherit}
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px clamp(16px,5vw,56px)}
+.logo{font-family:Sora,sans-serif;font-weight:800;font-size:1.3rem}.logo span{color:#5b2ee5}
+.logo i{display:inline-grid;place-items:center;width:38px;height:38px;background:#c6f16d;border:3px solid #221147;border-radius:11px;font-style:normal;margin-right:8px;vertical-align:-11px;transform:rotate(-6deg)}
+.top nav{display:none;gap:26px;font-weight:800}.top nav a{text-decoration:none}
+.btn{background:#5b2ee5;color:#fff!important;text-decoration:none;padding:12px 22px;border-radius:13px;font-weight:800;display:inline-block;box-shadow:4px 4px 0 #221147}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 #221147}
+.hero{position:relative;padding:26px clamp(16px,5vw,56px) 76px;display:grid;gap:42px;align-items:center;overflow:hidden}
+.shape{position:absolute;z-index:0}
+.sq{width:90px;height:90px;background:#c6f16d;border:3px solid #221147;transform:rotate(18deg);top:26px;right:8%}
+.circ{width:64px;height:64px;border:10px solid #ff8fab;border-radius:50%;bottom:34px;left:4%}
+.tri{width:0;height:0;border-left:36px solid transparent;border-right:36px solid transparent;border-bottom:62px solid #ffd166;top:46%;right:44%;transform:rotate(14deg);opacity:.9}
+.hero>*{position:relative;z-index:1}
+.tag{display:inline-block;background:#221147;color:#c6f16d;font-weight:800;font-size:.8rem;letter-spacing:.08em;padding:7px 15px;border-radius:99px;text-transform:uppercase}
+h1{font-family:Sora,sans-serif;font-weight:800;font-size:clamp(2.5rem,9vw,4.7rem);line-height:1.02;margin:18px 0;letter-spacing:-.02em}
+h1 .hl{background:#c6f16d;padding:0 12px;border:3px solid #221147;display:inline-block;transform:rotate(-1.5deg)}
+h1 .vt{color:#5b2ee5}
+.hero p.lede{font-size:1.12rem;max-width:510px}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.stats span{background:#fff;border:2.5px solid #221147;border-radius:14px;padding:10px 16px;font-weight:800;box-shadow:4px 4px 0 #221147;font-size:.92rem}
+.hero-photo{position:relative;transform:rotate(2deg)}
+.hero-photo img{border:3.5px solid #221147;border-radius:26px;height:380px;width:100%;object-fit:cover;box-shadow:12px 12px 0 #5b2ee5}
+.badge-float{position:absolute;left:-8px;bottom:22px;background:#ffd166;border:3px solid #221147;border-radius:16px;padding:12px 17px;font-weight:800;transform:rotate(-4deg);box-shadow:5px 5px 0 #221147}
+section{padding:clamp(48px,8vw,88px) clamp(16px,5vw,56px)}
+h2{font-family:Sora,sans-serif;font-weight:800;font-size:clamp(2rem,6.5vw,3.2rem);line-height:1.05;letter-spacing:-.02em}
+.sub{max-width:560px;margin:12px 0 28px;font-size:1.05rem}
+.filters{display:grid;gap:14px;margin-bottom:30px}
+.fgroup{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.fgroup b{font-family:Sora,sans-serif;margin-right:4px}
+.pill{font:inherit;font-weight:800;border:2.5px solid #221147;background:#fff;color:#221147;padding:9px 17px;border-radius:99px;cursor:pointer}
+.pill.sel{background:#5b2ee5;color:#fff}
+.pill.lime.sel{background:#c6f16d;color:#221147}
+.grid{display:grid;gap:22px}
+.course{background:#fff;border:3px solid #221147;border-radius:24px;padding:24px;box-shadow:7px 7px 0 #d9d0ff;display:flex;flex-direction:column}
+.course .top-row{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.course .ico{width:58px;height:58px;border-radius:17px;border:2.5px solid #221147;display:grid;place-items:center;font-size:1.7rem}
+.lvl{font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:5px 11px;border-radius:99px;border:2px solid #221147}
+.course h3{font-family:Sora,sans-serif;font-size:1.35rem;margin:15px 0 7px}
+.course p{color:#4b3d75;font-size:.96rem;flex:1}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.meta span{background:#f4f1ff;font-weight:700;font-size:.8rem;padding:4px 11px;border-radius:99px}
+.price-row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.price{font-family:Sora,sans-serif;font-weight:800;font-size:1.35rem;color:#5b2ee5}
+.price small{display:block;font-family:"Nunito Sans";font-size:.75rem;color:#6f619e;font-weight:700}
+.enroll{background:#c6f16d;border:2.5px solid #221147;color:#221147;font:inherit;font-weight:800;padding:10px 18px;border-radius:12px;cursor:pointer;box-shadow:3px 3px 0 #221147}
+.empty{display:none;text-align:center;padding:42px 20px;background:#fff;border:3px dashed #5b2ee5;border-radius:24px;font-weight:700}
+.inscribe{background:#221147;color:#efeaff;border-radius:36px;margin:0 clamp(10px,3vw,40px);padding:clamp(34px,6vw,58px);display:grid;gap:30px}
+.inscribe h2{color:#fff}.inscribe .sub{color:#c9bdf5}
+.form{display:grid;gap:14px}
+.form label{font-weight:800;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;display:grid;gap:8px}
+.form input,.form select{font:inherit;padding:13px 15px;border-radius:13px;border:2.5px solid #221147;background:#fff;color:#221147;width:100%}
+.btn-lime{background:#c6f16d;color:#221147!important;text-decoration:none;padding:16px 26px;border-radius:14px;font-weight:800;display:block;text-align:center;border:3px solid #c6f16d;font-size:1.02rem}
+.inscribe img{border-radius:24px;border:3.5px solid #c6f16d;height:100%;min-height:260px;width:100%;object-fit:cover;transform:rotate(-1.5deg)}
+.why{display:grid;gap:18px}
+.why article{background:#fff;border:3px solid #221147;border-radius:22px;padding:25px}
+.why article:nth-child(2){background:#c6f16d}.why article:nth-child(3){background:#ffd166}
+.why h3{font-family:Sora,sans-serif;font-size:1.25rem;margin-bottom:7px}
+footer{padding:42px clamp(16px,5vw,56px);display:grid;gap:14px}
+.muestra{opacity:.65;font-size:.82rem}
+.reveal{opacity:0;transform:translateY(22px);transition:.7s ease}.reveal.on{opacity:1;transform:none}
+@media(min-width:920px){.top nav{display:flex}.hero{grid-template-columns:1.05fr .95fr}.hero-photo img{height:460px}
+.grid{grid-template-columns:repeat(3,1fr)}.inscribe{grid-template-columns:1.15fr .85fr;align-items:center}
+.why{grid-template-columns:repeat(3,1fr)}footer{grid-template-columns:2fr 1fr 1fr}}
+.top .btn{white-space:nowrap}.logo{white-space:nowrap}@media(max-width:560px){.logo{font-size:1.12rem}}
+.hero>.shape{position:absolute}
+</style></head><body>
+<header class="top"><div class="logo"><i>⚡</i>Chispa <span>Digital</span></div>
+<nav><a href="#cursos">Cursos</a><a href="#inscripcion">Inscripción</a><a href="#porque">Por qué nosotros</a></nav>
+<a class="btn" href="#inscripcion">Inscribirse</a></header>
+
+<div class="hero"><div class="shape sq"></div><div class="shape circ"></div><div class="shape tri"></div>
+<div><span class="tag">Academia para niños y jóvenes · Santo Domingo</span>
+<h1>Aprender creando, <span class="hl">no memorizando</span> <span class="vt">— así de simple</span></h1>
+<p class="lede">Programación, robótica, diseño y refuerzo escolar en grupos pequeños, con proyectos reales que tu hijo presenta con orgullo.</p>
+<div class="stats"><span>👧 Edades 6–17 años</span><span>👥 Máx. 10 por grupo</span><span>🎓 Certificado al final</span></div></div>
+<div class="hero-photo"><img src="assets/foto1.jpg" alt="Niños aprendiendo juntos frente a una computadora">
+<div class="badge-float">🚀 Primera clase de prueba GRATIS</div></div></div>
+
+<section id="cursos"><h2 class="reveal">Catálogo de cursos</h2>
+<p class="sub reveal">Filtra por nivel y categoría. Mensualidades claras, sin costo de inscripción en enero.</p>
+<div class="filters">
+<div class="fgroup" id="fLevel"><b>Nivel:</b>
+<button class="pill sel" data-v="todos">Todos</button><button class="pill" data-v="Inicial">Inicial</button><button class="pill" data-v="Intermedio">Intermedio</button><button class="pill" data-v="Avanzado">Avanzado</button></div>
+<div class="fgroup" id="fCat"><b>Categoría:</b>
+<button class="pill lime sel" data-v="todas">Todas</button><button class="pill lime" data-v="Tecnología">💻 Tecnología</button><button class="pill lime" data-v="Creatividad">🎨 Creatividad</button><button class="pill lime" data-v="Refuerzo escolar">📚 Refuerzo escolar</button></div>
+</div>
+<div class="grid" id="grid"></div>
+<div class="empty" id="empty">🔍 No hay cursos con esa combinación por ahora.<br>Prueba otro nivel o escríbenos: abrimos grupos nuevos cada mes.</div>
+</section>
+
+<section class="inscribe" id="inscripcion">
+<div><h2>Inscribe a tu chispa ⚡</h2>
+<p class="sub">Completa los datos y te confirmamos cupo y horario por WhatsApp. La primera clase de prueba es gratis.</p>
+<div class="form">
+<label>Curso<select id="course"></select></label>
+<label>Nombre del estudiante<input id="student" placeholder="Ej.: Valentina Pérez"></label>
+<label>Edad<select id="age"><option>6–8 años</option><option selected>9–12 años</option><option>13–15 años</option><option>16–17 años</option></select></label>
+<label>Horario preferido<select id="schedule"><option>Sábados 9:00 a.m.</option><option>Sábados 11:00 a.m.</option><option>Martes y jueves 4:00 p.m.</option><option>Lunes y miércoles 5:00 p.m.</option></select></label>
+<a class="btn-lime" id="wa" href="#" target="_blank" rel="noopener">Confirmar inscripción por WhatsApp</a>
+</div></div>
+<img src="assets/foto3.jpg" alt="Niños trabajando en equipo con una laptop en el aula">
+</section>
+
+<section id="porque"><h2 class="reveal">¿Por qué Chispa Digital?</h2><p class="sub"></p>
+<div class="why">
+<article class="reveal"><h3>🛠️ Aprenden haciendo</h3><p>Cada curso termina con un proyecto real: un juego, un robot o una presentación frente a la familia.</p></article>
+<article class="reveal"><h3>👥 Grupos pequeños</h3><p>Máximo 10 estudiantes por grupo, para que nadie se quede atrás ni se aburra esperando.</p></article>
+<article class="reveal"><h3>📱 Padres informados</h3><p>Reporte mensual por WhatsApp con fotos, avances y lo que viene en el próximo módulo.</p></article>
+</div></section>
+
+<footer><div><div class="logo"><i>⚡</i>Chispa <span>Digital</span></div><p>Av. Núñez de Cáceres, Santo Domingo</p></div>
+<div><p>WhatsApp: 809-555-0146</p><p>hola@chispadigital.example</p></div>
+<div><p>Lun–Sáb 8:00 a.m.–7:00 p.m.</p><p class="muestra">Página de muestra — negocio ficticio</p></div></footer>
+
+<script>
+const $=id=>document.getElementById(id),fmt=n=>'RD$'+n.toLocaleString('es-DO');
+const courses=[
+ {name:'Programación con Scratch',cat:'Tecnología',level:'Inicial',price:2800,age:'6–10 años',weeks:'8 semanas',ico:'🧩',bg:'#ffe3ee',desc:'Primeros pasos en lógica y código creando animaciones y mini-juegos.'},
+ {name:'Robótica Divertida',cat:'Tecnología',level:'Inicial',price:3500,age:'7–12 años',weeks:'10 semanas',ico:'🤖',bg:'#d9f5e6',desc:'Arma y programa robots que se mueven, suenan y esquivan obstáculos.'},
+ {name:'Crea tu Videojuego',cat:'Tecnología',level:'Intermedio',price:3800,age:'10–15 años',weeks:'12 semanas',ico:'🎮',bg:'#e2e6ff',desc:'Diseña niveles, personajes y reglas hasta publicar tu propio juego.'},
+ {name:'Python para Jóvenes',cat:'Tecnología',level:'Avanzado',price:4500,age:'13–17 años',weeks:'14 semanas',ico:'🐍',bg:'#fff0cf',desc:'Código de verdad: variables, funciones y un proyecto final con datos reales.'},
+ {name:'Diseño e Ilustración Digital',cat:'Creatividad',level:'Inicial',price:3000,age:'8–14 años',weeks:'8 semanas',ico:'🎨',bg:'#ffe3de',desc:'Color, composición y tableta gráfica para crear personajes e historietas.'},
+ {name:'Edición de Video Creativa',cat:'Creatividad',level:'Intermedio',price:3600,age:'11–17 años',weeks:'10 semanas',ico:'🎬',bg:'#e6dbff',desc:'Graba, edita y publica videos con ritmo, efectos y buena historia.'},
+ {name:'Matemáticas sin Miedo',cat:'Refuerzo escolar',level:'Inicial',price:2400,age:'6–12 años',weeks:'Mensual',ico:'➗',bg:'#d9f5e6',desc:'Refuerzo con juegos y retos para que las matemáticas dejen de asustar.'},
+ {name:'Lectura y Escritura Creativa',cat:'Refuerzo escolar',level:'Intermedio',price:2400,age:'8–14 años',weeks:'Mensual',ico:'✍️',bg:'#fff0cf',desc:'Comprensión lectora y cuentos propios, con antología impresa al final.'},
+ {name:'Ciencias en el Laboratorio',cat:'Refuerzo escolar',level:'Avanzado',price:3200,age:'11–16 años',weeks:'10 semanas',ico:'🔬',bg:'#d6f0ff',desc:'Experimentos seguros de química y física explicados paso a paso.'},
+];
+let level='todos',cat='todas';
+function render(){
+ const list=courses.filter(c=>(level==='todos'||c.level===level)&&(cat==='todas'||c.cat===cat));
+ $('empty').style.display=list.length?'none':'block';
+ $('grid').innerHTML=list.map(c=>`<article class="course">
+  <div class="top-row"><div class="ico" style="background:${c.bg}">${c.ico}</div><span class="lvl">${c.level}</span></div>
+  <h3>${c.name}</h3><p>${c.desc}</p>
+  <div class="meta"><span>👧 ${c.age}</span><span>🗓️ ${c.weeks}</span><span>${c.cat}</span></div>
+  <div class="price-row"><p class="price">${fmt(c.price)}<small>mensualidad</small></p>
+  <button class="enroll" data-name="${c.name}">Inscribirse</button></div></article>`).join('');
+ document.querySelectorAll('.enroll').forEach(b=>b.addEventListener('click',()=>{
+  $('course').value=b.dataset.name;calc();
+  document.getElementById('inscripcion').scrollIntoView({behavior:'smooth'})}));
+}
+function filterGroup(id,fn){$(id).addEventListener('click',e=>{const b=e.target.closest('.pill');if(!b)return;
+ document.querySelectorAll('#'+id+' .pill').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');fn(b.dataset.v);render()})}
+filterGroup('fLevel',v=>level=v);filterGroup('fCat',v=>cat=v);
+$('course').innerHTML=courses.map(c=>`<option value="${c.name}">${c.name} — ${fmt(c.price)}/mes</option>`).join('');
+function calc(){
+ const c=courses.find(x=>x.name===$('course').value)||courses[0];
+ const st=$('student').value.trim();
+ const msg=`Hola Academia Chispa Digital, quiero inscribir a ${st||'mi hijo/a'} (${$('age').value}) en el curso ${c.name} (${fmt(c.price)}/mes), horario ${$('schedule').value}. ¿Quedan cupos?`;
+ $('wa').href='https://wa.me/18095550146?text='+encodeURIComponent(msg);
+}
+['course','student','age','schedule'].forEach(id=>$(id).addEventListener('input',calc));
+render();calc();
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
