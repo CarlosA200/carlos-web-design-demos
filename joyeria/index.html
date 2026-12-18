@@ -1,0 +1,189 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casa Ámbar — Joyería fina en Santo Domingo</title>
+<meta name="description" content="Joyería en oro 14k, oro rosa y plata 925. Piezas con certificado y taller propio.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+:root{--negro:#0d0c0a;--panel:#161410;--champan:#d8b98a;--champan2:#f0ddba;--hueso:#efe9dd;--gris:#a79e8d;--linea:#2c2820}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--negro);color:var(--hueso);line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92%);margin:auto}
+h1,h2,h3,.logo{font-family:Marcellus,serif;font-weight:400;line-height:1.12}
+header{position:sticky;top:0;z-index:60;background:#0d0c0ae8;backdrop-filter:blur(10px);border-bottom:1px solid var(--linea)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0}
+.logo{font-size:1.05rem;letter-spacing:.26em;white-space:nowrap;text-transform:uppercase}
+.logo span{color:var(--champan)}
+.nav nav{display:none;gap:30px;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gris)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--champan);color:#1c1608;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.82rem;padding:15px 28px;border:0;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--champan2)}
+.btn.linea{background:transparent;color:var(--champan);border:1px solid var(--champan)}
+.hero{position:relative;padding:56px 0 0;text-align:center}
+.kicker{letter-spacing:.42em;text-transform:uppercase;font-size:.72rem;color:var(--champan)}
+h1{font-size:clamp(2.7rem,10vw,6.2rem);margin:18px auto 14px;max-width:12ch}
+h1 em{font-style:normal;color:var(--champan)}
+.lead{color:var(--gris);max-width:34rem;margin:auto;font-size:1.05rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:30px 0 44px}
+.hero-foto{position:relative}
+.hero-foto img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center 30%}
+.hero-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--negro) 0%,transparent 26%,transparent 72%,var(--negro) 100%)}
+section{padding:72px 0}
+.sec-head{text-align:center;max-width:38rem;margin:0 auto 40px}
+h2{font-size:clamp(2rem,7vw,3.2rem);margin-top:12px}
+.sec-head p{color:var(--gris);margin-top:10px}
+.filtros{display:grid;gap:18px;margin-bottom:34px}
+.grupo{display:grid;gap:10px;justify-items:center}
+.grupo>span{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gris)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chip{background:transparent;border:1px solid var(--linea);color:var(--hueso);padding:9px 18px;border-radius:999px;cursor:pointer;font-family:inherit;font-weight:600;font-size:.9rem;transition:all .2s}
+.chip[aria-pressed="true"]{background:var(--champan);border-color:var(--champan);color:#1c1608}
+.conteo{text-align:center;color:var(--gris);font-size:.9rem;margin-bottom:22px}
+.grid{display:grid;gap:18px}
+.pieza{background:var(--panel);border:1px solid var(--linea);padding:26px 22px;text-align:center;display:flex;flex-direction:column;gap:6px;transition:border-color .25s,transform .25s}
+.pieza:hover{border-color:var(--champan);transform:translateY(-4px)}
+.gema{height:120px;display:grid;place-items:center}
+.gema svg{height:104px;width:auto;filter:drop-shadow(0 14px 22px #000a)}
+.pieza .mat{font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--champan)}
+.pieza h3{font-size:1.45rem}
+.pieza p{color:var(--gris);font-size:.92rem}
+.precio{font-family:Marcellus,serif;font-size:1.5rem;color:var(--champan2);margin-top:auto;padding-top:10px}
+.consultar{margin-top:12px;background:transparent;border:1px solid var(--linea);color:var(--hueso);padding:11px;border-radius:999px;cursor:pointer;font-family:inherit;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.78rem;transition:all .2s}
+.consultar:hover{border-color:var(--champan);color:var(--champan)}
+.sin-resultados{grid-column:1/-1;text-align:center;color:var(--gris);padding:40px 0;font-style:italic}
+.duo{display:grid;gap:18px}
+.duo figure{position:relative;overflow:hidden}
+.duo img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover}
+.duo figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 22px 18px;background:linear-gradient(transparent,#000d);font-family:Marcellus,serif;font-size:1.35rem}
+.garantias{display:grid;gap:16px;text-align:center}
+.garantia{border:1px solid var(--linea);padding:28px 20px}
+.garantia .icono{font-size:1.7rem;color:var(--champan)}
+.garantia h3{font-size:1.3rem;margin:10px 0 6px}
+.garantia p{color:var(--gris);font-size:.94rem}
+.cita{background:var(--panel);border:1px solid var(--linea);padding:40px 24px;text-align:center}
+.cita p{color:var(--gris);max-width:32rem;margin:12px auto 26px}
+footer{padding:38px 0 46px;text-align:center;color:var(--gris);border-top:1px solid var(--linea);font-size:.92rem}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media(min-width:860px){
+ .nav nav{display:flex}
+ .hero-foto img{aspect-ratio:21/9}
+ .filtros{grid-template-columns:1fr 1fr}
+ .grid{grid-template-columns:repeat(3,1fr)}
+ .duo{grid-template-columns:1.4fr 1fr}
+ .garantias{grid-template-columns:repeat(3,1fr)}
+}
+</style></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="#">Casa <span>Ámbar</span></a>
+<nav><a href="#coleccion">Colección</a><a href="#taller">Taller</a><a href="#cita">Cita privada</a></nav>
+<a class="btn" href="#cita" style="padding:11px 16px;white-space:nowrap">Reservar cita</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<span class="kicker">Joyería fina · Santo Domingo</span>
+<h1>El lujo no grita. <em>Brilla.</em></h1>
+<p class="lead">Piezas en oro 14k, oro rosa y plata 925, hechas y certificadas en nuestro taller. Para el sí, para el aniversario, para ti.</p>
+<div class="hero-cta"><a class="btn" href="#coleccion">Ver la colección</a><a class="btn linea" href="#cita">Cita privada</a></div>
+</div>
+<div class="hero-foto"><img src="assets/hero.jpg" alt="Collar de oro con dije de diamantes sobre terciopelo negro"></div>
+</div>
+
+<section id="coleccion"><div class="wrap">
+<div class="sec-head reveal"><span class="kicker">Colección permanente</span><h2>Encuentra tu pieza</h2>
+<p>Filtra por material y tipo de pieza. Cada precio incluye certificado de autenticidad y estuche de regalo.</p></div>
+
+<div class="filtros">
+<div class="grupo"><span>Material</span><div class="chips" id="fMaterial">
+<button class="chip" data-valor="todos" aria-pressed="true">Todos</button>
+<button class="chip" data-valor="oro" aria-pressed="false">Oro 14k</button>
+<button class="chip" data-valor="oro-rosa" aria-pressed="false">Oro rosa</button>
+<button class="chip" data-valor="plata" aria-pressed="false">Plata 925</button>
+</div></div>
+<div class="grupo"><span>Pieza</span><div class="chips" id="fPieza">
+<button class="chip" data-valor="todas" aria-pressed="true">Todas</button>
+<button class="chip" data-valor="anillo" aria-pressed="false">Anillos</button>
+<button class="chip" data-valor="collar" aria-pressed="false">Collares</button>
+<button class="chip" data-valor="aretes" aria-pressed="false">Aretes</button>
+<button class="chip" data-valor="pulsera" aria-pressed="false">Pulseras</button>
+</div></div>
+</div>
+<p class="conteo" id="conteo"></p>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="taller" style="padding-top:0"><div class="wrap">
+<div class="duo reveal">
+<figure><img src="assets/collar.jpg" alt="Collar de oro con piedra oscura sobre piedra"><figcaption>Hecho a mano, pieza por pieza</figcaption></figure>
+<figure><img src="assets/anillos.jpg" alt="Collar de oro fino sobre terciopelo negro"><figcaption>Alianzas para toda la vida</figcaption></figure>
+</div>
+<div class="garantias" style="margin-top:18px">
+<div class="garantia reveal"><div class="icono">◆</div><h3>Certificado incluido</h3><p>Cada pieza sale con certificado de material y peso, firmado por nuestro taller.</p></div>
+<div class="garantia reveal"><div class="icono">◇</div><h3>Ajuste sin costo</h3><p>Primer ajuste de talla gratis durante los primeros 6 meses.</p></div>
+<div class="garantia reveal"><div class="icono">◆</div><h3>Compra tu oro</h3><p>Valoramos tu oro viejo al precio del día y lo descontamos de tu pieza nueva.</p></div>
+</div>
+</div></section>
+
+<section id="cita" style="padding-top:0"><div class="wrap">
+<div class="cita reveal">
+<span class="kicker">Atención personalizada</span>
+<h2>Reserva tu cita privada</h2>
+<p>Te atendemos sin prisa, con café y la colección completa. Cuéntanos qué buscas y te preparamos una selección antes de que llegues.</p>
+<a class="btn" id="waCita" href="#" target="_blank" rel="noopener">Agendar por WhatsApp</a>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<p><b style="color:var(--hueso);letter-spacing:.2em">CASA ÁMBAR</b> · Calle ficticia 8, Naco, Santo Domingo · WhatsApp 809-555-0133</p>
+<p style="margin-top:6px;font-size:.82rem">Página de muestra — negocio ficticio</p>
+</div></footer>
+
+<script>
+const WA="18095550133";
+const svgAnillo=c=>'<svg viewBox="0 0 100 100"><circle cx="50" cy="62" r="27" fill="none" stroke="'+c+'" stroke-width="7"/><path d="M50 8 L64 26 L50 40 L36 26Z" fill="#eef3f7" stroke="'+c+'" stroke-width="2.5"/></svg>';
+const svgCollar=c=>'<svg viewBox="0 0 100 100"><path d="M14 12 Q50 88 86 12" fill="none" stroke="'+c+'" stroke-width="4"/><circle cx="50" cy="66" r="10" fill="none" stroke="'+c+'" stroke-width="4"/><circle cx="50" cy="66" r="3.5" fill="#eef3f7"/></svg>';
+const svgAretes=c=>'<svg viewBox="0 0 100 100"><g fill="none" stroke="'+c+'" stroke-width="4"><circle cx="32" cy="34" r="15"/><circle cx="68" cy="34" r="15"/></g><circle cx="32" cy="66" r="7" fill="'+c+'"/><circle cx="68" cy="66" r="7" fill="'+c+'"/></svg>';
+const svgPulsera=c=>'<svg viewBox="0 0 100 100"><ellipse cx="50" cy="50" rx="34" ry="26" fill="none" stroke="'+c+'" stroke-width="6" stroke-dasharray="10 5"/></svg>';
+const ORO="#d8b98a",ROSA="#e0a899",PLATA="#cfd6dd";
+const piezas=[
+{nombre:"Anillo Aurora",mat:"oro",matTxt:"Oro 14k",tipo:"anillo",desc:"Solitario con circonia central y banda pulida.",precio:24500,arte:svgAnillo(ORO)},
+{nombre:"Alianza Eterna",mat:"oro",matTxt:"Oro 14k",tipo:"anillo",desc:"Banda clásica de 4 mm, interior confort.",precio:18900,arte:svgAnillo(ORO)},
+{nombre:"Anillo Pétalo",mat:"oro-rosa",matTxt:"Oro rosa 14k",tipo:"anillo",desc:"Flor de cinco pétalos con centro de perla.",precio:16750,arte:svgAnillo(ROSA)},
+{nombre:"Anillo Río",mat:"plata",matTxt:"Plata 925",tipo:"anillo",desc:"Banda ondulada con acabado mate.",precio:4950,arte:svgAnillo(PLATA)},
+{nombre:"Collar Luz de Ámbar",mat:"oro",matTxt:"Oro 14k",tipo:"collar",desc:"Dije de ámbar natural en cadena veneciana 45 cm.",precio:21300,arte:svgCollar(ORO)},
+{nombre:"Gargantilla Alba",mat:"oro-rosa",matTxt:"Oro rosa 14k",tipo:"collar",desc:"Cadena fina con dije de luna creciente.",precio:15400,arte:svgCollar(ROSA)},
+{nombre:"Collar Perla Serena",mat:"plata",matTxt:"Plata 925",tipo:"collar",desc:"Perla cultivada en cadena de plata 925.",precio:6850,arte:svgCollar(PLATA)},
+{nombre:"Aretes Gota de Oro",mat:"oro",matTxt:"Oro 14k",tipo:"aretes",desc:"Gotas móviles que captan la luz al caminar.",precio:12900,arte:svgAretes(ORO)},
+{nombre:"Aretes Círculo Rosa",mat:"oro-rosa",matTxt:"Oro rosa 14k",tipo:"aretes",desc:"Aros medianos de 22 mm, cierre seguro.",precio:9800,arte:svgAretes(ROSA)},
+{nombre:"Aretes Luna de Plata",mat:"plata",matTxt:"Plata 925",tipo:"aretes",desc:"Medias lunas martilladas a mano.",precio:3600,arte:svgAretes(PLATA)},
+{nombre:"Pulsera Eslabón Real",mat:"oro",matTxt:"Oro 14k",tipo:"pulsera",desc:"Eslabones pulidos con broche de seguridad.",precio:27800,arte:svgPulsera(ORO)},
+{nombre:"Pulsera Hilo de Plata",mat:"plata",matTxt:"Plata 925",tipo:"pulsera",desc:"Hilo torcido con dije de corazón.",precio:5450,arte:svgPulsera(PLATA)}
+];
+const fmt=n=>"RD$"+n.toLocaleString("es-DO");
+let fMat="todos",fTipo="todas";
+function pintar(){
+  const lista=piezas.filter(p=>(fMat==="todos"||p.mat===fMat)&&(fTipo==="todas"||p.tipo===fTipo));
+  document.getElementById("conteo").textContent=lista.length===1?"1 pieza en esta selección":lista.length+" piezas en esta selección";
+  const grid=document.getElementById("grid");
+  if(!lista.length){grid.innerHTML='<p class="sin-resultados">No tenemos esa combinación por ahora. Escríbenos y la hacemos a tu medida en el taller.</p>';return}
+  grid.innerHTML=lista.map(p=>{
+    const msg="Hola Casa Ámbar, me interesa la pieza «"+p.nombre+"» ("+p.matTxt+") de "+fmt(p.precio)+". ¿Está disponible?";
+    return '<article class="pieza"><div class="gema">'+p.arte+'</div><span class="mat">'+p.matTxt+'</span><h3>'+p.nombre+'</h3><p>'+p.desc+'</p>'+
+    '<p class="precio">'+fmt(p.precio)+'</p>'+
+    '<a class="consultar" href="https://wa.me/'+WA+'?text='+encodeURIComponent(msg)+'" target="_blank" rel="noopener">Consultar esta pieza</a></article>';
+  }).join("");
+}
+function activar(id,fn){
+  const cont=document.getElementById(id);
+  cont.addEventListener("click",e=>{
+    const b=e.target.closest(".chip");if(!b)return;
+    cont.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed","false"));
+    b.setAttribute("aria-pressed","true");fn(b.dataset.valor);pintar();
+  });
+}
+activar("fMaterial",v=>fMat=v);
+activar("fPieza",v=>fTipo=v);
+pintar();
+document.getElementById("waCita").href="https://wa.me/"+WA+"?text="+encodeURIComponent("Hola Casa Ámbar, quiero reservar una cita privada para ver la colección.");
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script></body></html>
