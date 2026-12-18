@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ruta Segura Mudanzas — Mudanzas en toda República Dominicana</title>
+<meta name="description" content="Mudanzas locales y entre provincias con embalaje, camiones cerrados y personal asegurado. Estima tu mudanza en línea.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Archivo+Narrow:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+:root{--mostaza:#e8a812;--mostaza2:#f6c453;--azul:#0e2a47;--azul2:#16395f;--papel:#faf6ec;--tinta:#1c2b3a}
+html{scroll-behavior:smooth}
+body{font-family:"Archivo",system-ui,sans-serif;color:var(--tinta);background:var(--papel);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,92%);margin:auto}
+h1,h2,h3{line-height:1.05;text-transform:uppercase;letter-spacing:.01em}
+header{position:sticky;top:0;z-index:60;background:var(--azul);color:#fff}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:12px}
+.logo{font-weight:900;font-size:1.25rem;text-transform:uppercase}
+.logo span{color:var(--mostaza)}
+.logo small{display:block;font-family:"Archivo Narrow",sans-serif;font-weight:600;font-size:.68rem;letter-spacing:.34em;color:#bcd2e8}
+.nav nav{display:none;gap:26px;font-weight:700;font-size:.92rem;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--mostaza);color:var(--azul);font-weight:900;text-transform:uppercase;letter-spacing:.04em;padding:14px 26px;border:0;cursor:pointer;font-size:.95rem;clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%);transition:background .2s,transform .2s}
+.btn:hover{background:var(--mostaza2);transform:translateY(-2px)}
+.btn.wa{background:#1fae55;color:#fff}
+.hero{position:relative;background:var(--azul);color:#fff;overflow:hidden}
+.hero .mapa{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
+.hero-grid{position:relative;display:grid;gap:36px;padding:60px 0 76px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--mostaza);color:var(--mostaza2);font-weight:800;text-transform:uppercase;font-size:.78rem;letter-spacing:.18em;padding:7px 14px}
+.tag::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--mostaza);box-shadow:0 0 0 5px rgba(232,168,18,.25)}
+.hero h1{font-size:clamp(2.5rem,7vw,4.4rem);font-weight:900;margin:20px 0 16px}
+.hero h1 span{color:var(--mostaza)}
+.hero p{font-size:1.12rem;color:#d7e5f2;max-width:33rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.cifras{display:flex;gap:34px;margin-top:38px;flex-wrap:wrap}
+.cifras div b{display:block;font-size:1.7rem;color:var(--mostaza)}
+.cifras div span{font-family:"Archivo Narrow",sans-serif;text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;color:#bcd2e8}
+.hero-foto{position:relative}
+.hero-foto img{width:100%;aspect-ratio:4/3;object-fit:cover;clip-path:polygon(0 0,100% 0,100% calc(100% - 34px),calc(100% - 34px) 100%,0 100%)}
+.hero-foto figcaption{position:absolute;left:0;bottom:22px;background:var(--mostaza);color:var(--azul);font-weight:900;text-transform:uppercase;padding:10px 16px;font-size:.85rem}
+section{padding:68px 0}
+.sec-head{margin-bottom:38px;max-width:42rem}
+.sec-head .kicker{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:#b57f06;font-size:.8rem}
+.sec-head h2{font-size:clamp(1.9rem,4.5vw,2.8rem);font-weight:900;color:var(--azul);margin:8px 0 10px}
+.ruta{display:grid;gap:0}
+.paso{display:grid;grid-template-columns:56px 1fr;gap:18px;padding:22px 0;border-top:2px dashed #d8cba6;position:relative}
+.paso:last-child{border-bottom:2px dashed #d8cba6}
+.paso .num{width:48px;height:48px;border-radius:50%;background:var(--azul);color:var(--mostaza);display:grid;place-items:center;font-weight:900;font-size:1.15rem;border:3px solid var(--mostaza)}
+.paso h3{color:var(--azul);font-size:1.1rem;margin-bottom:6px}
+.paso .precio{font-weight:900;color:#b57f06}
+.servicios{display:grid;gap:18px}
+.serv{background:#fff;border:2px solid var(--azul);padding:26px;box-shadow:7px 7px 0 var(--mostaza)}
+.serv h3{color:var(--azul);margin-bottom:8px}
+.serv .precio{margin-top:14px;font-weight:900;color:#b57f06;text-transform:uppercase;font-size:.9rem}
+.estimador{background:var(--azul);color:#fff;position:relative;overflow:hidden}
+.estimador .mapa{position:absolute;inset:0;width:100%;height:100%;opacity:.35}
+.estimador .sec-head h2{color:#fff}
+.estimador .sec-head p{color:#c9dcee}
+.est-grid{position:relative;display:grid;gap:30px}
+.field{margin-bottom:26px}
+.field>label{display:block;font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:.85rem;margin-bottom:12px;color:var(--mostaza2)}
+input[type=range]{width:100%;accent-color:var(--mostaza);height:34px}
+.rango-vals{display:flex;justify-content:space-between;font-family:"Archivo Narrow",sans-serif;color:#bcd2e8;font-weight:600}
+.km-out{font-size:2rem;font-weight:900;color:#fff}
+.km-out small{font-size:1rem;color:var(--mostaza2)}
+.opciones{display:grid;gap:10px}
+.opcion{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.18);padding:14px 16px;cursor:pointer;font-weight:700}
+.opcion input{width:20px;height:20px;accent-color:var(--mostaza)}
+.opcion b{margin-left:auto;color:var(--mostaza2);white-space:nowrap}
+.opcion:has(input:checked){border-color:var(--mostaza);background:rgba(232,168,18,.12)}
+select{width:100%;padding:14px;font:inherit;font-weight:700;background:#fff;color:var(--azul);border:0;border-radius:0}
+.dos{display:grid;gap:16px}
+.resumen{background:var(--papel);color:var(--tinta);padding:28px;align-self:start;box-shadow:10px 10px 0 var(--mostaza)}
+.resumen h3{color:var(--azul);margin-bottom:16px}
+.resumen ul{list-style:none;padding:0;display:grid;gap:9px}
+.resumen li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed #d8cba6;padding-bottom:8px}
+.resumen .total{display:flex;justify-content:space-between;align-items:baseline;margin-top:18px}
+.resumen .total strong{font-size:2rem;font-weight:900;color:var(--azul)}
+.resumen .btn{width:100%;justify-content:center;margin-top:18px}
+.nota{font-size:.85rem;color:#6a7a88;margin-top:12px;text-align:center}
+.fotos{display:grid;gap:16px}
+.fotos figure{position:relative;overflow:hidden}
+.fotos img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.fotos figcaption{position:absolute;left:0;bottom:0;background:var(--azul);color:#fff;font-weight:800;text-transform:uppercase;font-size:.8rem;letter-spacing:.1em;padding:9px 14px}
+footer.pie{background:#081c31;color:#bcd2e8;padding:48px 0 30px}
+.pie-grid{display:grid;gap:26px}
+.pie h3{color:#fff;margin-bottom:10px;font-size:1rem}
+.muestra{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);font-size:.85rem;opacity:.85}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media(min-width:780px){
+ .nav nav{display:flex}
+ .hero-grid{grid-template-columns:1.05fr .95fr}
+ .servicios{grid-template-columns:repeat(3,1fr)}
+ .est-grid{grid-template-columns:1.15fr .85fr}
+ .dos{grid-template-columns:1fr 1fr}
+ .fotos{grid-template-columns:repeat(3,1fr)}
+ .pie-grid{grid-template-columns:2fr 1fr 1fr}
+ .opciones.tam{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#">Ruta<span>Segura</span><small>Mudanzas · RD</small></a>
+<nav><a href="#como">Cómo funciona</a><a href="#servicios">Servicios</a><a href="#estimador">Estimador</a></nav>
+<a class="btn" href="#estimador">Estimar mi mudanza</a>
+</div></header>
+
+<div class="hero">
+<svg class="mapa" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true">
+<g fill="none" stroke="#2c537d" stroke-width="2">
+<path d="M-20 480 C 250 380, 420 520, 700 330 S 1080 180, 1240 220"/>
+<path d="M-20 140 C 300 220, 520 90, 820 190 S 1120 330, 1240 300"/>
+<path d="M180 -20 C 240 180, 140 380, 300 620"/>
+<path d="M880 -20 C 820 200, 960 400, 900 620"/>
+</g>
+<g fill="none" stroke="#e8a812" stroke-width="3" stroke-dasharray="10 9">
+<path d="M90 500 C 360 430, 560 300, 800 260 S 1040 150, 1130 120"/>
+</g>
+<g fill="#e8a812"><circle cx="90" cy="500" r="8"/><circle cx="560" cy="300" r="6"/><circle cx="1130" cy="120" r="8"/></g>
+<g fill="#f6c453" font-family="Archivo Narrow,sans-serif" font-size="17" font-weight="700" letter-spacing="3">
+<text x="70" y="535">SANTO DOMINGO</text><text x="520" y="272">LA VEGA</text><text x="1020" y="92">SANTIAGO</text>
+</g>
+</svg>
+<div class="wrap hero-grid">
+<div>
+<span class="tag">Cobertura en las 32 provincias</span>
+<h1>Tu mudanza, <span>de puerta a puerta</span> y sin estrés</h1>
+<p>Camiones cerrados, embalaje profesional y personal asegurado. Tú solo abres la puerta de tu casa nueva.</p>
+<div class="hero-cta">
+<a class="btn" href="#estimador">Calcular precio</a>
+<a class="btn wa" href="https://wa.me/18095550142?text=Hola%20Ruta%20Segura%2C%20quiero%20cotizar%20una%20mudanza" target="_blank" rel="noopener">WhatsApp 809-555-0142</a>
+</div>
+<div class="cifras">
+<div><b>+6,800</b><span>Mudanzas hechas</span></div>
+<div><b>32</b><span>Provincias</span></div>
+<div><b>4.9★</b><span>Calificación</span></div>
+</div>
+</div>
+<figure class="hero-foto">
+<img src="assets/hero.jpg" alt="Equipo de Ruta Segura cargando cajas en un camión de mudanza">
+<figcaption>Seguro de carga incluido</figcaption>
+</figure>
+</div>
+</div>
+
+<section id="como"><div class="wrap">
+<div class="sec-head reveal"><p class="kicker">El proceso</p><h2>Así de simple es mudarte con nosotros</h2></div>
+<div class="ruta">
+<div class="paso reveal"><span class="num">1</span><div><h3>Cotiza en línea</h3><p>Usa el estimador de abajo o mándanos fotos de tus muebles por WhatsApp. Precio cerrado, sin sorpresas el día de la mudanza.</p></div></div>
+<div class="paso reveal"><span class="num">2</span><div><h3>Embalamos todo</h3><p>Cajas, burbuja, mantas y desarme de camas y closets. Etiquetamos cada caja por habitación.</p><p class="precio">Embalaje completo desde RD$4,500</p></div></div>
+<div class="paso reveal"><span class="num">3</span><div><h3>Transportamos asegurado</h3><p>Camión cerrado con rastreo en vivo. Compartes el enlace y ves tu mudanza en el mapa en tiempo real.</p></div></div>
+<div class="paso reveal"><span class="num">4</span><div><h3>Instalamos en tu casa nueva</h3><p>Armamos los muebles, colocamos cada caja en su habitación y nos llevamos el material de embalaje.</p></div></div>
+</div>
+</div></section>
+
+<section id="servicios" style="padding-top:0"><div class="wrap">
+<div class="sec-head reveal"><p class="kicker">Servicios</p><h2>Para cada tamaño de mudanza</h2></div>
+<div class="servicios">
+<article class="serv reveal"><h3>Mudanza local</h3><p>Dentro de la misma ciudad: apartamento o casa completa en un solo viaje, el mismo día.</p><p class="precio">Desde RD$9,800</p></article>
+<article class="serv reveal"><h3>Entre provincias</h3><p>Santo Domingo ↔ Santiago, Punta Cana, Puerto Plata y todo el país, con seguro de carga.</p><p class="precio">Desde RD$16,500</p></article>
+<article class="serv reveal"><h3>Oficinas</h3><p>Mudanza nocturna o de fin de semana para que tu empresa no pierda ni un día de trabajo.</p><p class="precio">Cotización a la medida</p></article>
+<article class="serv reveal"><h3>Solo flete</h3><p>¿Ya tienes quien cargue? Alquila el camión con chofer por horas o por viaje.</p><p class="precio">Desde RD$6,500</p></article>
+<article class="serv reveal"><h3>Almacenaje</h3><p>Bodega vigilada 24/7 por si tu casa nueva aún no está lista. Desde una semana.</p><p class="precio">Desde RD$3,900 / mes</p></article>
+<article class="serv reveal"><h3>Muebles sueltos</h3><p>Un sofá, una nevera, una cama: recogemos y entregamos el mismo día en la ciudad.</p><p class="precio">Desde RD$2,800</p></article>
+</div>
+</div></section>
+
+<section class="estimador" id="estimador">
+<svg class="mapa" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true">
+<g fill="none" stroke="#2c537d" stroke-width="2">
+<path d="M-20 420 C 280 320, 480 460, 760 280 S 1090 140, 1240 180"/>
+<path d="M-20 120 C 320 200, 560 70, 860 170 S 1140 300, 1240 270"/>
+</g>
+<g fill="none" stroke="#e8a812" stroke-width="3" stroke-dasharray="10 9"><path d="M60 520 C 400 440, 640 300, 1140 110"/></g>
+<g fill="#e8a812"><circle cx="60" cy="520" r="8"/><circle cx="1140" cy="110" r="8"/></g>
+</svg>
+<div class="wrap">
+<div class="sec-head reveal"><p class="kicker" style="color:var(--mostaza2)">Estimador en línea</p><h2>¿Cuánto cuesta tu mudanza?</h2><p>Ajusta la distancia, el tamaño y los pisos. El precio se actualiza al instante.</p></div>
+<div class="est-grid">
+<div>
+<div class="field">
+<label>Distancia aproximada</label>
+<p class="km-out"><span id="kmOut">25</span> <small>km</small></p>
+<input type="range" id="km" min="5" max="350" step="5" value="25" aria-label="Distancia en kilómetros">
+<div class="rango-vals"><span>5 km · misma ciudad</span><span>150 km · SD–Santiago</span><span>350 km</span></div>
+</div>
+<div class="field">
+<label>Tamaño de la mudanza</label>
+<div class="opciones tam" id="tamano">
+<label class="opcion"><input type="radio" name="tam" value="8500" data-nombre="Estudio / 1 habitación" checked> Estudio / 1 hab. <b>RD$8,500</b></label>
+<label class="opcion"><input type="radio" name="tam" value="12500" data-nombre="Apartamento 2–3 habitaciones"> Apto. 2–3 hab. <b>RD$12,500</b></label>
+<label class="opcion"><input type="radio" name="tam" value="18900" data-nombre="Casa 3–4 habitaciones"> Casa 3–4 hab. <b>RD$18,900</b></label>
+<label class="opcion"><input type="radio" name="tam" value="26500" data-nombre="Casa grande / oficina"> Casa grande <b>RD$26,500</b></label>
+</div>
+</div>
+<div class="dos">
+<div class="field"><label>Piso de origen</label>
+<select id="pisoOrigen">
+<option value="0">Casa / primer piso</option>
+<option value="0">Edificio con ascensor</option>
+<option value="1200">2.º–3.er piso sin ascensor</option>
+<option value="2400">4.º piso o más sin ascensor</option>
+</select></div>
+<div class="field"><label>Piso de destino</label>
+<select id="pisoDestino">
+<option value="0">Casa / primer piso</option>
+<option value="0">Edificio con ascensor</option>
+<option value="1200">2.º–3.er piso sin ascensor</option>
+<option value="2400">4.º piso o más sin ascensor</option>
+</select></div>
+</div>
+<div class="field" style="margin-bottom:0">
+<label>Extras</label>
+<div class="opciones" id="extras">
+<label class="opcion"><input type="checkbox" value="4500" data-nombre="Embalaje completo"> Embalaje completo (cajas incluidas) <b>+RD$4,500</b></label>
+<label class="opcion"><input type="checkbox" value="1800" data-nombre="Desarme y arme de muebles"> Desarme y arme de muebles <b>+RD$1,800</b></label>
+<label class="opcion"><input type="checkbox" value="1500" data-nombre="Seguro de carga ampliado"> Seguro de carga ampliado <b>+RD$1,500</b></label>
+</div>
+</div>
+</div>
+<aside class="resumen">
+<h3>Tu estimado</h3>
+<ul id="detalle"></ul>
+<div class="total"><span>Total estimado</span><strong id="total">RD$0</strong></div>
+<a class="btn wa" id="waBtn" href="#" target="_blank" rel="noopener">Confirmar por WhatsApp</a>
+<p class="nota">Precio cerrado tras confirmar por WhatsApp con fotos de los muebles. Apartas tu fecha con RD$2,000.</p>
+</aside>
+</div>
+</div>
+</section>
+
+<section><div class="wrap">
+<div class="sec-head reveal"><p class="kicker">En acción</p><h2>Manos expertas, cero rayones</h2></div>
+<div class="fotos">
+<figure class="reveal"><img src="assets/hero.jpg" alt="Cargando cajas al camión"><figcaption>Carga asegurada</figcaption></figure>
+<figure class="reveal"><img src="assets/foto2.jpg" alt="Cajas de mudanza etiquetadas y apiladas"><figcaption>Embalaje por habitación</figcaption></figure>
+<figure class="reveal"><img src="assets/foto3.jpg" alt="Equipo moviendo un sofá con cuidado"><figcaption>Muebles protegidos</figcaption></figure>
+</div>
+</div></section>
+
+<footer class="pie"><div class="wrap">
+<div class="pie-grid">
+<div><h3>Ruta Segura Mudanzas</h3><p>Mudanzas locales y entre provincias con camiones cerrados, rastreo en vivo y seguro de carga incluido.</p></div>
+<div><h3>Contacto</h3><p>WhatsApp 809-555-0142<br>cotiza@rutasegura.example<br>Todos los días · 6:00 a. m. – 9:00 p. m.</p></div>
+<div><h3>Rutas frecuentes</h3><p>Santo Domingo ↔ Santiago<br>Santo Domingo ↔ Punta Cana<br>Santiago ↔ Puerto Plata</p></div>
+</div>
+<p class="muestra">Página de muestra — negocio ficticio. Precios de ejemplo en pesos dominicanos (RD$).</p>
+</div></footer>
+
+<script>
+const fmt=n=>"RD$"+Math.round(n).toLocaleString("es-DO");
+function calc(){
+  const km=+document.getElementById("km").value;
+  document.getElementById("kmOut").textContent=km;
+  const tam=document.querySelector('input[name="tam"]:checked');
+  const base=+tam.value;
+  const distancia=Math.max(0,km-15)*95;
+  const po=+document.getElementById("pisoOrigen").value;
+  const pd=+document.getElementById("pisoDestino").value;
+  let extrasTotal=0;const extrasSel=[];
+  document.querySelectorAll("#extras input:checked").forEach(c=>{extrasTotal+=+c.value;extrasSel.push(c.dataset.nombre);});
+  const total=base+distancia+po+pd+extrasTotal;
+  let html=`<li><span>${tam.dataset.nombre}</span><b>${fmt(base)}</b></li>`;
+  html+=`<li><span>Distancia (${km} km)</span><b>${distancia?fmt(distancia):"Incluida"}</b></li>`;
+  if(po)html+=`<li><span>Piso de origen sin ascensor</span><b>+${fmt(po)}</b></li>`;
+  if(pd)html+=`<li><span>Piso de destino sin ascensor</span><b>+${fmt(pd)}</b></li>`;
+  extrasSel.forEach(n=>{const v=document.querySelector(`#extras input[data-nombre="${n}"]`).value;html+=`<li><span>${n}</span><b>+${fmt(+v)}</b></li>`;});
+  document.getElementById("detalle").innerHTML=html;
+  document.getElementById("total").textContent=fmt(total);
+  const msg=`Hola Ruta Segura, quiero cotizar una mudanza: ${tam.dataset.nombre}, distancia aprox. ${km} km${extrasSel.length?`, con ${extrasSel.join(", ").toLowerCase()}`:""}. El estimador me dio ${fmt(total)}.`;
+  document.getElementById("waBtn").href="https://wa.me/18095550142?text="+encodeURIComponent(msg);
+}
+document.getElementById("km").addEventListener("input",calc);
+document.querySelectorAll('input[name="tam"],#extras input').forEach(el=>el.addEventListener("change",calc));
+document.getElementById("pisoOrigen").addEventListener("change",calc);
+document.getElementById("pisoDestino").addEventListener("change",calc);
+calc();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("in")}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
