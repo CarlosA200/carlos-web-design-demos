@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TecnoFix RD — Reparación de celulares en Santo Domingo</title>
+<meta name="description" content="Pantallas, baterías, puertos de carga y más. Estimador de precios en línea y reparación el mismo día con garantía.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Inter,sans-serif;background:#10151c;color:#e8f2f8;overflow-x:hidden}
+:root{--c:#22d3ee;--panel:#171f29;--borde:#263545}
+body::before{content:"";position:fixed;inset:0;background:linear-gradient(rgba(34,211,238,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(34,211,238,.045) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
+header{position:sticky;top:0;z-index:50;background:rgba(16,21,28,.92);backdrop-filter:blur(10px);display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;border-bottom:1px solid var(--borde)}
+.logo{font-family:"Space Grotesk";font-weight:700;font-size:1.3rem}.logo span{color:var(--c)}
+nav{display:none;gap:24px}nav a{color:#b9cdd9;text-decoration:none;font-weight:600}
+.btn{display:inline-block;background:var(--c);color:#06222b;padding:13px 24px;border-radius:10px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:.2s}.btn:hover{box-shadow:0 0 24px rgba(34,211,238,.55)}
+.btn.ghost{background:transparent;color:var(--c);border:1px solid var(--c)}
+.hero{position:relative;padding:52px 5vw 64px;display:grid;gap:36px}
+.tag{display:inline-block;border:1px solid var(--c);color:var(--c);padding:6px 14px;border-radius:999px;font-size:.85rem;font-weight:600;margin-bottom:18px}
+h1{font-family:"Space Grotesk";font-size:clamp(2.3rem,8.5vw,4.2rem);line-height:1.05}h1 span{color:var(--c);text-shadow:0 0 30px rgba(34,211,238,.6)}
+.hero p{color:#a9bfce;font-size:1.1rem;margin:18px 0 26px;max-width:540px}
+.stats{display:flex;gap:28px;margin-top:34px;flex-wrap:wrap}.stats b{font-family:"Space Grotesk";font-size:1.6rem;color:var(--c);display:block}.stats span{color:#8fa8b8;font-size:.88rem}
+.hero img{width:100%;height:400px;object-fit:cover;border-radius:18px;border:1px solid var(--borde);box-shadow:0 0 0 6px rgba(34,211,238,.08),0 30px 60px rgba(0,0,0,.5)}
+section{position:relative;padding:64px 5vw}h2{font-family:"Space Grotesk";font-size:clamp(1.8rem,6vw,2.6rem);margin-bottom:8px}h2 span{color:var(--c)}
+.sub{color:#a9bfce;margin-bottom:30px;max-width:640px}
+.estimador{background:var(--panel);border:1px solid var(--borde);border-radius:20px;padding:28px;display:grid;gap:20px}
+label{font-weight:600;font-size:.92rem;color:#b9cdd9;display:block;margin-bottom:8px}
+select,input{width:100%;background:#0d1219;color:#e8f2f8;border:1px solid var(--borde);border-radius:10px;padding:14px;font-family:inherit;font-size:1rem}
+select:focus,input:focus{outline:2px solid var(--c)}
+.resultado{background:#0d1219;border:1px dashed var(--c);border-radius:14px;padding:22px;text-align:center}
+.resultado .rango{font-family:"Space Grotesk";font-size:clamp(1.7rem,6vw,2.4rem);color:var(--c);font-weight:700}
+.resultado p{color:#8fa8b8;font-size:.92rem;margin-top:6px}
+.grid{display:grid;gap:16px}
+.card{background:var(--panel);border:1px solid var(--borde);border-radius:16px;padding:24px;transition:.25s}.card:hover{border-color:var(--c);transform:translateY(-4px)}
+.card .icono{font-size:2rem;margin-bottom:12px}.card h3{font-family:"Space Grotesk";margin-bottom:6px}.card p{color:#a9bfce;font-size:.95rem}.card .desde{color:var(--c);font-weight:700;margin-top:12px}
+.pasos{display:grid;gap:16px;counter-reset:p}
+.paso{background:var(--panel);border-left:3px solid var(--c);border-radius:0 14px 14px 0;padding:22px}.paso h3{font-family:"Space Grotesk";margin-bottom:6px}.paso p{color:#a9bfce}
+.split{display:grid;gap:28px;align-items:center}.split img{width:100%;height:360px;object-fit:cover;border-radius:18px;border:1px solid var(--borde)}
+footer{border-top:1px solid var(--borde);padding:42px 5vw;text-align:center;color:#8fa8b8}footer a{color:var(--c)}
+.muestra{font-size:.82rem;opacity:.7;margin-top:14px}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;background:#25d366;color:#fff;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;font-size:1.7rem;text-decoration:none;box-shadow:0 10px 24px rgba(0,0,0,.45)}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s}.reveal.visible{opacity:1;transform:none}
+@media(min-width:860px){nav{display:flex}.hero{grid-template-columns:1.05fr .95fr;align-items:center}.estimador{grid-template-columns:repeat(3,1fr)}.resultado{grid-column:1/-1}.grid{grid-template-columns:repeat(3,1fr)}.pasos{grid-template-columns:repeat(3,1fr)}.split{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<header><div class="logo">Tecno<span>Fix</span> RD</div><nav><a href="#estimador">Estimador</a><a href="#servicios">Servicios</a><a href="#proceso">Proceso</a></nav><a class="btn" href="#estimador">Cotizar</a></header>
+
+<div class="hero"><div>
+<span class="tag">⚡ Reparación el mismo día · Garantía 90 días</span>
+<h1>Tu celular como nuevo, <span>sin pagar de más</span></h1>
+<p>Pantallas, baterías, puertos de carga y placas. Diagnóstico gratis, repuestos de calidad y precio claro antes de abrir tu equipo.</p>
+<a class="btn" href="#estimador">Estimar mi reparación</a> <a class="btn ghost" href="https://wa.me/18095550122?text=Hola%20TecnoFix%2C%20mi%20celular%20tiene%20un%20problema" target="_blank" rel="noopener">WhatsApp</a>
+<div class="stats"><div><b>+12,000</b><span>equipos reparados</span></div><div><b>45 min</b><span>pantalla promedio</span></div><div><b>90 días</b><span>de garantía</span></div></div>
+</div><img src="assets/foto1.jpg" alt="Técnico reparando un celular en el taller TecnoFix"></div>
+
+<section id="estimador"><h2 class="reveal">Estimador de <span>precio</span></h2><p class="sub reveal">Elige marca, modelo y falla. Te damos un rango estimado al instante y lo confirmas por WhatsApp.</p>
+<div class="estimador reveal">
+<div><label for="marca">1. Marca</label><select id="marca"><option value="">Selecciona…</option><option>Apple iPhone</option><option>Samsung</option><option>Xiaomi</option><option>Motorola</option><option>Otra marca</option></select></div>
+<div><label for="modelo">2. Modelo</label><select id="modelo" disabled><option value="">Primero la marca</option></select></div>
+<div><label for="falla">3. Falla</label><select id="falla"><option value="">Selecciona…</option><option value="pantalla">Pantalla rota / no se ve</option><option value="bateria">Batería se descarga rápido</option><option value="carga">No carga / puerto dañado</option><option value="camara">Cámara borrosa o rota</option><option value="agua">Se mojó / no enciende</option><option value="software">Software / bloqueado</option></select></div>
+<div class="resultado"><div class="rango" id="rango">RD$ —</div><p id="detalle">Completa los tres pasos para ver tu estimado.</p>
+<button class="btn" id="enviar" disabled style="opacity:.5;margin-top:16px">Enviar estimado por WhatsApp</button></div>
+</div></section>
+
+<section id="servicios"><h2 class="reveal">Servicios <span>frecuentes</span></h2><p class="sub reveal">Precios desde, con mano de obra incluida.</p>
+<div class="grid">
+<div class="card reveal"><div class="icono">📱</div><h3>Cambio de pantalla</h3><p>Originales y premium con true tone y brillo completo.</p><p class="desde">Desde RD$2,800</p></div>
+<div class="card reveal"><div class="icono">🔋</div><h3>Batería nueva</h3><p>Salud al 100% y mensaje de pieza verificada cuando aplica.</p><p class="desde">Desde RD$1,600</p></div>
+<div class="card reveal"><div class="icono">🔌</div><h3>Puerto de carga</h3><p>Limpieza profunda o cambio completo del flex.</p><p class="desde">Desde RD$1,200</p></div>
+<div class="card reveal"><div class="icono">📷</div><h3>Cámaras</h3><p>Frontal, trasera y cristal de lente.</p><p class="desde">Desde RD$1,900</p></div>
+<div class="card reveal"><div class="icono">💧</div><h3>Daño por agua</h3><p>Baño ultrasónico y diagnóstico de placa.</p><p class="desde">Desde RD$1,500</p></div>
+<div class="card reveal"><div class="icono">🛡️</div><h3>Protección total</h3><p>Cover reforzado + cristal templado instalado.</p><p class="desde">Desde RD$650</p></div>
+</div></section>
+
+<section id="proceso"><h2 class="reveal">Así de <span>fácil</span></h2><p class="sub reveal">Sin filas eternas ni sorpresas en la factura.</p>
+<div class="pasos">
+<div class="paso reveal"><h3>1. Cotiza en línea</h3><p>Usa el estimador o escríbenos por WhatsApp con tu modelo y la falla.</p></div>
+<div class="paso reveal"><h3>2. Trae o enviamos por ti</h3><p>Estamos en Plaza Central, Santo Domingo. También recogemos a domicilio.</p></div>
+<div class="paso reveal"><h3>3. Recoge con garantía</h3><p>La mayoría sale el mismo día, con 90 días de garantía escrita.</p></div>
+</div></section>
+
+<section class="split"><img class="reveal" src="assets/foto2.jpg" alt="Pantalla rota siendo reparada con herramientas de precisión">
+<div class="reveal"><h2>¿Pantalla rota? <span>Hoy mismo</span></h2><p class="sub">“Me cambiaron la pantalla del iPhone en menos de una hora y quedó perfecta. Precio exacto al estimado.” — <b>Junior P., Los Mina</b></p>
+<p class="sub">📍 Plaza Central, local 214, Santo Domingo<br>🕘 Lun–Sáb 9:00 a.m.–7:00 p.m.<br>📱 809-555-0122</p>
+<a class="btn" href="https://wa.me/18095550122?text=Hola%20TecnoFix%2C%20quiero%20reparar%20mi%20celular" target="_blank" rel="noopener">Escribir por WhatsApp</a></div></section>
+
+<footer><p><b>TecnoFix RD</b> · Santo Domingo, República Dominicana · <a href="https://wa.me/18095550122" target="_blank" rel="noopener">809-555-0122</a></p>
+<p class="muestra">Página de muestra — negocio ficticio</p></footer>
+<a class="wa" href="https://wa.me/18095550122?text=Hola%20TecnoFix" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+<script>
+const modelos={"Apple iPhone":["iPhone 11","iPhone 12 / 12 Pro","iPhone 13 / 13 Pro","iPhone 14 / 14 Pro","iPhone 15 / 15 Pro","iPhone 16"],
+"Samsung":["Galaxy A14 / A15","Galaxy A34 / A54","Galaxy S21 / S22","Galaxy S23 / S24","Galaxy Z Flip"],
+"Xiaomi":["Redmi Note 12","Redmi Note 13","Poco X5 / X6","Xiaomi 13 / 14"],
+"Motorola":["Moto G14 / G24","Moto G54 / G84","Moto Edge 40"],
+"Otra marca":["Modelo económico","Modelo gama media","Modelo gama alta"]};
+const base={pantalla:[2800,9500],bateria:[1600,4200],carga:[1200,3500],camara:[1900,6800],agua:[1500,6000],software:[800,2500]};
+const fallaTxt={pantalla:"Pantalla rota",bateria:"Batería",carga:"Puerto de carga",camara:"Cámara",agua:"Daño por agua",software:"Software"};
+const marca=document.getElementById('marca'),modelo=document.getElementById('modelo'),falla=document.getElementById('falla'),
+rango=document.getElementById('rango'),detalle=document.getElementById('detalle'),enviar=document.getElementById('enviar');
+const fmt=n=>'RD$'+n.toLocaleString('es-DO');
+marca.onchange=()=>{modelo.innerHTML='<option value="">Selecciona…</option>';(modelos[marca.value]||[]).forEach(m=>{const o=document.createElement('option');o.textContent=m;modelo.appendChild(o)});modelo.disabled=!marca.value;calcular()};
+function factor(){const m=modelo.value;if(/16|15 Pro|14 Pro|S24|Z Flip|gama alta/.test(m))return 1.35;if(/13|14|S23|Edge|Xiaomi 1/.test(m))return 1.15;if(/económico|A14|G14|Note 12/.test(m))return .8;return 1}
+function calcular(){const ok=marca.value&&modelo.value&&falla.value;enviar.disabled=!ok;enviar.style.opacity=ok?1:.5;
+if(!ok){rango.textContent='RD$ —';detalle.textContent='Completa los tres pasos para ver tu estimado.';return}
+const f=factor(),[a,b]=base[falla.value];const lo=Math.round(a*f/100)*100,hi=Math.round(b*f/100)*100;
+rango.textContent=fmt(lo)+' – '+fmt(hi);
+detalle.textContent=`${marca.value} ${modelo.value} · ${fallaTxt[falla.value]}. Incluye mano de obra y garantía de 90 días. Precio final tras diagnóstico gratis.`}
+modelo.onchange=calcular;falla.onchange=calcular;
+enviar.onclick=()=>{const msg=`Hola TecnoFix RD 🔧 Quiero reparar mi ${marca.value} ${modelo.value}.\nFalla: ${fallaTxt[falla.value]}\nEstimado en la página: ${rango.textContent}\n¿Me confirman disponibilidad?`;
+window.open('https://wa.me/18095550122?text='+encodeURIComponent(msg),'_blank')};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
