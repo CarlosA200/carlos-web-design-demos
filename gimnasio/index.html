@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FORJA — Gimnasio en Santo Domingo | Fuerza, Cross, Boxeo</title>
+<meta name="description" content="FORJA: gimnasio de fuerza, entrenamiento funcional y boxeo en Santo Domingo. Clases todos los días, coaches certificados y membresía desde RD$1,800/mes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--negro:#0a0a0a;--carbon:#141414;--lima:#c8f31d;--blanco:#f4f4f0;--gris:#9a9a92;--borde:3px solid var(--blanco)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--negro);color:var(--blanco);font-family:Inter,system-ui,sans-serif;overflow-x:hidden;line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.anton{font-family:Anton,"Archivo Black",sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.95;font-weight:400}
+.wrap{max-width:1280px;margin:0 auto;padding:0 20px}
+::selection{background:var(--lima);color:#000}
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(10,10,10,.92);border-bottom:3px solid var(--lima);backdrop-filter:blur(6px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 20px;max-width:1280px;margin:0 auto}
+.logo{font-family:"Archivo Black",sans-serif;font-size:1.7rem;letter-spacing:.04em}
+.logo span{color:var(--lima)}
+.nav nav{display:none;gap:26px;font-weight:800;font-size:.8rem;text-transform:uppercase;letter-spacing:.12em}
+.nav nav a:hover{color:var(--lima)}
+.btn{display:inline-block;background:var(--lima);color:#000;font-weight:800;text-transform:uppercase;letter-spacing:.08em;padding:14px 26px;border:3px solid var(--lima);font-size:.9rem;transition:.15s;cursor:pointer;text-align:center}
+.btn:hover{background:#000;color:var(--lima);transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--lima)}
+.btn.ghost{background:transparent;color:var(--blanco);border-color:var(--blanco)}
+.btn.ghost:hover{border-color:var(--lima);color:var(--lima);box-shadow:5px 5px 0 var(--lima)}
+.btn.sm{padding:9px 16px;font-size:.78rem}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:130px 0 0;overflow:hidden}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(55%) contrast(1.15) brightness(.62)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.55),transparent 40%,rgba(10,10,10,.94) 88%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:44px}
+.kicker{display:inline-block;background:var(--lima);color:#000;font-weight:800;text-transform:uppercase;letter-spacing:.18em;font-size:.72rem;padding:6px 12px;margin-bottom:18px}
+.hero h1{font-size:clamp(3.4rem,13.5vw,11rem)}
+.hero h1 .out{color:transparent;-webkit-text-stroke:3px var(--blanco)}
+.hero h1 .lime{color:var(--lima)}
+.hero p{max-width:560px;font-size:1.08rem;color:#e8e8e2;margin:20px 0 28px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);border:var(--borde);margin-top:44px;background:rgba(10,10,10,.75)}
+.stats div{padding:18px;border-right:1px solid #333}
+.stats div:last-child{border-right:0}
+.stats b{font-family:Anton,sans-serif;font-size:clamp(1.9rem,5vw,3.2rem);color:var(--lima);display:block;line-height:1}
+.stats small{text-transform:uppercase;letter-spacing:.14em;font-size:.68rem;color:var(--gris);font-weight:800}
+/* marquee */
+.marquee{background:var(--lima);color:#000;overflow:hidden;border-block:3px solid #000;padding:10px 0;white-space:nowrap}
+.marquee .track{display:inline-block;animation:mq 22s linear infinite;font-family:Anton,sans-serif;font-size:1.5rem;text-transform:uppercase}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* sections */
+section{padding:84px 0}
+.sec-head{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin-bottom:14px}
+.sec-head .num{font-family:Anton,sans-serif;font-size:1.1rem;color:#000;background:var(--lima);padding:3px 10px}
+h2{font-size:clamp(2.4rem,7vw,4.6rem)}
+h2 .lime{color:var(--lima)}
+.lead{color:var(--gris);max-width:640px;margin-bottom:40px;font-size:1.02rem}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+/* disciplinas */
+.disc{display:grid;gap:0;border:var(--borde)}
+.disc article{position:relative;overflow:hidden;border-bottom:var(--borde);min-height:300px;display:flex;align-items:flex-end}
+.disc article:last-child{border-bottom:0}
+.disc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(70%) contrast(1.1) brightness(.7);transition:.4s}
+.disc article:hover img{filter:grayscale(0) brightness(.85);transform:scale(1.04)}
+.disc .info{position:relative;z-index:2;padding:24px;background:linear-gradient(transparent,rgba(0,0,0,.88));width:100%}
+.disc h3{font-size:2.2rem}
+.disc h3 span{color:var(--lima)}
+.disc p{color:#ddd;max-width:480px;font-size:.95rem}
+.tag{display:inline-block;border:2px solid var(--lima);color:var(--lima);font-size:.68rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;padding:3px 9px;margin-bottom:10px;background:rgba(0,0,0,.6)}
+/* horario */
+.tabs{display:flex;flex-wrap:wrap;gap:0;border:var(--borde);width:fit-content;max-width:100%;margin-bottom:0}
+.tabs button{background:#000;color:var(--blanco);border:0;border-right:2px solid #333;font-family:Anton,sans-serif;font-size:1.05rem;text-transform:uppercase;padding:13px 20px;cursor:pointer;letter-spacing:.05em}
+.tabs button:last-child{border-right:0}
+.tabs button[aria-selected="true"]{background:var(--lima);color:#000}
+.tabs button:hover:not([aria-selected="true"]){color:var(--lima)}
+.schedule{border:var(--borde);border-top:0}
+.row{display:grid;grid-template-columns:86px 1fr;gap:6px 16px;padding:18px 20px;border-bottom:1px solid #2c2c2c;align-items:center}
+.row:last-child{border-bottom:0}
+.row:hover{background:var(--carbon)}
+.row .hora{font-family:Anton,sans-serif;font-size:1.35rem;color:var(--lima)}
+.row .clase{font-weight:800;text-transform:uppercase;letter-spacing:.04em;font-size:1.02rem}
+.row .meta{grid-column:2;color:var(--gris);font-size:.88rem;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.dots{display:inline-flex;gap:3px;vertical-align:middle}
+.dots i{width:16px;height:7px;background:#333;display:block;transform:skewX(-18deg)}
+.dots i.on{background:var(--lima)}
+.cupos{color:var(--lima);font-weight:800;font-size:.78rem;text-transform:uppercase;letter-spacing:.1em}
+.cupos.pocos{color:#ffb02e}
+/* calculadora */
+.calc-sec{background:var(--lima);color:#000}
+.calc-sec h2 .lime{color:#000;-webkit-text-stroke:2px #000;color:transparent}
+.calc-sec .lead{color:#2c3405}
+.calc-sec .sec-head .num{background:#000;color:var(--lima)}
+.calc{display:grid;gap:26px}
+.plans{display:grid;gap:14px}
+.plan{background:#000;color:var(--blanco);border:3px solid #000;padding:20px;text-align:left;cursor:pointer;font-family:inherit;width:100%;transition:.15s}
+.plan:hover{transform:translate(-3px,-3px);box-shadow:7px 7px 0 #000}
+.plan[aria-pressed="true"]{background:var(--blanco);color:#000;box-shadow:7px 7px 0 #000}
+.plan .pname{font-family:Anton,sans-serif;font-size:1.6rem;text-transform:uppercase;display:flex;justify-content:space-between;gap:10px}
+.plan .pname em{font-style:normal;font-size:.7rem;background:var(--lima);color:#000;padding:3px 8px;letter-spacing:.12em;align-self:center;font-family:Inter,sans-serif;font-weight:800}
+.plan p{color:inherit;opacity:.75;font-size:.9rem;margin-top:4px}
+.slider-box{background:#000;color:var(--blanco);border:3px solid #000;padding:24px}
+.slider-box label{font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:.8rem;display:flex;justify-content:space-between;margin-bottom:14px}
+.slider-box label output{color:var(--lima);font-family:Anton,sans-serif;font-size:1.5rem;letter-spacing:0}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:12px;background:#2c2c2c;outline:none;border:2px solid var(--blanco)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;background:var(--lima);border:3px solid #000;cursor:pointer;box-shadow:3px 3px 0 var(--lima)}
+input[type=range]::-moz-range-thumb{width:30px;height:30px;background:var(--lima);border:3px solid #000;cursor:pointer;border-radius:0}
+.ticks{display:flex;justify-content:space-between;color:var(--gris);font-size:.72rem;font-weight:800;margin-top:8px}
+.resumen{background:var(--blanco);border:3px solid #000;padding:26px;box-shadow:9px 9px 0 #000}
+.resumen h3{font-size:1.5rem;margin-bottom:16px}
+.line{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:2px dashed #bbb;font-size:.98rem}
+.line b{white-space:nowrap}
+.line.total{border-bottom:0;border-top:3px solid #000;margin-top:6px;padding-top:16px;align-items:baseline}
+.line.total .big{font-family:Anton,sans-serif;font-size:2.5rem;line-height:1}
+.ahorro{background:#000;color:var(--lima);font-weight:800;padding:10px 14px;margin:14px 0;text-transform:uppercase;letter-spacing:.05em;font-size:.88rem}
+.resumen .btn{width:100%;background:#000;color:var(--lima);border-color:#000;margin-top:8px}
+.resumen .btn:hover{background:var(--lima);color:#000;box-shadow:5px 5px 0 #000}
+.nota{font-size:.8rem;opacity:.7;margin-top:12px}
+/* coaches */
+.coaches{display:grid;gap:18px}
+.coach{border:var(--borde);background:var(--carbon)}
+.coach .ph{height:280px;overflow:hidden;position:relative}
+.coach .ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(80%) contrast(1.1)}
+.coach .ph .ini{position:absolute;inset:0;display:grid;place-items:center;font-family:Anton,sans-serif;font-size:6rem;color:transparent;-webkit-text-stroke:3px var(--lima);background:repeating-linear-gradient(-45deg,#161616 0 14px,#101010 14px 28px)}
+.coach .body{padding:20px}
+.coach h3{font-size:1.7rem}
+.coach .rol{color:var(--lima);font-weight:800;text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;margin:4px 0 10px}
+.coach p{color:var(--gris);font-size:.93rem}
+/* ubicación */
+.ubi{display:grid;gap:18px}
+.ubi .box{border:var(--borde);padding:26px;background:var(--carbon)}
+.ubi h3{font-size:1.6rem;margin-bottom:14px}
+.ubi h3 span{color:var(--lima)}
+.horario-line{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #2c2c2c}
+.horario-line:last-child{border-bottom:0}
+.abierto{display:inline-block;background:var(--lima);color:#000;font-weight:800;font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;padding:4px 10px;margin-bottom:14px}
+.abierto.cerrado{background:#ff4d2e;color:#fff}
+footer{border-top:3px solid var(--lima);padding:52px 0 110px}
+.foot{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap;align-items:flex-start}
+footer .big{font-family:"Archivo Black",sans-serif;font-size:clamp(2.6rem,9vw,5.5rem);line-height:.95}
+footer .big span{color:var(--lima)}
+footer p,footer a{color:var(--gris)}
+footer a:hover{color:var(--lima)}
+.muestra{margin-top:34px;padding-top:18px;border-top:1px solid #2c2c2c;font-size:.8rem;color:#666;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.wa-float{position:fixed;right:16px;bottom:16px;z-index:60;background:var(--lima);color:#000;border:3px solid #000;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:14px 20px;box-shadow:6px 6px 0 #000;font-size:.85rem}
+.wa-float:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 #000}
+@media(min-width:760px){
+ .nav nav{display:flex}
+ .stats{grid-template-columns:repeat(4,1fr)}
+ .disc{grid-template-columns:repeat(3,1fr)}
+ .disc article{border-bottom:0;border-right:var(--borde);min-height:460px}
+ .disc article:last-child{border-right:0}
+ .row{grid-template-columns:120px 1fr auto}
+ .row .meta{grid-column:auto}
+ .plans{grid-template-columns:repeat(3,1fr)}
+ .coaches{grid-template-columns:repeat(3,1fr)}
+ .ubi{grid-template-columns:1.2fr 1fr}
+}
+@media(min-width:1000px){.calc{grid-template-columns:1.25fr 1fr;align-items:start}}
+@media(prefers-reduced-motion:reduce){.marquee .track{animation:none}.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="logo" href="#">FORJA<span>.</span></a>
+    <nav aria-label="Principal">
+      <a href="#disciplinas">Disciplinas</a><a href="#horario">Horario</a><a href="#precios">Precios</a><a href="#coaches">Coaches</a><a href="#ubicacion">Ubicación</a>
+    </nav>
+    <a class="btn sm" href="https://wa.me/18095550163?text=Hola%20FORJA%2C%20quiero%20mi%20clase%20de%20prueba%20gratis" target="_blank" rel="noopener">Clase gratis</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" style="padding-top:130px">
+  <img class="bg" src="assets/hero.jpg" alt="Atleta levantando una barra pesada en un gimnasio oscuro">
+  <div class="wrap">
+    <span class="kicker">Santo Domingo · Desde 2018</span>
+    <h1>No se nace<br><span class="out">fuerte.</span><br>Se <span class="lime">forja.</span></h1>
+    <p>Fuerza, entrenamiento funcional y boxeo con coaches que te corrigen en cada repetición. Sin máquinas de adorno, sin filas eternas: hierro, técnica y comunidad.</p>
+    <div class="ctas">
+      <a class="btn" href="#precios">Ver membresías</a>
+      <a class="btn ghost" href="#horario">Horario de clases</a>
+    </div>
+    <div class="stats">
+      <div><b>1,400+</b><small>Miembros activos</small></div>
+      <div><b>38</b><small>Clases por semana</small></div>
+      <div><b>6</b><small>Coaches certificados</small></div>
+      <div><b>5:00 a.m.</b><small>Abrimos todos los días</small></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><span class="track">Fuerza ✦ Cross ✦ Boxeo ✦ Movilidad ✦ Sin excusas ✦ Fuerza ✦ Cross ✦ Boxeo ✦ Movilidad ✦ Sin excusas ✦ Fuerza ✦ Cross ✦ Boxeo ✦ Movilidad ✦ Sin excusas ✦ Fuerza ✦ Cross ✦ Boxeo ✦ Movilidad ✦ Sin excusas ✦&nbsp;</span></div>
+
+<section id="disciplinas">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="num">01</span><h2>Elige tu <span class="lime">disciplina</span></h2></div>
+    <p class="lead reveal">Tres formas de entrenar, un mismo objetivo: que salgas más fuerte de lo que entraste. Todas las clases duran 60 minutos e incluyen calentamiento y movilidad.</p>
+    <div class="disc reveal">
+      <article>
+        <img src="assets/fuerza.jpg" alt="Levantador preparándose frente a una barra cargada" loading="lazy">
+        <div class="info"><span class="tag">Sentadilla · Banca · Peso muerto</span><h3>Fuerza <span>01</span></h3><p>Programación progresiva de powerlifting y halterofilia. Plataformas, racks y barras calibradas para que tus números suban de verdad.</p></div>
+      </article>
+      <article>
+        <img src="assets/cross.jpg" alt="Atleta entrenando con cuerdas en un gimnasio" loading="lazy">
+        <div class="info"><span class="tag">WOD · Cuerdas · Kettlebells</span><h3>Cross <span>02</span></h3><p>Entrenamiento funcional de alta intensidad, escalado a tu nivel. Quema, suda y compite contra tu versión de ayer.</p></div>
+      </article>
+      <article>
+        <img src="assets/boxeo.jpg" alt="Boxeador con guantes en posición de guardia" loading="lazy">
+        <div class="info"><span class="tag">Saco · Manoplas · Footwork</span><h3>Boxeo <span>03</span></h3><p>Técnica de golpeo, defensa y acondicionamiento. Guantes de préstamo incluidos en tu primera semana.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="horario" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="num">02</span><h2>Horario de <span class="lime">clases</span></h2></div>
+    <p class="lead reveal">Toca un día para ver las clases, el coach y la intensidad. Reserva tu cupo por WhatsApp: máximo 16 personas por clase.</p>
+    <div class="tabs reveal" role="tablist" aria-label="Día de la semana" id="tabs"></div>
+    <div class="schedule reveal" id="schedule" aria-live="polite"></div>
+  </div>
+</section>
+
+<section id="precios" class="calc-sec">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="num">03</span><h2>Calcula tu <span class="lime">membresía</span></h2></div>
+    <p class="lead reveal">Sin letra pequeña: elige un plan o mueve el slider de meses y mira el total exacto, con matrícula y ahorro incluidos.</p>
+    <div class="calc">
+      <div class="reveal">
+        <div class="plans" id="plans">
+          <button class="plan" type="button" data-meses="1" aria-pressed="false"><span class="pname">Mensual</span><p>Para probar sin compromiso. Todas las clases incluidas.</p></button>
+          <button class="plan" type="button" data-meses="3" aria-pressed="false"><span class="pname">Trimestral <em>-10%</em></span><p>El favorito para crear el hábito. Matrícula a mitad de precio.</p></button>
+          <button class="plan" type="button" data-meses="12" aria-pressed="true"><span class="pname">Anual <em>-25%</em></span><p>El mejor precio por mes y matrícula gratis.</p></button>
+        </div>
+        <div class="slider-box" style="margin-top:14px">
+          <label for="meses">O elige los meses <output id="mesesOut">12 meses</output></label>
+          <input type="range" id="meses" min="1" max="12" step="1" value="12" aria-describedby="descuentoTxt">
+          <div class="ticks"><span>1 mes</span><span>3 · -10%</span><span>6 · -15%</span><span>9 · -20%</span><span>12 · -25%</span></div>
+          <p id="descuentoTxt" style="margin-top:14px;color:#c9c9c0;font-size:.92rem"></p>
+        </div>
+      </div>
+      <div class="resumen reveal" aria-live="polite">
+        <h3>Tu plan: <span id="planNombre">Anual</span></h3>
+        <div class="line"><span>Precio regular (<span id="rMeses">12</span> × RD$1,800)</span><b id="rRegular">RD$21,600</b></div>
+        <div class="line"><span>Descuento (<span id="rPct">25%</span>)</span><b id="rDescuento">−RD$5,400</b></div>
+        <div class="line"><span>Matrícula única</span><b id="rMatricula">Gratis</b></div>
+        <div class="line"><span>Te queda por mes</span><b id="rPorMes">RD$1,350</b></div>
+        <div class="ahorro" id="rAhorro">Ahorras RD$5,900 en total</div>
+        <div class="line total"><span>Total a pagar hoy</span><span class="big" id="rTotal">RD$16,200</span></div>
+        <a class="btn" id="waPlan" href="#" target="_blank" rel="noopener">Quiero este plan por WhatsApp</a>
+        <p class="nota">Incluye todas las clases, casillero y evaluación inicial. Pago por transferencia o tarjeta en recepción. Puedes congelar hasta 15 días al año.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="coaches">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="num">04</span><h2>Coaches que <span class="lime">empujan</span></h2></div>
+    <p class="lead reveal">Nada de entrenadores mirando el celular: en FORJA el coach programa, corrige y lleva tu progreso semana a semana.</p>
+    <div class="coaches">
+      <article class="coach reveal">
+        <div class="ph"><img src="assets/coach.jpg" alt="Atleta subiendo la cuerda en el gimnasio" loading="lazy"></div>
+        <div class="body"><h3>Raúl «El Martillo» Peña</h3><p class="rol">Head Coach · Fuerza</p><p>12 años entrenando levantadores. Campeón nacional de powerlifting 2019 y obsesionado con la técnica antes que con el ego.</p></div>
+      </article>
+      <article class="coach reveal">
+        <div class="ph"><div class="ini" aria-hidden="true">DM</div></div>
+        <div class="body"><h3>Daniela Méndez</h3><p class="rol">Cross · Movilidad</p><p>Certificada en entrenamiento funcional y movilidad. Sus WODs de las 6:00 a.m. son famosos en todo el sector.</p></div>
+      </article>
+      <article class="coach reveal">
+        <div class="ph"><div class="ini" aria-hidden="true">JO</div></div>
+        <div class="body"><h3>José «Toro» Ortiz</h3><p class="rol">Boxeo · Acondicionamiento</p><p>Exboxeador amateur con 40 peleas. Te enseña a golpear, moverte y respirar como un peleador, sin recibir golpes.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="ubicacion" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="num">05</span><h2>Ven a <span class="lime">forjarte</span></h2></div>
+    <p class="lead reveal">Estamos en el corazón de Santo Domingo, con parqueo propio y duchas. Tu primera clase es gratis.</p>
+    <div class="ubi">
+      <div class="box reveal">
+        <span class="abierto" id="estado">Abierto ahora</span>
+        <h3>Av. Winston Churchill <span>#452</span></h3>
+        <p style="color:var(--gris)">Ensanche Piantini, Santo Domingo, República Dominicana.<br>A 3 minutos de la estación del Metro Franklin D. Roosevelt.</p>
+        <p style="margin-top:18px"><a class="btn" href="https://wa.me/18095550163?text=Hola%20FORJA%2C%20quiero%20reservar%20mi%20clase%20gratis" target="_blank" rel="noopener">Reservar clase gratis</a></p>
+        <p style="margin-top:16px;color:var(--gris)">WhatsApp: <a href="tel:+18095550163" style="color:var(--lima);font-weight:800">809-555-0163</a> · @forja.gym</p>
+      </div>
+      <div class="box reveal">
+        <h3>Horario <span>general</span></h3>
+        <div class="horario-line"><span>Lunes a viernes</span><b>5:00 a.m. – 10:00 p.m.</b></div>
+        <div class="horario-line"><span>Sábado</span><b>7:00 a.m. – 6:00 p.m.</b></div>
+        <div class="horario-line"><span>Domingo</span><b>8:00 a.m. – 2:00 p.m.</b></div>
+        <div class="horario-line"><span>Feriados</span><b>8:00 a.m. – 2:00 p.m.</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><div class="big">FORJA<span>.</span></div><p style="margin-top:10px">No se nace fuerte. Se forja.</p></div>
+      <div>
+        <p><a href="#disciplinas">Disciplinas</a> · <a href="#horario">Horario</a> · <a href="#precios">Precios</a> · <a href="#coaches">Coaches</a></p>
+        <p style="margin-top:10px">Av. Winston Churchill #452, Piantini<br>809-555-0163 · hola@forja.example</p>
+      </div>
+    </div>
+    <div class="muestra"><span>© 2026 FORJA. Todos los derechos reservados.</span><span>Página de muestra — negocio ficticio</span></div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/18095550163?text=Hola%20FORJA%2C%20quiero%20informaci%C3%B3n%20de%20la%20membres%C3%ADa" target="_blank" rel="noopener">WhatsApp →</a>
+
+<script>
+(function(){
+"use strict";
+var WA="18095550163";
+/* ---------- Horario por día ---------- */
+var CLASES={
+ "Lun":[["5:30 a.m.","Fuerza: sentadilla","Raúl Peña",3,4],["6:30 a.m.","Cross WOD","Daniela Méndez",5,2],["12:15 p.m.","Boxeo técnico","José Ortiz",3,9],["5:30 p.m.","Fuerza: banca","Raúl Peña",3,6],["6:30 p.m.","Cross WOD","Daniela Méndez",5,1],["7:30 p.m.","Boxeo acondicionamiento","José Ortiz",4,7]],
+ "Mar":[["5:30 a.m.","Cross WOD","Daniela Méndez",5,5],["6:30 a.m.","Fuerza: peso muerto","Raúl Peña",4,3],["12:15 p.m.","Movilidad y core","Daniela Méndez",2,11],["5:30 p.m.","Boxeo técnico","José Ortiz",3,8],["6:30 p.m.","Fuerza: press militar","Raúl Peña",3,6],["7:30 p.m.","Cross WOD","Daniela Méndez",5,4]],
+ "Mié":[["5:30 a.m.","Fuerza: sentadilla","Raúl Peña",3,7],["6:30 a.m.","Cross WOD","Daniela Méndez",5,2],["12:15 p.m.","Boxeo técnico","José Ortiz",3,10],["5:30 p.m.","Fuerza: banca","Raúl Peña",3,5],["6:30 p.m.","Cross WOD","Daniela Méndez",5,3],["7:30 p.m.","Movilidad y core","Daniela Méndez",2,12]],
+ "Jue":[["5:30 a.m.","Cross WOD","Daniela Méndez",5,6],["6:30 a.m.","Fuerza: peso muerto","Raúl Peña",4,4],["12:15 p.m.","Cross exprés 45 min","Daniela Méndez",4,9],["5:30 p.m.","Boxeo acondicionamiento","José Ortiz",4,5],["6:30 p.m.","Fuerza: dominadas y remo","Raúl Peña",3,8],["7:30 p.m.","Boxeo técnico","José Ortiz",3,6]],
+ "Vie":[["5:30 a.m.","Fuerza: total body","Raúl Peña",4,3],["6:30 a.m.","Cross WOD","Daniela Méndez",5,1],["12:15 p.m.","Boxeo técnico","José Ortiz",3,11],["5:30 p.m.","Cross en parejas","Daniela Méndez",4,7],["6:30 p.m.","Fuerza: banca","Raúl Peña",3,9],["7:30 p.m.","Boxeo acondicionamiento","José Ortiz",4,10]],
+ "Sáb":[["8:00 a.m.","Cross en equipo","Daniela Méndez",4,8],["9:30 a.m.","Fuerza: técnica olímpica","Raúl Peña",3,6],["11:00 a.m.","Boxeo abierto","José Ortiz",3,13],["12:30 p.m.","Movilidad y estiramiento","Daniela Méndez",1,14]]
+};
+var DIAS=["Lun","Mar","Mié","Jue","Vie","Sáb"];
+var NOMBRES={Lun:"lunes",Mar:"martes","Mié":"miércoles",Jue:"jueves",Vie:"viernes","Sáb":"sábado"};
+var tabsEl=document.getElementById("tabs"), schedEl=document.getElementById("schedule");
+function dots(n){var s='<span class="dots" aria-label="Intensidad '+n+' de 5">';for(var i=1;i<=5;i++)s+='<i class="'+(i<=n?"on":"")+'"></i>';return s+"</span>";}
+function renderDia(dia){
+  var html="";
+  CLASES[dia].forEach(function(c){
+    var pocos=c[4]<=3;
+    html+='<div class="row"><span class="hora">'+c[0]+'</span><span class="clase">'+c[1]+'</span>'+
+      '<span class="meta"><span>Coach: '+c[2]+'</span>'+dots(c[3])+
+      '<span class="cupos'+(pocos?" pocos":"")+'">'+(c[4]===1?"¡Queda 1 cupo!":pocos?"¡Quedan "+c[4]+" cupos!":c[4]+" cupos")+'</span>'+
+      '<a style="color:var(--lima);font-weight:800;text-transform:uppercase;font-size:.78rem;letter-spacing:.08em" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent("Hola FORJA, quiero reservar la clase de "+c[1]+" del "+NOMBRES[dia]+" a las "+c[0])+'">Reservar →</a></span></div>';
+  });
+  schedEl.innerHTML=html;
+  Array.prototype.forEach.call(tabsEl.children,function(b){b.setAttribute("aria-selected",b.dataset.dia===dia?"true":"false");});
+}
+DIAS.forEach(function(d){
+  var b=document.createElement("button");b.type="button";b.textContent=d;b.dataset.dia=d;b.setAttribute("role","tab");
+  b.addEventListener("click",function(){renderDia(d);});tabsEl.appendChild(b);
+});
+var hoyIdx=(new Date().getDay()+6)%7; /* Lun=0 … Dom=6 */
+renderDia(DIAS[Math.min(hoyIdx,5)]);
+
+/* ---------- Calculadora de membresía ---------- */
+var PRECIO=1800,MATRICULA=500;
+var slider=document.getElementById("meses");
+function pct(m){return m>=12?25:m>=9?20:m>=6?15:m>=3?10:0;}
+function nombrePlan(m){return m===1?"Mensual":m===3?"Trimestral":m===12?"Anual":m+" meses";}
+function fmt(n){return "RD$"+Math.round(n).toLocaleString("es-DO");}
+function calc(){
+  var m=parseInt(slider.value,10),p=pct(m);
+  var regular=PRECIO*m, desc=regular*p/100;
+  var mat=m>=12?0:m>=3?MATRICULA/2:MATRICULA;
+  var total=regular-desc+mat, ahorro=desc+(MATRICULA-mat);
+  document.getElementById("mesesOut").textContent=m+(m===1?" mes":" meses");
+  document.getElementById("planNombre").textContent=nombrePlan(m);
+  document.getElementById("rMeses").textContent=m;
+  document.getElementById("rRegular").textContent=fmt(regular);
+  document.getElementById("rPct").textContent=p+"%";
+  document.getElementById("rDescuento").textContent="−"+fmt(desc);
+  document.getElementById("rMatricula").textContent=mat===0?"Gratis":fmt(mat);
+  document.getElementById("rPorMes").textContent=fmt((regular-desc)/m);
+  document.getElementById("rTotal").textContent=fmt(total);
+  document.getElementById("rAhorro").textContent=ahorro>0?"Ahorras "+fmt(ahorro)+" en total":"Suma 3 meses y ahorra 10%";
+  document.getElementById("descuentoTxt").textContent=p>0?
+    "Con "+m+" meses tienes "+p+"% de descuento"+(mat===0?" y matrícula gratis.":mat<MATRICULA?" y matrícula a mitad de precio.":"."):
+    "Desde 3 meses el descuento sube: 10% · 6 meses 15% · 9 meses 20% · 12 meses 25%.";
+  var msg="Hola FORJA, quiero el plan "+nombrePlan(m)+" ("+m+(m===1?" mes":" meses")+") por "+fmt(total)+" total. ¿Cómo pago?";
+  document.getElementById("waPlan").href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);
+  Array.prototype.forEach.call(document.querySelectorAll(".plan"),function(b){
+    b.setAttribute("aria-pressed",parseInt(b.dataset.meses,10)===m?"true":"false");
+  });
+}
+slider.addEventListener("input",calc);
+Array.prototype.forEach.call(document.querySelectorAll(".plan"),function(b){
+  b.addEventListener("click",function(){slider.value=b.dataset.meses;calc();});
+});
+calc();
+
+/* ---------- Estado abierto/cerrado ---------- */
+(function(){
+  var now=new Date(),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+  var rango=d===0?[8,14]:d===6?[7,18]:[5,22];
+  var abierto=h>=rango[0]&&h<rango[1];
+  var el=document.getElementById("estado");
+  el.textContent=abierto?"Abierto ahora · cierra "+(rango[1]>12?(rango[1]-12)+":00 p.m.":rango[1]+":00"):"Cerrado ahora · abrimos "+(rango[0]+":00 a.m.");
+  if(!abierto)el.classList.add("cerrado");
+})();
+
+/* ---------- Reveal al scroll ---------- */
+if("IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.12});
+  document.querySelectorAll(".reveal").forEach(function(el){io.observe(el);});
+}else{document.querySelectorAll(".reveal").forEach(function(el){el.classList.add("in");});}
+})();
+</script>
+</body>
+</html>
