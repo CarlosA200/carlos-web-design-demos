@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Carlos Web Design — Páginas web para negocios | Demos en vivo</title>
-<meta name="description" content="Páginas web modernas para negocios: menú o catálogo, pedidos y reservas por WhatsApp, diseño pensado primero para el celular. Prueba 9 demos en vivo. Paquetes desde US$80.">
+<meta name="description" content="Páginas web modernas para negocios: menú o catálogo, pedidos y reservas por WhatsApp, diseño pensado primero para el celular. Prueba 40 demos en vivo. Paquetes desde US$80.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -60,6 +60,16 @@ section{padding:74px 0 10px}
 .sec-cab .kicker{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:var(--coral)}
 .sec-cab h2{font-size:clamp(1.9rem,5.6vw,2.9rem);margin:10px 0 12px}
 .sec-cab p{color:var(--gris);font-size:1.05rem}
+.buscador{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:16px}
+.buscador-caja{position:relative;flex:1 1 280px;max-width:480px}
+.buscador-caja svg{position:absolute;left:17px;top:50%;transform:translateY(-50%);width:19px;height:19px;color:var(--gris);pointer-events:none}
+.buscador input{width:100%;font-family:'Inter';font-size:1rem;font-weight:600;color:var(--tinta);background:var(--blanco);border:1.5px solid var(--linea);border-radius:999px;padding:13px 20px 13px 46px;outline:none;transition:.2s}
+.buscador input::placeholder{color:var(--gris);font-weight:500}
+.buscador input:focus{border-color:var(--bosque);box-shadow:0 0 0 4px rgba(200,162,74,.25)}
+.contador{font-weight:700;color:var(--bosque);font-size:.95rem}
+.contador b{color:var(--coral)}
+.sin-resultados{display:none;background:var(--blanco);border:1.5px dashed var(--linea);border-radius:var(--radio);padding:38px 26px;text-align:center;color:var(--gris);font-weight:600}
+.sin-resultados.visible{display:block}
 .filtros{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
 .filtro{background:var(--blanco);border:1.5px solid var(--linea);border-radius:999px;padding:9px 19px;font-weight:700;font-size:.92rem;cursor:pointer;transition:.2s;font-family:'Inter'}
 .filtro:hover{border-color:var(--bosque)}
@@ -158,7 +168,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-bet
 <h1>Tu negocio, vendiendo desde el <span class="sub">celular</span> de tus clientes.</h1>
 <p class="lead">Hago <strong>páginas web para todo tipo de negocio</strong>: menú o catálogo con fotos y precios, y los <strong>pedidos y reservas llegando listos por WhatsApp</strong>. Diseño moderno, pensado primero para el celular y completo también en computadora.</p>
 <div class="hero-cta">
-<a class="btn" href="#demos">Ver las 9 demos ↓</a>
+<a class="btn" href="#demos">Ver las 40 demos ↓</a>
 <a class="btn ghost" href="https://www.fiverr.com/carlos_lax" target="_blank" rel="noopener">Contratar en Fiverr</a>
 </div>
 <div class="hero-datos"><span><b>US$80</b> paquetes desde</span><span><b>3–7 días</b> de entrega</span><span><b>Español</b> atención en tu idioma</span></div>
@@ -176,15 +186,20 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-bet
 <div class="sec-cab revelar">
 <span class="kicker">Portafolio · Demos en vivo</span>
 <h2>No te lo cuento. Entra y pruébalas.</h2>
-<p>Cada tarjeta es una página real funcionando, con su propio diseño según el negocio. Ábrela en tu celular, toca los botones y mira cómo el pedido o la reserva se arma solo. Son negocios de muestra: el tuyo llevaría tu nombre, tus fotos y tus precios.</p>
+<p>Cada tarjeta es una página real funcionando, con su propio diseño según el negocio. Ábrela en tu celular, toca los botones y mira cómo el pedido o la reserva se arma solo. Son 40 negocios de muestra: el tuyo llevaría tu nombre, tus fotos y tus precios.</p>
+</div>
+<div class="buscador">
+<div class="buscador-caja"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg><input id="buscador" type="search" placeholder="Busca: pizza, hotel, farmacia…" aria-label="Buscar demo por nicho o nombre" autocomplete="off"></div>
+<span class="contador" id="contador" aria-live="polite"><b>40</b> demos</span>
 </div>
 <div class="filtros" role="group" aria-label="Filtrar demos">
-<button class="filtro activo" data-f="todos">Todas (9)</button>
+<button class="filtro activo" data-f="todos">Todas (40)</button>
 <button class="filtro" data-f="reservas">Reservas y citas</button>
 <button class="filtro" data-f="pedidos">Pedidos por WhatsApp</button>
 <button class="filtro" data-f="catalogos">Catálogos y calculadoras</button>
 </div>
 <div class="demos" id="rejilla"></div>
+<p class="sin-resultados" id="sin-resultados">Ninguna demo coincide con esa búsqueda. Prueba con otro nicho, por ejemplo «hotel», «pizza» o «barbería».</p>
 </div></section>
 
 <section id="servicios"><div class="wrap">
@@ -312,11 +327,104 @@ const DEMOS=[
   tags:['Estimador de precio','Cita por WhatsApp','Sin sorpresas'],url:'taller/'},
  {slug:'boutique',nombre:'VÉRTICE',nicho:'Boutique de moda',cat:'pedidos catalogos',tono:'#d8d2c8',
   desc:'Catálogo editorial con tallas, filtro por categoría y carrito lateral. El pedido sale listo por WhatsApp.',
-  tags:['Catálogo con tallas','Carrito lateral','Filtro por categoría'],url:'boutique/'}
+  tags:['Catálogo con tallas','Carrito lateral','Filtro por categoría'],url:'boutique/'},
+ {slug:'hotel',nombre:'Casa Brisa Serena',nicho:'Hotel & alojamiento',cat:'reservas',tono:'#a8d8d0',
+  desc:'El huésped elige fechas y cantidad de personas, ve el total de la estadía al instante y reserva por WhatsApp.',
+  tags:['Reserva por fechas','Total al instante','Huéspedes'],url:'hotel/'},
+ {slug:'veterinaria',nombre:'Patitas del Caribe',nicho:'Veterinaria',cat:'reservas',tono:'#bfe3c0',
+  desc:'Cita para la mascota en pocos toques: servicio, día y hora, con los datos del animal listos en el mensaje.',
+  tags:['Cita para mascotas','Servicios y precios','Recordatorio'],url:'veterinaria/'},
+ {slug:'abogado',nombre:'Alcántara & Asociados',nicho:'Abogados',cat:'reservas',tono:'#d9c48f',
+  desc:'El cliente elige su área legal —familia, laboral, civil— y agenda la primera consulta sin llamadas eternas.',
+  tags:['Consulta por área','Agenda de cita','Seriedad y confianza'],url:'abogado/'},
+ {slug:'contabilidad',nombre:'CuentaClara RD',nicho:'Contabilidad',cat:'catalogos',tono:'#a8c8e8',
+  desc:'Calculadora de iguala mensual según el tamaño del negocio: el cliente sabe su precio antes de escribir.',
+  tags:['Calculadora mensual','Planes claros','Cotización inmediata'],url:'contabilidad/'},
+ {slug:'viajes',nombre:'Ruta Turquesa Viajes',nicho:'Agencia de viajes',cat:'catalogos',tono:'#9fd8e0',
+  desc:'Paquetes filtrables por destino y presupuesto, con lo que incluye cada viaje y reserva directa por WhatsApp.',
+  tags:['Filtro por destino','Por presupuesto','Paquetes completos'],url:'viajes/'},
+ {slug:'cursos',nombre:'Academia Chispa Digital',nicho:'Cursos en línea',cat:'catalogos',tono:'#c9b8ec',
+  desc:'Catálogo de cursos con filtro por nivel y precio; la inscripción se completa en un mensaje de WhatsApp.',
+  tags:['Filtro por nivel','Catálogo de cursos','Inscripción rápida'],url:'cursos/'},
+ {slug:'guarderia',nombre:'Pequeños Soles',nicho:'Guardería',cat:'reservas',tono:'#f2d492',
+  desc:'Programas organizados por edad del niño y agendamiento de visita para que los padres conozcan el centro.',
+  tags:['Programas por edad','Agendar visita','Confianza para padres'],url:'guarderia/'},
+ {slug:'floristeria',nombre:'Flor de Cayena',nicho:'Floristería',cat:'pedidos',tono:'#f0b8c8',
+  desc:'Arreglos con carrito, fecha y hora de entrega y mensaje para la tarjeta: el pedido llega completo y listo.',
+  tags:['Carrito de arreglos','Fecha de entrega','Mensaje en tarjeta'],url:'floristeria/'},
+ {slug:'joyeria',nombre:'Casa Ámbar',nicho:'Joyería',cat:'catalogos',tono:'#e8d5a8',
+  desc:'Catálogo elegante filtrable por material y tipo de pieza, con precios y consulta directa por WhatsApp.',
+  tags:['Filtro por material','Catálogo fino','Precios claros'],url:'joyeria/'},
+ {slug:'muebleria',nombre:'Madera Viva',nicho:'Mueblería',cat:'catalogos',tono:'#dcbfa0',
+  desc:'Muebles filtrables por ambiente —sala, comedor, habitación— y solicitud de cotización en un toque.',
+  tags:['Filtro por ambiente','Cotización rápida','Fotos grandes'],url:'muebleria/'},
+ {slug:'ferreteria',nombre:'Ferretería La Llave',nicho:'Ferretería',cat:'pedidos',tono:'#f0c08a',
+  desc:'Buscador de productos con precios y armado de pedido para recoger o a domicilio, sin filas en el mostrador.',
+  tags:['Buscador de productos','Pedido por WhatsApp','Precios al día'],url:'ferreteria/'},
+ {slug:'servicios-hogar',nombre:'ResuelveRD',nicho:'Servicios del hogar',cat:'catalogos',tono:'#a8d0b8',
+  desc:'Estimador de plomería, electricidad y más: el cliente describe el trabajo y ve un rango de precio honesto.',
+  tags:['Estimador de precio','Plomería y electricidad','Sin sorpresas'],url:'servicios-hogar/'},
+ {slug:'limpieza',nombre:'Brisa Limpia RD',nicho:'Limpieza a domicilio',cat:'catalogos',tono:'#a8e0e8',
+  desc:'Calculadora por habitaciones y baños que da el precio de la limpieza antes de agendar el servicio.',
+  tags:['Calculadora por tamaño','Precio al instante','Agenda fácil'],url:'limpieza/'},
+ {slug:'mudanzas',nombre:'Ruta Segura Mudanzas',nicho:'Mudanzas',cat:'catalogos',tono:'#f2c48f',
+  desc:'Estimador según distancia y tamaño de la mudanza: cotización clara sin esperar a que devuelvan la llamada.',
+  tags:['Estimador por distancia','Cotización clara','Reserva de fecha'],url:'mudanzas/'},
+ {slug:'alquiler-carros',nombre:'TurboRent RD',nicho:'Alquiler de carros',cat:'reservas catalogos',tono:'#b8c8e8',
+  desc:'Flota con filtro por tipo y precio; el cliente elige días y ve el total del alquiler antes de reservar.',
+  tags:['Flota con filtros','Precio por días','Reserva directa'],url:'alquiler-carros/'},
+ {slug:'eventos',nombre:'Jardín de Alma',nicho:'Salón de eventos',cat:'reservas',tono:'#d8c0e8',
+  desc:'Paquetes por cantidad de invitados y consulta de fecha disponible para bodas, cumpleaños y celebraciones.',
+  tags:['Paquetes por invitados','Consulta de fecha','Galería del salón'],url:'eventos/'},
+ {slug:'fotografia',nombre:'Luz & Sombra Studio',nicho:'Fotografía',cat:'reservas',tono:'#d8d2c8',
+  desc:'Portafolio filtrable por tipo de sesión —bodas, retratos, productos— con reserva de fecha por WhatsApp.',
+  tags:['Portafolio con filtros','Reserva de sesión','Paquetes y precios'],url:'fotografia/'},
+ {slug:'dj',nombre:'DJ Flow Caribe',nicho:'DJ para eventos',cat:'reservas',tono:'#c0a8ec',
+  desc:'Paquetes por horas de música con lo que incluye cada uno y apartado de la fecha de la fiesta en un mensaje.',
+  tags:['Paquetes por horas','Aparta tu fecha','Ambiente garantizado'],url:'dj/'},
+ {slug:'pizzeria',nombre:'Forno Bravo',nicho:'Pizzería',cat:'pedidos',tono:'#f0a888',
+  desc:'Constructor de pizza paso a paso: tamaño, masa e ingredientes extra, con el precio sumándose en vivo.',
+  tags:['Arma tu pizza','Precio en vivo','Carrito y delivery'],url:'pizzeria/'},
+ {slug:'pasteleria',nombre:'Dulce Aurelia',nicho:'Pastelería',cat:'pedidos',tono:'#f2c8d8',
+  desc:'Encargo de bizcocho por tamaño, sabor y relleno, con fecha de entrega y total calculado al momento.',
+  tags:['Encargo a medida','Tamaño y sabor','Fecha de entrega'],url:'pasteleria/'},
+ {slug:'farmacia',nombre:'Farmacia VidaPlena',nicho:'Farmacia',cat:'pedidos',tono:'#a8e0c0',
+  desc:'Buscador de medicamentos y productos con pedido a domicilio: el cliente pide sin salir de casa.',
+  tags:['Buscador de productos','Pedido a domicilio','Atención rápida'],url:'farmacia/'},
+ {slug:'optica',nombre:'Óptica Prisma',nicho:'Óptica',cat:'reservas catalogos',tono:'#a8c8e0',
+  desc:'Catálogo de monturas con precios y cita para examen de la vista agendada desde la misma página.',
+  tags:['Catálogo de monturas','Cita de examen','Precios claros'],url:'optica/'},
+ {slug:'estetica',nombre:'Aura Estética Clínica',nicho:'Estética & belleza',cat:'reservas',tono:'#e8c8d8',
+  desc:'Tratamientos filtrables por objetivo —piel, cuerpo, rostro— con precios y reserva de cita por WhatsApp.',
+  tags:['Filtro por tratamiento','Reserva de cita','Diseño delicado'],url:'estetica/'},
+ {slug:'tatuajes',nombre:'Tinta Negra Studio',nicho:'Estudio de tatuajes',cat:'catalogos',tono:'#c8c8c8',
+  desc:'Estilos y trabajos del estudio con cotización según tamaño y zona del cuerpo, sin compromiso.',
+  tags:['Estilos y portafolio','Cotización por tamaño','Consulta directa'],url:'tatuajes/'},
+ {slug:'petshop',nombre:'Patitas Felices RD',nicho:'Tienda de mascotas',cat:'pedidos',tono:'#f2d8a0',
+  desc:'Catálogo organizado por animal —perros, gatos y más— con carrito y pedido listo por WhatsApp.',
+  tags:['Catálogo por animal','Carrito','Pedido a domicilio'],url:'petshop/'},
+ {slug:'reparacion-celulares',nombre:'TecnoFix RD',nicho:'Reparación de celulares',cat:'catalogos',tono:'#a0c8d8',
+  desc:'Estimador por marca, modelo y falla: el cliente sabe cuánto cuesta reparar su pantalla antes de ir.',
+  tags:['Estimador por modelo','Precio por falla','Cita de reparación'],url:'reparacion-celulares/'},
+ {slug:'deportes',nombre:'Volt Sports RD',nicho:'Tienda deportiva',cat:'pedidos',tono:'#b8e08a',
+  desc:'Catálogo por deporte con tallas y carrito: tenis, ropa y accesorios con pedido directo por WhatsApp.',
+  tags:['Catálogo por deporte','Tallas disponibles','Carrito rápido'],url:'deportes/'},
+ {slug:'vivero',nombre:'Verde Vivo',nicho:'Vivero & plantas',cat:'pedidos',tono:'#a8d8a0',
+  desc:'Plantas filtrables por luz y cuidado que necesitan, con carrito para pedirlas a domicilio.',
+  tags:['Filtro por luz','Guía de cuidado','Carrito y delivery'],url:'vivero/'},
+ {slug:'yoga',nombre:'Alma Serena Yoga',nicho:'Yoga & bienestar',cat:'reservas',tono:'#c8dcc0',
+  desc:'Horario de clases por día y planes mensuales claros; la primera clase se reserva en un toque.',
+  tags:['Horario por día','Planes mensuales','Primera clase'],url:'yoga/'},
+ {slug:'nutricion',nombre:'Vive Ligero',nicho:'Nutrición',cat:'reservas',tono:'#bfe0b0',
+  desc:'Calculadora de IMC orientativa y agenda de consulta: el paciente llega informado y con su cita lista.',
+  tags:['IMC orientativo','Agenda de consulta','Planes de alimentación'],url:'nutricion/'},
+ {slug:'arquitecto',nombre:'Estudio Cota 9',nicho:'Arquitectura',cat:'catalogos',tono:'#d8cbb0',
+  desc:'Proyectos del estudio y cotización estimada por metros cuadrados para quien sueña con construir.',
+  tags:['Portafolio de proyectos','Cotización por m²','Consulta inicial'],url:'arquitecto/'}
 ];
 const rejilla=document.getElementById('rejilla');
 rejilla.innerHTML=DEMOS.map(d=>`
-<article class="demo revelar" data-cat="${d.cat}">
+<article class="demo revelar" data-cat="${d.cat}" data-buscar="${(d.nombre+' '+d.nicho+' '+d.tags.join(' ')+' '+d.desc).toLowerCase()}">
   <div class="demo-foto" style="--tono:${d.tono}"><div class="telefono"><img src="assets/captura-${d.slug}.jpg" alt="Vista en celular de la demo ${d.nombre}" loading="lazy"></div></div>
   <div class="demo-cuerpo">
     <div class="demo-meta"><span class="nicho">${d.nicho}</span><span class="muestra">Demo de muestra</span></div>
@@ -326,16 +434,30 @@ rejilla.innerHTML=DEMOS.map(d=>`
   </div>
 </article>`).join('');
 
+const sinAcentos=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+let filtroActivo='todos';
+function aplicarFiltros(){
+  const q=sinAcentos(document.getElementById('buscador').value.trim());
+  let visibles=0;
+  document.querySelectorAll('.demo').forEach(c=>{
+    const pasaCat=filtroActivo==='todos'||c.dataset.cat.split(' ').includes(filtroActivo);
+    const pasaTexto=!q||sinAcentos(c.dataset.buscar).includes(q);
+    const mostrar=pasaCat&&pasaTexto;
+    c.classList.toggle('oculta',!mostrar);
+    if(mostrar){visibles++;c.classList.add('visible');}
+  });
+  document.getElementById('contador').innerHTML='<b>'+visibles+'</b> '+(visibles===1?'demo':'demos');
+  document.getElementById('sin-resultados').classList.toggle('visible',visibles===0);
+}
 document.querySelectorAll('.filtro').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('.filtro').forEach(x=>x.classList.remove('activo'));
   b.classList.add('activo');
-  const f=b.dataset.f;
-  document.querySelectorAll('.demo').forEach(c=>{
-    c.classList.toggle('oculta',f!=='todos'&&!c.dataset.cat.split(' ').includes(f));
-  });
+  filtroActivo=b.dataset.f;
+  aplicarFiltros();
 }));
+document.getElementById('buscador').addEventListener('input',aplicarFiltros);
 
-const nichos=['Restaurantes','Barberías','Salones & Spa','Gimnasios','Clínicas','Inmobiliarias','Cafés','Talleres','Boutiques','Tiendas','Coaches','Servicios locales'];
+const nichos=['Restaurantes','Barberías','Salones & Spa','Gimnasios','Clínicas','Inmobiliarias','Cafés','Talleres','Boutiques','Hoteles','Veterinarias','Abogados','Pizzerías','Farmacias','Floristerías','Joyerías','Pastelerías','Ópticas','Eventos','Fotografía','Mudanzas','Ferreterías','Viveros','Yoga','Arquitectos','Servicios locales'];
 const tramo=nichos.map(n=>`<span>${n} <i>✦</i></span>`).join('');
 document.getElementById('cinta').innerHTML=tramo+tramo;
 
