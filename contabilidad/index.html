@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CuentaClara RD — Contabilidad e impuestos para tu negocio</title>
+<meta name="description" content="Firma contable ficticia en República Dominicana. Calcula tu mensualidad y escríbenos por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Inter,sans-serif;background:#f6f7fc;color:#171a33;overflow-x:hidden;line-height:1.55}
+img{max-width:100%;display:block}a{color:inherit}
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px clamp(16px,5vw,56px);background:#fff;border-bottom:1px solid #e4e6f5;position:sticky;top:0;z-index:9}
+.logo{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:1.3rem}.logo span{color:#4f46e5}
+.logo i{display:inline-grid;place-items:center;width:34px;height:34px;background:#4f46e5;color:#fff;border-radius:9px;font-style:normal;margin-right:8px;vertical-align:-9px}
+.top nav{display:none;gap:26px;font-weight:600;font-size:.92rem}.top nav a{text-decoration:none}
+.btn{background:#4f46e5;color:#fff!important;text-decoration:none;padding:12px 22px;border-radius:11px;font-weight:700;display:inline-block}
+.btn:hover{background:#3f37c9}
+.hero{padding:clamp(36px,7vw,72px) clamp(16px,5vw,56px);display:grid;gap:36px;align-items:center;background:radial-gradient(700px 380px at 85% -10%,#dcd9ff,transparent),#f6f7fc}
+.tag{display:inline-block;background:#e7e5ff;color:#3f37c9;font-weight:700;font-size:.8rem;padding:6px 13px;border-radius:99px}
+h1{font-family:"Space Grotesk",sans-serif;font-size:clamp(2.3rem,8vw,4.2rem);line-height:1.05;margin:16px 0;letter-spacing:-.02em}
+h1 .hl{color:#4f46e5}
+.hero p.lede{font-size:1.08rem;color:#4a4e6e;max-width:520px}
+.trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:26px;font-weight:700;font-size:.92rem}
+.trust span::before{content:"✓ ";color:#16a34a}
+.dash{background:#fff;border:1px solid #e4e6f5;border-radius:20px;box-shadow:0 30px 60px #171a3322;padding:22px}
+.dash-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.dash-head b{font-family:"Space Grotesk",sans-serif}.live{background:#dcfce7;color:#15803d;font-size:.72rem;font-weight:800;padding:4px 10px;border-radius:99px}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kpi{background:#f6f7fc;border-radius:14px;padding:15px}.kpi small{color:#6b6f92;font-weight:600;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase}
+.kpi b{font-family:"Space Grotesk",sans-serif;font-size:1.45rem;display:block;margin-top:3px}
+.kpi .up{color:#16a34a;font-size:.82rem;font-weight:700}
+.chart{display:flex;align-items:flex-end;gap:8px;height:110px;margin-top:18px;border-bottom:2px solid #e4e6f5;padding:0 4px}
+.bar{flex:1;background:linear-gradient(180deg,#818cf8,#4f46e5);border-radius:6px 6px 0 0;height:10%;transition:height 1.1s ease}
+.bar.alt{background:linear-gradient(180deg,#a5f3c5,#22c55e)}
+.chart-labels{display:flex;gap:8px;margin-top:7px}.chart-labels span{flex:1;text-align:center;font-size:.7rem;color:#6b6f92}
+section{padding:clamp(48px,8vw,88px) clamp(16px,5vw,56px)}
+h2{font-family:"Space Grotesk",sans-serif;font-size:clamp(1.9rem,6vw,3rem);letter-spacing:-.02em;line-height:1.1}
+.sub{color:#4a4e6e;max-width:560px;margin:10px 0 34px}
+.services{display:grid;gap:16px}
+.svc{background:#fff;border:1px solid #e4e6f5;border-radius:18px;padding:24px}
+.svc .ico{font-size:1.7rem}.svc h3{font-family:"Space Grotesk",sans-serif;margin:10px 0 6px}
+.svc p{color:#4a4e6e;font-size:.95rem}
+.calc-wrap{display:grid;gap:22px}
+.panel{background:#fff;border:1px solid #e4e6f5;border-radius:20px;padding:clamp(22px,4vw,34px)}
+label.q{font-weight:700;display:block;margin:20px 0 10px}label.q:first-child{margin-top:0}
+select{font:inherit;width:100%;padding:12px;border:1.5px solid #d6d8f0;border-radius:11px;background:#fbfbff;color:#171a33}
+input[type=range]{width:100%;accent-color:#4f46e5}
+.range-val{font-family:"Space Grotesk",sans-serif;color:#4f46e5;font-weight:700}
+.checks{display:grid;gap:10px}
+.check{display:flex;gap:11px;align-items:center;background:#f6f7fc;border:1.5px solid #e4e6f5;border-radius:13px;padding:13px 15px;cursor:pointer;font-weight:600}
+.check input{width:19px;height:19px;accent-color:#4f46e5}
+.check small{margin-left:auto;color:#6b6f92;font-weight:700;white-space:nowrap}
+.result{background:#171a33;color:#eef0ff;border-radius:20px;padding:clamp(22px,4vw,34px);align-self:start}
+.result small{letter-spacing:.14em;text-transform:uppercase;color:#a5a8d8;font-weight:700}
+.result .big{font-family:"Space Grotesk",sans-serif;font-size:clamp(2.4rem,8vw,3.4rem);margin:6px 0}
+.result ul{list-style:none;padding:0;margin:16px 0;display:grid;gap:9px}
+.result li{display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid #ffffff22;padding-bottom:8px;font-size:.94rem}
+.btn-green{background:#22c55e;color:#06280f!important;text-decoration:none;padding:15px 24px;border-radius:12px;font-weight:800;display:block;text-align:center}
+.split{display:grid;gap:30px;align-items:center}.split img{border-radius:20px;height:340px;width:100%;object-fit:cover}
+.steps{display:grid;gap:14px;margin-top:22px}
+.step{display:flex;gap:15px;background:#fff;border:1px solid #e4e6f5;border-radius:16px;padding:18px}
+.step b.n{font-family:"Space Grotesk",sans-serif;background:#e7e5ff;color:#3f37c9;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;flex:none}
+footer{background:#171a33;color:#c6c8e8;padding:42px clamp(16px,5vw,56px);display:grid;gap:14px;font-size:.92rem}
+footer .logo{color:#fff}.muestra{opacity:.6;font-size:.8rem}
+.reveal{opacity:0;transform:translateY(22px);transition:.7s ease}.reveal.on{opacity:1;transform:none}
+@media(min-width:900px){.top nav{display:flex}.hero{grid-template-columns:1.05fr .95fr}
+.services{grid-template-columns:repeat(4,1fr)}.calc-wrap{grid-template-columns:1.15fr .85fr}
+.split{grid-template-columns:1fr 1fr}footer{grid-template-columns:2fr 1fr 1fr}}
+.top .btn{white-space:nowrap}.logo{white-space:nowrap}@media(max-width:560px){.logo{font-size:1.05rem}.top .btn{padding:10px 13px;font-size:.85rem}}
+.hero{grid-template-columns:minmax(0,1fr)}.hero>*{min-width:0}
+</style></head><body>
+<header class="top"><div class="logo"><i>∑</i>Cuenta<span>Clara</span> RD</div>
+<nav><a href="#servicios">Servicios</a><a href="#calculadora">Calculadora</a><a href="#proceso">Proceso</a></nav>
+<a class="btn" href="#calculadora">Calcular mi mensualidad</a></header>
+
+<div class="hero"><div>
+<span class="tag">Contabilidad para pymes dominicanas</span>
+<h1>Tus impuestos al día, <span class="hl">sin dolor de cabeza</span></h1>
+<p class="lede">Llevamos tu contabilidad, nómina y declaraciones ante la DGII con reportes claros cada mes. Tú vendes; nosotros cuadramos.</p>
+<div class="trust"><span>Sin multas por atraso</span><span>Reporte mensual claro</span><span>Atención por WhatsApp</span></div>
+</div>
+<div class="dash reveal"><div class="dash-head"><b>Panel de tu negocio</b><span class="live">● AL DÍA</span></div>
+<div class="kpis">
+<div class="kpi"><small>Ventas del mes</small><b>RD$486,200</b><span class="up">▲ 12% vs. mes anterior</span></div>
+<div class="kpi"><small>ITBIS estimado</small><b>RD$38,450</b><span class="up">Declaración lista ✓</span></div>
+<div class="kpi"><small>Nómina</small><b>RD$96,000</b><span class="up">TSS al día ✓</span></div>
+<div class="kpi"><small>Flujo disponible</small><b>RD$212,780</b><span class="up">▲ Saludable</span></div>
+</div>
+<div class="chart" id="chart"></div>
+<div class="chart-labels"><span>Ene</span><span>Feb</span><span>Mar</span><span>Abr</span><span>May</span><span>Jun</span><span>Jul</span><span>Ago</span></div>
+</div></div>
+
+<section id="servicios"><h2 class="reveal">Todo tu back-office, en un solo equipo</h2>
+<p class="sub reveal">Servicios pensados para colmados, salones, talleres, tiendas y profesionales independientes.</p>
+<div class="services">
+<article class="svc reveal"><div class="ico">🧾</div><h3>Impuestos DGII</h3><p>ITBIS, ISR, anticipos y formatos 606/607 presentados a tiempo, cada mes.</p></article>
+<article class="svc reveal"><div class="ico">👥</div><h3>Nómina y TSS</h3><p>Pago de empleados, seguridad social y prestaciones sin errores.</p></article>
+<article class="svc reveal"><div class="ico">📊</div><h3>Reportes mensuales</h3><p>Ganancias, gastos y flujo en un resumen que sí se entiende.</p></article>
+<article class="svc reveal"><div class="ico">🏢</div><h3>Formalización</h3><p>RNC, registro mercantil y facturación electrónica paso a paso.</p></article>
+</div></section>
+
+<section id="calculadora" style="padding-top:0"><h2 class="reveal">Calcula tu mensualidad</h2>
+<p class="sub reveal">Ajusta el tamaño de tu empresa y los servicios que necesitas. Precio estimado, sin compromiso.</p>
+<div class="calc-wrap">
+<div class="panel">
+<label class="q" for="size">Tamaño de tu empresa</label>
+<select id="size">
+<option value="6500" data-name="Emprendedor / profesional independiente">Emprendedor o profesional independiente</option>
+<option value="9500" data-name="Microempresa" selected>Microempresa (1–5 empleados)</option>
+<option value="15000" data-name="Pequeña empresa">Pequeña empresa (6–15 empleados)</option>
+<option value="24000" data-name="Mediana empresa">Mediana empresa (16–50 empleados)</option></select>
+<label class="q">Empleados en nómina: <span class="range-val" id="empVal">4</span></label>
+<input type="range" id="emp" min="0" max="50" value="4">
+<label class="q">Facturas al mes: <span class="range-val" id="invVal">60</span></label>
+<input type="range" id="inv" min="10" max="500" step="10" value="60">
+<label class="q">Servicios adicionales</label>
+<div class="checks">
+<label class="check"><input type="checkbox" class="extra" value="3500" data-name="Nómina y TSS" checked> Nómina y TSS <small>+RD$3,500</small></label>
+<label class="check"><input type="checkbox" class="extra" value="2500" data-name="Facturación electrónica"> Facturación electrónica <small>+RD$2,500</small></label>
+<label class="check"><input type="checkbox" class="extra" value="4000" data-name="Reportes gerenciales avanzados"> Reportes gerenciales avanzados <small>+RD$4,000</small></label>
+<label class="check"><input type="checkbox" class="extra" value="3000" data-name="Asesoría fiscal mensual"> Asesoría fiscal mensual <small>+RD$3,000</small></label>
+</div></div>
+<div class="result"><small>Tu mensualidad estimada</small>
+<div class="big" id="total">RD$0</div><p style="color:#a5a8d8">por mes · contabilidad e impuestos incluidos</p>
+<ul id="breakdown"></ul>
+<a class="btn-green" id="wa" href="#" target="_blank" rel="noopener">Pedir propuesta por WhatsApp</a>
+<p style="font-size:.85rem;color:#a5a8d8;margin-top:14px">Primera reunión de diagnóstico gratis, sin compromiso.</p></div>
+</div></section>
+
+<section id="proceso" style="padding-top:0"><div class="split">
+<img class="reveal" src="assets/foto1.jpg" alt="Contador trabajando con calculadora y reportes financieros">
+<div class="reveal"><h2>Empezar es más fácil de lo que crees</h2>
+<div class="steps">
+<div class="step"><b class="n">1</b><div><b>Diagnóstico gratis</b><p>Revisamos tu situación ante la DGII y te decimos exactamente dónde estás.</p></div></div>
+<div class="step"><b class="n">2</b><div><b>Ordenamos tus papeles</b><p>Digitalizamos facturas y dejamos tu contabilidad al día.</p></div></div>
+<div class="step"><b class="n">3</b><div><b>Reportes cada mes</b><p>Recibes tu resumen claro y tus declaraciones presentadas a tiempo.</p></div></div>
+</div></div></div>
+<div style="display:grid;gap:16px;margin-top:26px" class="gal">
+<img class="reveal" src="assets/foto3.jpg" alt="Equipo revisando finanzas en una laptop" style="border-radius:20px;height:260px;width:100%;object-fit:cover">
+</div></section>
+
+<footer><div><div class="logo"><i>∑</i>Cuenta<span>Clara</span> RD</div><p>Piantini, Santo Domingo · Atención remota en todo el país</p></div>
+<div><p>WhatsApp: 809-555-0144</p><p>hola@cuentaclara.example</p></div>
+<div><p>Lun–Vie 8:00 a.m.–6:00 p.m.</p><p class="muestra">Página de muestra — negocio ficticio</p></div></footer>
+
+<script>
+const $=id=>document.getElementById(id),fmt=n=>'RD$'+Math.round(n).toLocaleString('es-DO');
+// gráfico
+const heights=[38,45,42,58,64,72,84,96];
+$('chart').innerHTML=heights.map((h,i)=>`<div class="bar${i===7?' alt':''}" data-h="${h}"></div>`).join('');
+setTimeout(()=>document.querySelectorAll('.bar').forEach(b=>b.style.height=b.dataset.h+'%'),350);
+function calc(){
+ const size=$('size'),base=+size.value,emp=+$('emp').value,inv=+$('inv').value;
+ $('empVal').textContent=emp;$('invVal').textContent=inv;
+ const empCost=Math.max(0,emp-3)*250,invCost=Math.max(0,inv-50)*12;
+ let extras=0,names=[];
+ document.querySelectorAll('.extra:checked').forEach(c=>{extras+=+c.value;names.push(c.dataset.name)});
+ const total=base+empCost+invCost+extras;
+ $('total').textContent=fmt(total);
+ $('breakdown').innerHTML=
+  `<li><span>Base · ${size.selectedOptions[0].dataset.name}</span><b>${fmt(base)}</b></li>`+
+  (empCost?`<li><span>Nómina adicional (${emp} empleados)</span><b>${fmt(empCost)}</b></li>`:'')+
+  (invCost?`<li><span>Volumen de facturas (${inv}/mes)</span><b>${fmt(invCost)}</b></li>`:'')+
+  names.map(n=>`<li><span>${n}</span><b>incluido</b></li>`).join('');
+ const msg=`Hola CuentaClara RD, calculé mi mensualidad en su página: ${size.selectedOptions[0].dataset.name}, ${emp} empleados, ${inv} facturas al mes${names.length?', con '+names.join(', ').toLowerCase():''}. Estimado: ${fmt(total)}/mes. Quiero mi diagnóstico gratis.`;
+ $('wa').href='https://wa.me/18095550144?text='+encodeURIComponent(msg);
+}
+['size','emp','inv'].forEach(id=>$(id).addEventListener('input',calc));
+document.querySelectorAll('.extra').forEach(c=>c.addEventListener('change',calc));calc();
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
