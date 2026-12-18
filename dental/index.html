@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clínica Sonríe — Dentista en Santo Domingo | Limpieza, brackets e implantes</title>
+<meta name="description" content="Clínica Sonríe: odontología amable y sin dolor en Santo Domingo. Limpieza desde RD$1,500, brackets, blanqueamiento e implantes. Agenda tu cita por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+ --turq:#0fb5ba;--turq-dark:#07838c;--azul:#2b7de0;--tinta:#123a4a;--suave:#5b7a88;
+ --fondo:#f4fbfc;--menta:#e2f6f5;--cielo:#e8f2fd;--borde:#d9edf0;--radio:26px;
+ --sombra:0 18px 45px rgba(10,110,125,.13);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--tinta);background:var(--fondo);line-height:1.65;overflow-x:hidden}
+h1,h2,h3,.nunito{font-family:Nunito,Inter,sans-serif;line-height:1.15}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+::selection{background:var(--turq);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--turq),var(--azul));color:#fff;font-family:Nunito,sans-serif;font-weight:800;padding:15px 28px;border-radius:999px;border:0;cursor:pointer;font-size:1rem;box-shadow:0 12px 26px rgba(15,165,186,.35);transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(15,165,186,.45)}
+.btn.suave-btn{background:#fff;color:var(--turq-dark);box-shadow:inset 0 0 0 2px var(--borde)}
+.btn svg{width:20px;height:20px;flex:none}
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--borde)}
+.nav{max-width:1180px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Nunito,sans-serif;font-weight:900;font-size:1.18rem;color:var(--tinta);white-space:nowrap;line-height:1.1}
+.logo .mark{width:44px;height:44px;border-radius:15px;background:linear-gradient(135deg,var(--turq),var(--azul));display:grid;place-items:center;color:#fff;flex:none}
+.logo .mark svg{width:27px;height:27px}
+.logo small{display:none;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--turq-dark);font-weight:800}
+@media(min-width:560px){.logo small{display:block}.logo{font-size:1.32rem}}
+.nav nav{display:none;gap:28px;font-weight:600;color:var(--suave)}
+.nav nav a:hover{color:var(--turq-dark)}
+.nav .btn{padding:11px 18px;font-size:.9rem;white-space:nowrap;flex:none}
+/* hero */
+.hero{position:relative;padding:138px 0 70px;background:radial-gradient(720px 460px at 88% -6%,#c9f0f2 0,transparent 60%),radial-gradient(560px 420px at -8% 30%,#dcecfb 0,transparent 60%),var(--fondo);overflow:hidden}
+.hero-grid{display:grid;gap:42px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--borde);color:var(--turq-dark);font-weight:700;font-size:.85rem;padding:8px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(10,110,125,.08)}
+.pill .dot{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px #dcf7e5}
+.hero h1{font-size:clamp(2.5rem,8vw,4.3rem);font-weight:900;margin:20px 0 16px}
+.hero h1 .grad{background:linear-gradient(92deg,var(--turq),var(--azul));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.sub{font-size:1.13rem;color:var(--suave);max-width:540px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 26px}
+.confianza{display:flex;gap:22px;flex-wrap:wrap;color:var(--suave);font-size:.92rem;font-weight:600}
+.confianza span{display:inline-flex;gap:7px;align-items:center}
+.confianza svg{width:18px;height:18px;color:var(--turq)}
+.estrellas{color:#f5a623;letter-spacing:2px}
+.hero-foto{position:relative}
+.hero-foto .foto{border-radius:38px;overflow:hidden;box-shadow:var(--sombra);border:6px solid #fff}
+.hero-foto .foto img{width:100%;height:100%;min-height:330px;object-fit:cover}
+.tarjeta-flotante{position:absolute;background:#fff;border-radius:20px;box-shadow:var(--sombra);padding:14px 18px;display:flex;gap:12px;align-items:center}
+.tarjeta-flotante .ic{width:44px;height:44px;border-radius:14px;background:var(--menta);display:grid;place-items:center;color:var(--turq-dark);flex:none}
+.tarjeta-flotante .ic svg{width:24px;height:24px}
+.tarjeta-flotante b{font-family:Nunito,sans-serif;display:block;line-height:1.2}
+.tarjeta-flotante small{color:var(--suave)}
+.tf1{left:14px;bottom:22px}
+.tf2{right:14px;top:18px}
+/* secciones */
+section{padding:78px 0}
+.centro{text-align:center;max-width:680px;margin:0 auto 44px}
+.eyebrow{color:var(--turq-dark);font-weight:800;letter-spacing:.2em;text-transform:uppercase;font-size:.76rem}
+h2{font-size:clamp(2rem,5.6vw,3rem);font-weight:900;margin:10px 0 12px}
+.centro p,.lead{color:var(--suave);font-size:1.05rem}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .65s ease,transform .65s ease}
+.reveal.in{opacity:1;transform:none}
+/* selector motivo */
+.motivo-sec{background:#fff;border-block:1px solid var(--borde)}
+.motivos{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:26px}
+.motivo{background:var(--fondo);border:2px solid var(--borde);border-radius:22px;padding:20px 16px;text-align:center;cursor:pointer;font-family:inherit;transition:.18s;color:var(--tinta)}
+.motivo:hover{border-color:var(--turq);transform:translateY(-3px)}
+.motivo[aria-pressed="true"]{background:linear-gradient(160deg,var(--menta),var(--cielo));border-color:var(--turq);box-shadow:0 14px 30px rgba(15,165,186,.2)}
+.motivo .ic{width:56px;height:56px;margin:0 auto 10px;border-radius:19px;background:#fff;display:grid;place-items:center;color:var(--turq-dark);box-shadow:0 8px 20px rgba(10,110,125,.1)}
+.motivo .ic svg{width:30px;height:30px}
+.motivo b{font-family:Nunito,sans-serif;font-size:1.02rem;display:block}
+.motivo small{color:var(--suave)}
+.reco{display:grid;gap:24px;background:linear-gradient(150deg,#0a7f8c,#1c6fd0);color:#fff;border-radius:34px;padding:26px 22px;box-shadow:var(--sombra)}
+.reco>*{min-width:0}
+.reco h3{font-size:1.7rem;font-weight:900;margin:6px 0 8px}
+.reco .tag{display:inline-block;background:rgba(255,255,255,.18);padding:5px 14px;border-radius:999px;font-size:.8rem;font-weight:700}
+.reco p{color:#dff4f7}
+.datos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}
+.datos div{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:13px 6px;text-align:center;min-width:0}
+.datos small{display:block;color:#bfe9ee;font-size:.68rem;text-transform:uppercase;letter-spacing:.1em;font-weight:700}
+.datos b{font-family:Nunito,sans-serif;font-size:1.02rem;white-space:nowrap}
+.turno{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 20px}
+.turno button{flex:1;min-width:140px;background:rgba(255,255,255,.14);color:#fff;border:2px solid rgba(255,255,255,.35);border-radius:999px;padding:12px;font-family:Nunito,sans-serif;font-weight:800;cursor:pointer;font-size:.95rem;transition:.15s}
+.turno button[aria-pressed="true"]{background:#fff;color:var(--turq-dark);border-color:#fff}
+.reco .btn{background:#25d366;box-shadow:0 12px 26px rgba(0,0,0,.22);width:100%;justify-content:center}
+.reco .mini{font-size:.85rem;color:#cdeef2;text-align:center;margin-top:12px}
+/* servicios */
+.servicios{display:grid;gap:18px}
+.serv{background:#fff;border:1px solid var(--borde);border-radius:var(--radio);padding:28px;transition:.2s}
+.serv:hover{transform:translateY(-5px);box-shadow:var(--sombra);border-color:#bfe6e9}
+.serv .ic{width:58px;height:58px;border-radius:19px;display:grid;place-items:center;margin-bottom:16px}
+.serv .ic svg{width:30px;height:30px}
+.serv h3{font-size:1.28rem;font-weight:800;margin-bottom:7px}
+.serv p{color:var(--suave);font-size:.96rem}
+.serv .precio{margin-top:16px;display:flex;align-items:baseline;justify-content:space-between;gap:10px;border-top:1px dashed var(--borde);padding-top:15px}
+.serv .precio small{color:var(--suave)}
+.serv .precio b{font-family:Nunito,sans-serif;font-size:1.3rem;color:var(--turq-dark)}
+/* tecnología */
+.tecno{background:linear-gradient(180deg,var(--menta),var(--fondo))}
+.tecno-grid{display:grid;gap:38px;align-items:center}
+.tecno .foto{border-radius:34px;overflow:hidden;border:6px solid #fff;box-shadow:var(--sombra)}
+.tecno .foto img{width:100%;height:100%;min-height:300px;object-fit:cover}
+.checks{display:grid;gap:14px;margin-top:24px}
+.check{display:flex;gap:14px;background:#fff;border:1px solid var(--borde);border-radius:20px;padding:17px 19px}
+.check .ic{width:46px;height:46px;flex:none;border-radius:15px;background:var(--cielo);color:var(--azul);display:grid;place-items:center}
+.check .ic svg{width:24px;height:24px}
+.check b{font-family:Nunito,sans-serif;display:block}
+.check p{color:var(--suave);font-size:.93rem}
+/* equipo */
+.equipo{display:grid;gap:18px}
+.doc{background:#fff;border:1px solid var(--borde);border-radius:var(--radio);overflow:hidden;text-align:center;padding-bottom:24px;transition:.2s}
+.doc:hover{transform:translateY(-5px);box-shadow:var(--sombra)}
+.doc .avatar{height:190px;display:grid;place-items:center;position:relative}
+.doc .avatar .ini{width:104px;height:104px;border-radius:50%;background:#fff;display:grid;place-items:center;font-family:Nunito,sans-serif;font-weight:900;font-size:2.1rem;box-shadow:0 14px 30px rgba(10,110,125,.16)}
+.doc h3{font-size:1.25rem;font-weight:800;margin-top:18px}
+.doc .rol{color:var(--turq-dark);font-weight:700;font-size:.9rem}
+.doc p{color:var(--suave);font-size:.93rem;padding:8px 24px 0}
+/* faq */
+.faq{max-width:820px;margin:0 auto;display:grid;gap:13px}
+.faq details{background:#fff;border:1px solid var(--borde);border-radius:20px;padding:4px 24px;transition:.2s}
+.faq details[open]{border-color:#bfe6e9;box-shadow:0 14px 34px rgba(10,110,125,.1)}
+.faq summary{font-family:Nunito,sans-serif;font-weight:800;font-size:1.05rem;padding:18px 0;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .mas{width:32px;height:32px;flex:none;border-radius:50%;background:var(--menta);color:var(--turq-dark);display:grid;place-items:center;font-size:1.25rem;transition:.25s}
+.faq details[open] summary .mas{transform:rotate(45deg);background:var(--turq);color:#fff}
+.faq details p{color:var(--suave);padding:0 0 20px}
+/* contacto */
+.contacto-grid{display:grid;gap:20px}
+.info-card{background:#fff;border:1px solid var(--borde);border-radius:30px;padding:30px}
+.info-card h3{font-size:1.4rem;font-weight:900;margin-bottom:16px}
+.fila{display:flex;gap:14px;padding:13px 0;border-bottom:1px dashed var(--borde);align-items:flex-start}
+.fila:last-child{border-bottom:0}
+.fila .ic{width:44px;height:44px;flex:none;border-radius:14px;background:var(--menta);color:var(--turq-dark);display:grid;place-items:center}
+.fila .ic svg{width:22px;height:22px}
+.fila b{font-family:Nunito,sans-serif;display:block}
+.fila span{color:var(--suave)}
+.cta-final{background:linear-gradient(135deg,var(--turq),var(--azul));border-radius:34px;color:#fff;padding:38px 30px;text-align:center;box-shadow:var(--sombra)}
+.cta-final h3{font-size:clamp(1.7rem,5vw,2.4rem);font-weight:900;margin-bottom:10px}
+.cta-final p{color:#e2f5f8;max-width:520px;margin:0 auto 24px}
+.cta-final .btn{background:#fff;color:var(--turq-dark)}
+footer{background:#0d3342;color:#c7dde5;padding:56px 0 120px;margin-top:10px}
+.foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer .logo{color:#fff}
+footer a:hover{color:#fff}
+footer p{max-width:340px;margin-top:14px;font-size:.95rem}
+.muestra{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.84rem;color:#8fb2be}
+.wa-float{position:fixed;right:16px;bottom:16px;z-index:60;background:#25d366;color:#fff;font-family:Nunito,sans-serif;font-weight:800;padding:15px 23px;border-radius:999px;box-shadow:0 16px 34px rgba(37,211,102,.45);display:inline-flex;gap:9px;align-items:center}
+.wa-float svg{width:21px;height:21px}
+.wa-float:hover{transform:translateY(-2px)}
+@media(min-width:760px){
+ .nav nav{display:flex}
+ .motivos{grid-template-columns:repeat(3,1fr)}
+ .servicios{grid-template-columns:repeat(2,1fr)}
+ .equipo{grid-template-columns:repeat(3,1fr)}
+ .contacto-grid{grid-template-columns:1fr 1fr}
+}
+@media(min-width:980px){
+ .hero-grid{grid-template-columns:1.05fr .95fr}
+ .motivos{grid-template-columns:repeat(6,1fr)}
+ .reco{grid-template-columns:1.15fr .85fr;align-items:center;padding:40px}
+ .servicios{grid-template-columns:repeat(3,1fr)}
+ .tecno-grid{grid-template-columns:1fr 1fr}
+}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<!-- Iconos SVG propios -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-diente" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4.2c-1.6-1.5-3.4-2.2-5-2.2C4.2 2 2.6 4.1 2.8 6.7c.2 2 .9 3.4 1.4 5.3.5 2 .8 4.2 1.1 6.3.2 1.5.6 3.7 2 3.7 1.7 0 1.8-2.6 2.3-4.5.3-1.2.8-2.3 2.4-2.3s2.1 1.1 2.4 2.3c.5 1.9.6 4.5 2.3 4.5 1.4 0 1.8-2.2 2-3.7.3-2.1.6-4.3 1.1-6.3.5-1.9 1.2-3.3 1.4-5.3C21.4 4.1 19.8 2 17 2c-1.6 0-3.4.7-5 2.2z"/></symbol>
+ <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></symbol>
+ <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></symbol>
+ <symbol id="i-dolor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></symbol>
+ <symbol id="i-brillo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.7 4.6L18 9.3l-4.3 1.7L12 15.6l-1.7-4.6L6 9.3l4.3-1.7L12 3zM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15zM5 16l.6 1.6L7.2 18.2l-1.6.6L5 20.4l-.6-1.6L2.8 18.2l1.6-.6L5 16z"/></symbol>
+ <symbol id="i-brackets" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 12h20"/><rect x="4" y="9" width="4" height="6" rx="1.2"/><rect x="10" y="9" width="4" height="6" rx="1.2"/><rect x="16" y="9" width="4" height="6" rx="1.2"/></symbol>
+ <symbol id="i-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M19.4 4.6l-1.8 1.8M6.4 17.6l-1.8 1.8"/></symbol>
+ <symbol id="i-implante" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10l-1 4H8L7 3zM8.6 7l.7 3h5.4l.7-3M9.6 10l.7 3h3.4l.7-3M10.6 13l.7 3h1.4l.7-3M11.4 16l.6 5 .6-5"/></symbol>
+ <symbol id="i-nino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c1 1.4 2.2 2 3.5 2s2.5-.6 3.5-2"/><circle cx="9" cy="10" r=".6" fill="currentColor"/><circle cx="15" cy="10" r=".6" fill="currentColor"/></symbol>
+ <symbol id="i-escudo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 2.6V11c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V5.6L12 3z"/><path d="M9 11.5l2.2 2.2L15.5 9.5"/></symbol>
+ <symbol id="i-rayos" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2.5"/><path d="M8 21h8M12 17v4M7.5 10.5h3l1.5-3 2 5 1.5-2h2"/></symbol>
+ <symbol id="i-corazon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5S3.5 15.4 3.5 9.6C3.5 6.5 5.9 4.5 8.4 4.5c1.5 0 2.9.8 3.6 2 .7-1.2 2.1-2 3.6-2 2.5 0 4.9 2 4.9 5.1 0 5.8-8.5 10.9-8.5 10.9z"/></symbol>
+ <symbol id="i-reloj" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+ <symbol id="i-tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l1.5 4.5L8 10a12.5 12.5 0 0 0 6 6l1.5-2.5L20 15v4a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 3 6.2 2 2 0 0 1 5 4z"/></symbol>
+ <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+</svg>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="#"><span class="mark"><svg><use href="#i-diente"/></svg></span><span>Clínica Sonríe<small>Odontología amable</small></span></a>
+    <nav aria-label="Principal">
+      <a href="#cita">Tu visita</a><a href="#servicios">Servicios</a><a href="#tecnologia">Tecnología</a><a href="#equipo">Equipo</a><a href="#faq">Preguntas</a>
+    </nav>
+    <a class="btn" href="https://wa.me/18095550118?text=Hola%20Cl%C3%ADnica%20Sonr%C3%ADe%2C%20quiero%20agendar%20una%20cita" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> Agendar cita</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill"><span class="dot"></span> Citas disponibles esta semana</span>
+      <h1>Tu sonrisa, cuidada <span class="grad">sin miedo</span> y sin dolor</h1>
+      <p class="sub">En Clínica Sonríe te atendemos con calma, te explicamos cada paso y te damos el precio antes de empezar. Primera evaluación con radiografía incluida.</p>
+      <div class="hero-ctas">
+        <a class="btn" href="#cita">¿Qué te trae hoy? →</a>
+        <a class="btn suave-btn" href="#servicios">Ver servicios y precios</a>
+      </div>
+      <div class="confianza">
+        <span><span class="estrellas">★★★★★</span> 4.9 · 620 reseñas</span>
+        <span><svg><use href="#i-check"/></svg> Precio cerrado antes de tratar</span>
+        <span><svg><use href="#i-check"/></svg> Aceptamos seguros</span>
+      </div>
+    </div>
+    <div class="hero-foto">
+      <div class="foto"><img src="assets/sonrisa.jpg" alt="Paciente sonriendo con dientes blancos y sanos"></div>
+      <div class="tarjeta-flotante tf2"><span class="ic"><svg><use href="#i-cal"/></svg></span><span><b>Cita en 24 horas</b><small>Respuesta por WhatsApp</small></span></div>
+      <div class="tarjeta-flotante tf1"><span class="ic"><svg><use href="#i-escudo"/></svg></span><span><b>+8,500 sonrisas</b><small>desde 2014 en Santo Domingo</small></span></div>
+    </div>
+  </div>
+</section>
+
+<section id="cita" class="motivo-sec">
+  <div class="wrap">
+    <div class="centro reveal">
+      <span class="eyebrow">Agenda en 1 minuto</span>
+      <h2>¿Qué te trae a la clínica?</h2>
+      <p>Toca el motivo de tu visita y te recomendamos el servicio ideal, cuánto dura y desde cuánto cuesta. Luego armas tu cita por WhatsApp.</p>
+    </div>
+    <div class="motivos reveal" id="motivos" role="group" aria-label="Motivo de tu visita"></div>
+    <div class="reco reveal" aria-live="polite">
+      <div>
+        <span class="tag" id="rTag">Recomendado para ti</span>
+        <h3 id="rTitulo">Limpieza profunda + evaluación</h3>
+        <p id="rDesc"></p>
+        <div class="datos">
+          <div><small>Duración</small><b id="rDuracion">45 min</b></div>
+          <div><small>Precio desde</small><b id="rPrecio">RD$1,500</b></div>
+          <div><small>Urgencia</small><b id="rUrgencia">Programada</b></div>
+        </div>
+      </div>
+      <div>
+        <p style="font-weight:700;margin-bottom:10px">¿Qué horario prefieres?</p>
+        <div class="turno" id="turno">
+          <button type="button" data-turno="en la mañana" aria-pressed="true">☀ Mañana</button>
+          <button type="button" data-turno="en la tarde" aria-pressed="false">◐ Tarde</button>
+        </div>
+        <a class="btn" id="waCita" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> <span id="waTexto">Agendar por WhatsApp</span></a>
+        <p class="mini">Te confirmamos el día y la hora exacta en minutos. Sin compromiso.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="servicios">
+  <div class="wrap">
+    <div class="centro reveal">
+      <span class="eyebrow">Servicios y precios</span>
+      <h2>Precios claros, desde el inicio</h2>
+      <p>Sin sorpresas: en tu evaluación te entregamos el presupuesto cerrado por escrito antes de cualquier tratamiento.</p>
+    </div>
+    <div class="servicios" id="serviciosGrid"></div>
+  </div>
+</section>
+
+<section id="tecnologia" class="tecno">
+  <div class="wrap tecno-grid">
+    <div class="foto reveal"><img src="assets/clinica.jpg" alt="Interior luminoso y moderno de la clínica dental" loading="lazy"></div>
+    <div class="reveal">
+      <span class="eyebrow">Tecnología y confianza</span>
+      <h2>Una clínica pensada para que te sientas tranquilo</h2>
+      <p class="lead">Equipos modernos, esterilización certificada y un equipo que te explica todo en palabras simples.</p>
+      <div class="checks">
+        <div class="check"><span class="ic"><svg><use href="#i-rayos"/></svg></span><div><b>Radiografía digital de baja radiación</b><p>Diagnóstico preciso en segundos, con hasta 80% menos radiación que la radiografía tradicional.</p></div></div>
+        <div class="check"><span class="ic"><svg><use href="#i-escudo"/></svg></span><div><b>Esterilización certificada</b><p>Instrumental sellado y abierto frente a ti en cada cita. Protocolos auditados cada mes.</p></div></div>
+        <div class="check"><span class="ic"><svg><use href="#i-corazon"/></svg></span><div><b>Anestesia sin dolor</b><p>Gel anestésico previo y técnica suave: la mayoría de pacientes ni siente la aplicación.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="equipo">
+  <div class="wrap">
+    <div class="centro reveal">
+      <span class="eyebrow">Nuestro equipo</span>
+      <h2>Manos expertas, trato humano</h2>
+      <p>Odontólogos colegiados con formación continua en ortodoncia, implantología y odontopediatría.</p>
+    </div>
+    <div class="equipo">
+      <article class="doc reveal">
+        <div class="avatar" style="background:linear-gradient(150deg,#c9f0f2,#e8f2fd)"><span class="ini" style="color:var(--turq-dark)">AR</span></div>
+        <h3>Dra. Ana Rodríguez</h3><p class="rol">Directora · Odontología general</p>
+        <p>15 años de experiencia. Cree que un paciente informado es un paciente sin miedo.</p>
+      </article>
+      <article class="doc reveal">
+        <div class="avatar" style="background:linear-gradient(150deg,#e8f2fd,#d7ecff)"><span class="ini" style="color:var(--azul)">CM</span></div>
+        <h3>Dr. Carlos Mena</h3><p class="rol">Ortodoncia · Brackets e invisibles</p>
+        <p>Más de 900 casos de ortodoncia terminados, con planes de pago mensuales sin interés.</p>
+      </article>
+      <article class="doc reveal">
+        <div class="avatar" style="background:linear-gradient(150deg,#e2f6f5,#fdf3d8)"><span class="ini" style="color:#c98a12">LP</span></div>
+        <h3>Dra. Laura Paredes</h3><p class="rol">Odontopediatría · Niños</p>
+        <p>Especialista en que los niños pierdan el miedo al dentista jugando, desde la primera visita.</p>
+      </article>
+    </div>
+    <div class="foto reveal" style="border-radius:34px;overflow:hidden;border:6px solid #fff;box-shadow:var(--sombra);margin-top:26px">
+      <img src="assets/tratamiento.jpg" alt="Odontóloga atendiendo a una paciente en un sillón dental moderno" loading="lazy" style="width:100%;max-height:420px;object-fit:cover">
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:20px">
+  <div class="wrap">
+    <div class="centro reveal">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Lo que todos nos preguntan</h2>
+    </div>
+    <div class="faq reveal">
+      <details><summary>¿La primera evaluación tiene costo? <span class="mas">+</span></summary><p>La evaluación con radiografía panorámica cuesta RD$800 y se descuenta completa si inicias tu tratamiento con nosotros. Saldrás con diagnóstico y presupuesto cerrado por escrito.</p></details>
+      <details><summary>¿Aceptan seguros médicos? <span class="mas">+</span></summary><p>Sí, trabajamos con las principales ARS del país. Trae tu carnet y nosotros nos encargamos de la autorización; te decimos tu copago exacto antes de tratarte.</p></details>
+      <details><summary>¿Puedo pagar en cuotas? <span class="mas">+</span></summary><p>Claro. Brackets e implantes tienen planes mensuales sin interés. En tratamientos grandes puedes dividir el pago por etapas, según avance tu caso.</p></details>
+      <details><summary>Me da miedo el dentista, ¿qué hacen? <span class="mas">+</span></summary><p>Es más común de lo que crees. Usamos gel anestésico antes de la anestesia, te explicamos cada paso y puedes pedir pausa levantando la mano en cualquier momento.</p></details>
+      <details><summary>¿Atienden emergencias el mismo día? <span class="mas">+</span></summary><p>Sí. Si tienes dolor fuerte, una muela rota o se te cayó un diente, escríbenos por WhatsApp y te buscamos un espacio el mismo día en horario laboral.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" style="padding-top:20px">
+  <div class="wrap">
+    <div class="centro reveal">
+      <span class="eyebrow">Contacto y horario</span>
+      <h2>Estamos cerca de ti</h2>
+    </div>
+    <div class="contacto-grid">
+      <div class="info-card reveal">
+        <h3>Visítanos</h3>
+        <div class="fila"><span class="ic"><svg><use href="#i-pin"/></svg></span><div><b>Av. Abraham Lincoln #789, Plaza Sonríe, local 2</b><span>Piantini, Santo Domingo · Parqueo gratuito</span></div></div>
+        <div class="fila"><span class="ic"><svg><use href="#i-tel"/></svg></span><div><b><a href="tel:+18095550118">809-555-0118</a></b><span>Llamadas y WhatsApp, mismo número</span></div></div>
+        <div class="fila"><span class="ic"><svg><use href="#i-reloj"/></svg></span><div><b>Lun–Vie 8:00 a.m.–7:00 p.m. · Sáb 8:00 a.m.–2:00 p.m.</b><span>Emergencias el mismo día en horario laboral</span></div></div>
+      </div>
+      <div class="cta-final reveal">
+        <h3>¿Listo para sonreír sin pensarlo?</h3>
+        <p>Agenda tu evaluación hoy y sal con un plan claro, precio cerrado y cero presión.</p>
+        <a class="btn" href="https://wa.me/18095550118?text=Hola%20Cl%C3%ADnica%20Sonr%C3%ADe%2C%20quiero%20agendar%20mi%20evaluaci%C3%B3n" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> Agendar mi evaluación</a>
+      </div>
+    </div>
+    <div class="foto reveal" style="border-radius:34px;overflow:hidden;border:6px solid #fff;box-shadow:var(--sombra);margin-top:24px">
+      <img src="assets/clinica2.jpg" alt="Sala de espera y sillones de la clínica dental" loading="lazy" style="width:100%;max-height:380px;object-fit:cover">
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="logo" href="#"><span class="mark"><svg><use href="#i-diente"/></svg></span><span>Clínica Sonríe<small style="color:#7fd8dc">Odontología amable</small></span></a>
+        <p>Cuidamos sonrisas en Santo Domingo desde 2014, con precios claros y trato humano.</p>
+      </div>
+      <div>
+        <p style="margin:0 0 8px"><a href="#cita">Tu visita</a> · <a href="#servicios">Servicios</a> · <a href="#equipo">Equipo</a> · <a href="#faq">Preguntas</a></p>
+        <p style="margin:0">Av. Abraham Lincoln #789, Piantini<br>809-555-0118 · citas@clinicasonrie.example</p>
+      </div>
+    </div>
+    <div class="muestra"><span>© 2026 Clínica Sonríe. Todos los derechos reservados.</span><span>Página de muestra — negocio ficticio</span></div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/18095550118?text=Hola%20Cl%C3%ADnica%20Sonr%C3%ADe%2C%20quiero%20agendar%20una%20cita" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> WhatsApp</a>
+
+<script>
+(function(){
+"use strict";
+var WA="18095550118";
+var MOTIVOS=[
+ {id:"dolor",icono:"i-dolor",nombre:"Me duele un diente",sub:"Dolor o sensibilidad",servicio:"Evaluación de urgencia + radiografía",desc:"Te vemos el mismo día, localizamos la causa del dolor con radiografía digital y te aliviamos en la misma visita. El tratamiento definitivo se presupuesta cerrado antes de empezar.",duracion:"40 min",precio:"RD$800",urgencia:"Hoy mismo",color:"#ffe9e4"},
+ {id:"limpieza",icono:"i-brillo",nombre:"Limpieza",sub:"Control y sarro",servicio:"Limpieza profunda + evaluación",desc:"Removemos sarro y manchas, pulimos tus dientes y revisamos encías y caries. Sales con la boca fresca y un plan de cuidado simple para la casa.",duracion:"45 min",precio:"RD$1,500",urgencia:"Programada",color:"#e2f6f5"},
+ {id:"brackets",icono:"i-brackets",nombre:"Brackets",sub:"Enderezar dientes",servicio:"Evaluación de ortodoncia",desc:"Estudio completo con radiografías y fotos para diseñar tu plan de brackets metálicos, estéticos o alineadores invisibles, con cuotas mensuales sin interés.",duracion:"60 min",precio:"RD$1,000",urgencia:"Programada",color:"#e8f2fd"},
+ {id:"blanqueamiento",icono:"i-sol",nombre:"Blanqueamiento",sub:"Dientes más blancos",servicio:"Blanqueamiento láser en clínica",desc:"Aclara varios tonos en una sola sesión, con protección de encías y gel de baja sensibilidad. Incluye limpieza previa para un resultado parejo.",duracion:"75 min",precio:"RD$6,500",urgencia:"Programada",color:"#fdf3d8"},
+ {id:"implante",icono:"i-implante",nombre:"Implante",sub:"Me falta un diente",servicio:"Evaluación de implantología",desc:"Tomografía y planificación digital para reemplazar tu diente perdido con un implante de titanio y corona natural. Presupuesto por etapas, sin sorpresas.",duracion:"60 min",precio:"RD$1,500",urgencia:"Programada",color:"#e6f0ff"},
+ {id:"ninos",icono:"i-nino",nombre:"Es para mi niño/a",sub:"Odontopediatría",servicio:"Primera visita infantil sin miedo",desc:"Revisión jugando, limpieza suave y flúor, con la Dra. Paredes. Los padres entran a la consulta y reciben guía de cepillado y alimentación.",duracion:"35 min",precio:"RD$1,200",urgencia:"Programada",color:"#fdeef4"}
+];
+var SERVICIOS=[
+ {icono:"i-brillo",bg:"#e2f6f5",color:"#07838c",nombre:"Limpieza profunda",desc:"Sarro, manchas y pulido con ultrasonido. La base de una boca sana, cada 6 meses.",precio:"RD$1,500"},
+ {icono:"i-diente",bg:"#e8f2fd",color:"#2b7de0",nombre:"Resinas (empastes)",desc:"Restauraciones del color de tu diente, sin metal y en una sola visita.",precio:"RD$1,800"},
+ {icono:"i-brackets",bg:"#e6f0ff",color:"#2b7de0",nombre:"Brackets",desc:"Metálicos, estéticos o alineadores invisibles, con cuotas mensuales sin interés.",precio:"RD$3,500/mes"},
+ {icono:"i-sol",bg:"#fdf3d8",color:"#c98a12",nombre:"Blanqueamiento láser",desc:"Varios tonos más blanco en una sesión, con gel de baja sensibilidad.",precio:"RD$6,500"},
+ {icono:"i-implante",bg:"#e2f6f5",color:"#07838c",nombre:"Implantes dentales",desc:"Titanio + corona de zirconio con planificación digital y garantía escrita.",precio:"RD$38,000"},
+ {icono:"i-nino",bg:"#fdeef4",color:"#d14d7e",nombre:"Odontopediatría",desc:"Limpieza, flúor, sellantes y ortodoncia interceptiva para los más pequeños.",precio:"RD$1,200"}
+];
+var motivosEl=document.getElementById("motivos");
+var actual=MOTIVOS[1], turno="en la mañana";
+function actualizar(){
+  document.getElementById("rTag").textContent="Recomendado · "+actual.nombre;
+  document.getElementById("rTitulo").textContent=actual.servicio;
+  document.getElementById("rDesc").textContent=actual.desc;
+  document.getElementById("rDuracion").textContent=actual.duracion;
+  document.getElementById("rPrecio").textContent=actual.precio;
+  document.getElementById("rUrgencia").textContent=actual.urgencia;
+  var msg="Hola Clínica Sonríe, mi motivo es: "+actual.nombre.toLowerCase()+". Quiero agendar "+actual.servicio.toLowerCase()+" ("+actual.precio+" desde), preferiblemente "+turno+". ¿Qué días tienen disponibles?";
+  document.getElementById("waCita").href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);
+  document.getElementById("waTexto").textContent="Agendar "+turno+" por WhatsApp";
+  Array.prototype.forEach.call(motivosEl.children,function(b){
+    b.setAttribute("aria-pressed",b.dataset.id===actual.id?"true":"false");
+  });
+}
+MOTIVOS.forEach(function(m){
+  var b=document.createElement("button");
+  b.type="button";b.className="motivo";b.dataset.id=m.id;b.setAttribute("aria-pressed","false");
+  b.innerHTML='<span class="ic" style="background:'+m.color+'"><svg><use href="#'+m.icono+'"/></svg></span><b>'+m.nombre+'</b><small>'+m.sub+'</small>';
+  b.addEventListener("click",function(){actual=m;actualizar();});
+  motivosEl.appendChild(b);
+});
+Array.prototype.forEach.call(document.querySelectorAll("#turno button"),function(b){
+  b.addEventListener("click",function(){
+    turno=b.dataset.turno;
+    Array.prototype.forEach.call(document.querySelectorAll("#turno button"),function(x){x.setAttribute("aria-pressed",x===b?"true":"false");});
+    actualizar();
+  });
+});
+actualizar();
+
+var grid=document.getElementById("serviciosGrid");
+SERVICIOS.forEach(function(s){
+  var a=document.createElement("article");a.className="serv reveal";
+  a.innerHTML='<span class="ic" style="background:'+s.bg+';color:'+s.color+'"><svg><use href="#'+s.icono+'"/></svg></span><h3>'+s.nombre+'</h3><p>'+s.desc+'</p><div class="precio"><small>Precio desde</small><b>'+s.precio+'</b></div>';
+  grid.appendChild(a);
+});
+
+if("IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.1});
+  document.querySelectorAll(".reveal").forEach(function(el){io.observe(el);});
+}else{document.querySelectorAll(".reveal").forEach(function(el){el.classList.add("in");});}
+})();
+</script>
+</body>
+</html>
