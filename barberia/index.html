@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Navaja &amp; Honor — Barbería en Santo Domingo</title>
+<meta name="description" content="Barbería premium en Piantini, Santo Domingo. Cortes, barba y diseño. Reserva tu silla por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b09;--panel:#161310;--panel2:#1e1a15;--gold:#c9a24b;--gold2:#e8c97a;--cream:#f3ead8;--muted:#b8ab93;--line:rgba(201,162,75,.28);--wa:#25d366}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:hidden}
+body{background:var(--bg);color:var(--cream);font-family:Inter,system-ui,sans-serif;line-height:1.6}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92%);margin:0 auto}
+h1,h2,h3,.bebas{font-family:"Bebas Neue",sans-serif;font-weight:400;letter-spacing:.04em;line-height:.95}
+.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.32em;font-size:.72rem;font-weight:700}
+section{padding:84px 0}
+.sec-head{margin-bottom:40px}
+.sec-head h2{font-size:clamp(2.6rem,7vw,4.4rem);margin-top:10px}
+.sec-head h2 em{font-style:normal;color:var(--gold)}
+.sec-head p{color:var(--muted);max-width:560px;margin-top:12px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;background:linear-gradient(rgba(12,11,9,.92),rgba(12,11,9,.75));backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{font-family:"Bebas Neue";font-size:1.55rem;letter-spacing:.08em}
+.logo span{color:var(--gold)}
+.logo small{display:block;font-family:Inter;font-size:.58rem;letter-spacing:.42em;color:var(--muted);text-transform:uppercase}
+.nav-links{display:none;gap:28px;font-size:.85rem;font-weight:600}
+.nav-links a:hover{color:var(--gold2)}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--gold);color:#171207;font-weight:800;padding:13px 24px;border-radius:2px;border:1px solid var(--gold);cursor:pointer;font-size:.95rem;transition:.25s}
+.btn:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--cream);border-color:rgba(243,234,216,.4)}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold2)}
+.btn.small{padding:10px 18px;font-size:.85rem}
+.btn:disabled{opacity:.35;cursor:not-allowed;transform:none}
+.btn.wa{background:var(--wa);border-color:var(--wa);color:#062b16;width:100%;justify-content:center;font-size:1.02rem;padding:16px}
+/* hero */
+.hero{min-height:100svh;display:flex;align-items:flex-end;position:relative;padding:130px 0 0;background:url("assets/hero.jpg") center 30%/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,11,9,.94) 8%,rgba(12,11,9,.55) 55%,rgba(12,11,9,.25)),linear-gradient(0deg,var(--bg) 2%,transparent 45%)}
+.hero .wrap{position:relative;z-index:2}
+.hero h1{font-size:clamp(4.2rem,15vw,10.5rem);margin:14px 0 6px;text-shadow:0 6px 40px rgba(0,0,0,.6)}
+.hero h1 .amp{color:var(--gold)}
+.hero .tag{font-size:clamp(1.02rem,2.6vw,1.3rem);color:#e6dbc4;max-width:520px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 44px}
+.hero-strip{border-top:1px solid var(--line);background:rgba(12,11,9,.72);backdrop-filter:blur(6px)}
+.hero-strip .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:0}
+.strip-item{padding:18px 14px 18px 18px;border-right:1px solid var(--line)}
+.strip-item:last-child{border-right:0}.strip-item:first-child{padding-left:0}
+.strip-item b{font-family:"Bebas Neue";font-size:1.5rem;color:var(--gold2);letter-spacing:.05em;display:block;line-height:1}
+.strip-item span{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.14em}
+/* servicios */
+.svc-grid{display:grid;gap:0;border-top:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:1fr auto;gap:6px 18px;padding:24px 10px;border-bottom:1px solid var(--line);cursor:pointer;transition:.25s;align-items:center;background:transparent;border-left:0;border-right:0;border-top:0;color:inherit;font:inherit;text-align:left;width:100%}
+.svc:hover{background:var(--panel);padding-left:20px}
+.svc h3{font-size:1.9rem}
+.svc p{color:var(--muted);font-size:.92rem;grid-column:1}
+.svc .price{font-family:"Bebas Neue";font-size:2rem;color:var(--gold2);grid-row:1/3;white-space:nowrap}
+.svc .price small{display:block;font-family:Inter;font-size:.68rem;color:var(--muted);letter-spacing:.18em;text-transform:uppercase;text-align:right}
+.svc .go{grid-column:1;color:var(--gold);font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+/* barberos */
+.barbers{display:grid;gap:22px}
+.barber{background:var(--panel);border:1px solid var(--line);overflow:hidden}
+.barber .ph{height:260px;overflow:hidden;position:relative}
+.barber .ph img{width:100%;height:100%;object-fit:cover;filter:saturate(.85);transition:.6s}
+.barber:hover .ph img{transform:scale(1.06)}
+.barber .initial{position:absolute;left:18px;bottom:-26px;width:58px;height:58px;border-radius:50%;background:var(--gold);color:#171207;font-family:"Bebas Neue";font-size:1.5rem;display:flex;align-items:center;justify-content:center;border:4px solid var(--panel);z-index:2}
+.barber .body{padding:42px 22px 24px}
+.barber h3{font-size:2rem}
+.barber .role{color:var(--gold);text-transform:uppercase;letter-spacing:.22em;font-size:.72rem;font-weight:700;margin:4px 0 10px}
+.barber p{color:var(--muted);font-size:.93rem}
+.barber .exp{margin-top:14px;font-size:.82rem;color:var(--cream);border-top:1px dashed var(--line);padding-top:12px}
+/* reserva */
+#reserva{background:linear-gradient(180deg,#100e0a,#17130d);border-block:1px solid var(--line)}
+.booking{display:grid;gap:28px}
+.steps{display:flex;gap:6px;margin-bottom:26px}
+.step-dot{flex:1;text-align:center;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding-top:12px;position:relative;font-weight:700}
+.step-dot::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:#3a332a}
+.step-dot.active{color:var(--gold2)}
+.step-dot.active::before,.step-dot.done::before{background:var(--gold)}
+.panel{display:none}
+.panel.on{display:block;animation:fade .4s ease}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1}}
+.panel h3{font-size:2.1rem;margin-bottom:6px}
+.panel .hint{color:var(--muted);font-size:.92rem;margin-bottom:20px}
+.opts{display:grid;gap:12px}
+.opt{display:flex;align-items:center;gap:16px;background:var(--panel2);border:1px solid var(--line);padding:16px 18px;cursor:pointer;text-align:left;color:inherit;font:inherit;width:100%;transition:.2s;border-radius:3px}
+.opt:hover{border-color:var(--gold)}
+.opt.sel{border-color:var(--gold);background:rgba(201,162,75,.13);box-shadow:inset 3px 0 0 var(--gold)}
+.opt .ava{width:48px;height:48px;flex:0 0 48px;border-radius:50%;background:#2b241a;color:var(--gold2);font-family:"Bebas Neue";font-size:1.25rem;display:flex;align-items:center;justify-content:center;border:1px solid var(--line)}
+.opt b{display:block;font-size:1rem}
+.opt span{color:var(--muted);font-size:.85rem}
+.opt .amt{margin-left:auto;font-family:"Bebas Neue";font-size:1.45rem;color:var(--gold2);white-space:nowrap}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px}
+.day,.slot{background:var(--panel2);border:1px solid var(--line);color:inherit;font:inherit;padding:14px 8px;cursor:pointer;text-align:center;border-radius:3px;transition:.2s}
+.day b{display:block;font-family:"Bebas Neue";font-size:1.5rem;line-height:1}
+.day span{font-size:.72rem;text-transform:uppercase;letter-spacing:.14em;color:var(--muted)}
+.day:hover,.slot:hover:not(:disabled){border-color:var(--gold)}
+.day.sel,.slot.sel{background:var(--gold);color:#171207;border-color:var(--gold)}
+.day.sel span{color:#4a3a12}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:10px}
+.slot{font-weight:700;padding:13px 6px}
+.slot:disabled{opacity:.32;cursor:not-allowed;text-decoration:line-through}
+.slot small{display:block;font-weight:500;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.slot:disabled small{color:#e08a7a;text-decoration:none}
+.book-nav{display:flex;justify-content:space-between;gap:14px;margin-top:28px}
+.err{color:#f0a08e;font-size:.88rem;min-height:1.4em;margin-top:14px;font-weight:600}
+.summary{background:#0a0907;border:1px solid var(--gold);padding:28px 24px;height:fit-content;position:relative}
+.summary::before{content:"✂";position:absolute;top:-16px;right:22px;background:#0a0907;color:var(--gold);padding:0 10px;font-size:1.2rem}
+.summary h3{font-size:2rem;margin-bottom:16px}
+.sum-row{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px dashed var(--line);font-size:.93rem}
+.sum-row span{color:var(--muted)}
+.sum-row b{text-align:right}
+.sum-total{display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:1rem}
+.sum-total b{font-family:"Bebas Neue";font-size:2.3rem;color:var(--gold2)}
+.summary input{width:100%;background:var(--panel2);border:1px solid var(--line);color:var(--cream);padding:13px 14px;font:inherit;border-radius:3px;margin-bottom:14px}
+.summary input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.summary .fine{color:var(--muted);font-size:.8rem;text-align:center;margin-top:12px}
+/* galeria */
+.gallery{display:grid;gap:16px}
+.gallery figure{overflow:hidden;position:relative;min-height:240px}
+.gallery img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;transition:.6s}
+.gallery figure:hover img{transform:scale(1.05)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 20px 16px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-family:"Bebas Neue";font-size:1.4rem;letter-spacing:.06em;z-index:2}
+/* info */
+.info-grid{display:grid;gap:22px}
+.info-card{background:var(--panel);border:1px solid var(--line);padding:30px 26px}
+.info-card h3{font-size:1.9rem;color:var(--gold2);margin-bottom:14px}
+.info-card p,.info-card li{color:var(--muted);font-size:.95rem}
+.info-card ul{list-style:none}
+.info-card li{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px dashed var(--line)}
+.info-card li b{color:var(--cream)}
+footer{border-top:1px solid var(--line);padding:44px 0 34px;text-align:center}
+footer .logo{font-size:2rem}
+footer p{color:var(--muted);font-size:.88rem;margin-top:10px}
+.sample{margin-top:20px;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:#8a7c60}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(0,0,0,.5);transition:.25s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:30px;height:30px;fill:#062b16}
+@media(min-width:760px){
+ .nav-links{display:flex}
+ .hero-strip .wrap{grid-template-columns:repeat(4,1fr)}
+ .barbers{grid-template-columns:repeat(3,1fr)}
+ .gallery{grid-template-columns:1.4fr 1fr 1fr}
+ .gallery figure{min-height:340px}
+ .info-grid{grid-template-columns:repeat(3,1fr)}
+ .opts.two{grid-template-columns:1fr 1fr}
+}
+@media(min-width:980px){
+ .booking{grid-template-columns:1.55fr 1fr;align-items:start}
+ .summary{position:sticky;top:96px}
+ section{padding:104px 0}
+}
+@media(max-width:480px){.logo{font-size:1.18rem;white-space:nowrap}.logo small{letter-spacing:.24em}.btn.small{white-space:nowrap;padding:10px 14px}.hero h1{font-size:4.4rem}.strip-item{padding-left:12px}.strip-item b{font-size:1.2rem}.svc h3{font-size:1.55rem}.svc .price{font-size:1.6rem}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#">NAVAJA <span>&amp;</span> HONOR<small>Barbería · Santo Domingo</small></a>
+    <nav class="nav-links">
+      <a href="#servicios">Servicios</a><a href="#barberos">Barberos</a><a href="#ambiente">Ambiente</a><a href="#visitanos">Visítanos</a>
+    </nav>
+    <a class="btn small" href="#reserva">Reservar silla</a>
+  </div>
+</header>
+
+<section class="hero" style="padding-top:130px">
+  <div class="wrap">
+    <p class="eyebrow">Piantini · Desde 2016</p>
+    <h1>NAVAJA<br><span class="amp">&amp;</span> HONOR</h1>
+    <p class="tag">El corte no es un trámite, es un ritual. Navaja caliente, toalla al vapor y un acabado que se nota desde la puerta.</p>
+    <div class="hero-ctas">
+      <a class="btn" href="#reserva">Reservar mi turno →</a>
+      <a class="btn ghost" href="#servicios">Ver precios</a>
+    </div>
+    <div class="hero-strip" style="margin:0 -4vw">
+      <div class="wrap">
+        <div class="strip-item"><b>RD$500</b><span>Corte clásico</span></div>
+        <div class="strip-item"><b>RD$750</b><span>Combo corte + barba</span></div>
+        <div class="strip-item"><b>3</b><span>Maestros barberos</span></div>
+        <div class="strip-item"><b>9 AM – 8 PM</b><span>Lunes a sábado</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="servicios">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">01 · La carta</p>
+      <h2>SERVICIOS <em>&amp; PRECIOS</em></h2>
+      <p>Sin sorpresas: el precio que ves es el que pagas. Toca un servicio y queda elegido en tu reserva.</p>
+    </div>
+    <div class="svc-grid reveal" id="svcList"></div>
+  </div>
+</section>
+
+<section id="barberos" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">02 · Los maestros</p>
+      <h2>ELIGE TU <em>BARBERO</em></h2>
+      <p>Cada uno con su firma. Reserva con tu favorito o prueba una mano nueva.</p>
+    </div>
+    <div class="barbers">
+      <article class="barber reveal">
+        <div class="ph"><img src="assets/ambiente1.jpg" alt="Barbero trabajando en Navaja y Honor"><div class="initial">RD</div></div>
+        <div class="body"><h3>RAFAEL DUARTE</h3><p class="role">Fundador · Clásicos</p>
+        <p>«El Maestro». Pompadour, raya al lado y afeitado tradicional con navaja y toalla caliente, como se hacía antes.</p>
+        <p class="exp">✂ 14 años de oficio · Afeitado ritual</p></div>
+      </article>
+      <article class="barber reveal">
+        <div class="ph"><img src="assets/hero.jpg" alt="Barbero haciendo un fade"><div class="initial">JM</div></div>
+        <div class="body"><h3>JEAN CARLOS MÉNDEZ</h3><p class="role">Fades &amp; diseño</p>
+        <p>Degradados quirúrgicos, diseños a pulso y líneas que duran. El favorito de los que viven de su imagen.</p>
+        <p class="exp">✂ 8 años de oficio · Skin fade y freestyle</p></div>
+      </article>
+      <article class="barber reveal">
+        <div class="ph"><img src="assets/barba.jpg" alt="Perfilado de barba con navaja"><div class="initial">LP</div></div>
+        <div class="body"><h3>LUIS FERNANDO PEÑA</h3><p class="role">Barba &amp; navaja</p>
+        <p>Perfilado, pigmentación y ritual de barba con aceites. Si tu barba habla por ti, Luis le pone la voz.</p>
+        <p class="exp">✂ 10 años de oficio · Ritual de barba</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="reserva">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">03 · Reserva</p>
+      <h2>APARTA TU <em>SILLA</em></h2>
+      <p>Cuatro pasos y listo: al final te llevamos a WhatsApp con tu reserva ya escrita. Sin filas, sin esperar.</p>
+    </div>
+    <div class="booking">
+      <div class="reveal">
+        <div class="steps" id="stepsBar">
+          <div class="step-dot active">1 · Barbero</div>
+          <div class="step-dot">2 · Servicio</div>
+          <div class="step-dot">3 · Día</div>
+          <div class="step-dot">4 · Hora</div>
+        </div>
+
+        <div class="panel on" data-panel="0">
+          <h3>¿CON QUIÉN TE CORTAS?</h3>
+          <p class="hint">Elige tu barbero de confianza.</p>
+          <div class="opts" id="barberOpts"></div>
+        </div>
+        <div class="panel" data-panel="1">
+          <h3>¿QUÉ TE HACEMOS?</h3>
+          <p class="hint">Precios en pesos dominicanos, sin cargos escondidos.</p>
+          <div class="opts two" id="svcOpts"></div>
+        </div>
+        <div class="panel" data-panel="2">
+          <h3>¿QUÉ DÍA VIENES?</h3>
+          <p class="hint">Abrimos de lunes a sábado. Los domingos, la navaja descansa.</p>
+          <div class="days" id="dayOpts"></div>
+        </div>
+        <div class="panel" data-panel="3">
+          <h3>¿A QUÉ HORA?</h3>
+          <p class="hint" id="slotHint">Horarios disponibles según tu barbero.</p>
+          <div class="slots" id="slotOpts"></div>
+        </div>
+
+        <p class="err" id="bookErr" role="alert"></p>
+        <div class="book-nav">
+          <button class="btn ghost" id="btnBack" type="button">← Atrás</button>
+          <button class="btn" id="btnNext" type="button">Continuar →</button>
+        </div>
+      </div>
+
+      <aside class="summary reveal" aria-live="polite">
+        <h3>TU RESERVA</h3>
+        <div class="sum-row"><span>Barbero</span><b id="sumBarber">—</b></div>
+        <div class="sum-row"><span>Servicio</span><b id="sumSvc">—</b></div>
+        <div class="sum-row"><span>Día</span><b id="sumDay">—</b></div>
+        <div class="sum-row"><span>Hora</span><b id="sumTime">—</b></div>
+        <div class="sum-total"><span>Total a pagar en tienda</span><b id="sumTotal">RD$0</b></div>
+        <input id="clientName" type="text" placeholder="Tu nombre (opcional)" autocomplete="name">
+        <button class="btn wa" id="btnWhats" type="button" disabled>Confirmar por WhatsApp</button>
+        <p class="fine">Te abrimos WhatsApp con el mensaje listo. Solo tienes que enviarlo.<br>También puedes llamar: 809-555-0142</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="ambiente">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">04 · El ambiente</p>
+      <h2>MADERA, CUERO <em>Y NAVAJA</em></h2>
+      <p>Café o un trago corto mientras esperas, buena música y conversación de barbería de verdad.</p>
+    </div>
+    <div class="gallery reveal">
+      <figure><img src="assets/interior.jpg" alt="Sillones de cuero de la barbería"><figcaption>LOS SILLONES</figcaption></figure>
+      <figure><img src="assets/silla.jpg" alt="Interior clásico de la barbería"><figcaption>EL SALÓN</figcaption></figure>
+      <figure><img src="assets/barba.jpg" alt="Afeitado con navaja"><figcaption>EL RITUAL</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="visitanos" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">05 · Visítanos</p>
+      <h2>HORARIO <em>&amp; UBICACIÓN</em></h2>
+    </div>
+    <div class="info-grid">
+      <div class="info-card reveal"><h3>DIRECCIÓN</h3>
+        <p>Av. Winston Churchill esq. Gustavo Mejía Ricart,<br>Piantini, Santo Domingo, R.D.</p>
+        <p style="margin-top:12px">Parqueo disponible en la plaza. A 2 minutos de BlueMall.</p></div>
+      <div class="info-card reveal"><h3>HORARIO</h3>
+        <ul>
+          <li><span>Lunes a viernes</span><b>9:00 a.m. – 8:00 p.m.</b></li>
+          <li><span>Sábado</span><b>9:00 a.m. – 7:00 p.m.</b></li>
+          <li><span>Domingo</span><b>Cerrado</b></li>
+        </ul></div>
+      <div class="info-card reveal"><h3>CONTACTO</h3>
+        <p>WhatsApp y llamadas:<br><b style="color:var(--cream);font-size:1.15rem">809-555-0142</b></p>
+        <p style="margin-top:12px">Instagram: @navajayhonor.rd<br>Respondemos en horario laboral.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="logo">NAVAJA <span>&amp;</span> HONOR</div>
+    <p>Barbería en Piantini, Santo Domingo · Lun–Sáb desde las 9:00 a.m. · 809-555-0142</p>
+    <p class="sample">Página de muestra — negocio ficticio</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/18095550142?text=Hola%20Navaja%20%26%20Honor%2C%20quiero%20reservar%20un%20turno." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg>
+</a>
+
+<script>
+const BARBERS=[
+ {id:"rafael",name:"Rafael Duarte",ini:"RD",spec:"Fundador · clásicos y afeitado ritual"},
+ {id:"jean",name:"Jean Carlos Méndez",ini:"JM",spec:"Fades, diseños y líneas"},
+ {id:"luis",name:"Luis Fernando Peña",ini:"LP",spec:"Barba, navaja y pigmentación"}
+];
+const SERVICES=[
+ {id:"corte",name:"Corte clásico",price:500,time:"40 min",desc:"Tijera y máquina, lavado y acabado con producto."},
+ {id:"barba",name:"Barba y navaja",price:350,time:"30 min",desc:"Perfilado con navaja, toalla caliente y aceite de barba."},
+ {id:"combo",name:"Combo corte + barba",price:750,time:"1 h 10 min",desc:"El ritual completo. Sales nuevo de pies a cabeza."},
+ {id:"diseno",name:"Corte con diseño",price:650,time:"55 min",desc:"Fade con diseño freestyle a pulso, líneas incluidas."},
+ {id:"afeitado",name:"Afeitado tradicional",price:450,time:"45 min",desc:"Navaja, espuma caliente y masaje facial final."},
+ {id:"infantil",name:"Corte infantil",price:400,time:"35 min",desc:"Para caballeros de 5 a 12 años, con paciencia y estilo."}
+];
+const state={barber:null,service:null,day:null,time:null,step:0};
+const $=s=>document.querySelector(s);
+const money=n=>"RD$"+n.toLocaleString("es-DO");
+
+/* servicios (carta) */
+$("#svcList").innerHTML=SERVICES.map(s=>`
+ <button class="svc" type="button" data-svc="${s.id}">
+   <h3>${s.name.toUpperCase()}</h3>
+   <span class="price">${money(s.price)}<small>${s.time}</small></span>
+   <p>${s.desc}</p>
+   <span class="go">Reservar este servicio →</span>
+ </button>`).join("");
+document.querySelectorAll("[data-svc]").forEach(b=>b.addEventListener("click",()=>{
+  pickService(b.dataset.svc); goStep(0);
+  document.getElementById("reserva").scrollIntoView({behavior:"smooth"});
+}));
+
+/* opciones barbero */
+$("#barberOpts").innerHTML=BARBERS.map(b=>`
+ <button class="opt" type="button" data-barber="${b.id}">
+   <span class="ava">${b.ini}</span>
+   <span><b>${b.name}</b><span>${b.spec}</span></span>
+ </button>`).join("");
+document.querySelectorAll("[data-barber]").forEach(b=>b.addEventListener("click",()=>{
+  state.barber=BARBERS.find(x=>x.id===b.dataset.barber);
+  state.time=null; markSel("#barberOpts",b); renderSlots(); update();
+}));
+
+/* opciones servicio */
+$("#svcOpts").innerHTML=SERVICES.map(s=>`
+ <button class="opt" type="button" data-opt-svc="${s.id}">
+   <span><b>${s.name}</b><span>${s.time}</span></span>
+   <span class="amt">${money(s.price)}</span>
+ </button>`).join("");
+document.querySelectorAll("[data-opt-svc]").forEach(b=>b.addEventListener("click",()=>pickService(b.dataset.optSvc)));
+function pickService(id){
+  state.service=SERVICES.find(x=>x.id===id);
+  document.querySelectorAll("[data-opt-svc]").forEach(el=>el.classList.toggle("sel",el.dataset.optSvc===id));
+  update();
+}
+
+/* días: próximos 8, sin domingos */
+const DAYS=["domingo","lunes","martes","miércoles","jueves","viernes","sábado"];
+const MONTHS=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+const dayList=[];
+for(let i=0;dayList.length<8&&i<14;i++){
+  const d=new Date(); d.setDate(d.getDate()+i);
+  if(d.getDay()===0) continue;
+  dayList.push(d);
+}
+$("#dayOpts").innerHTML=dayList.map((d,i)=>`
+ <button class="day" type="button" data-day="${i}">
+   <span>${i===0?"Hoy":DAYS[d.getDay()]}</span>
+   <b>${d.getDate()}</b>
+   <span>${MONTHS[d.getMonth()].slice(0,3)}</span>
+ </button>`).join("");
+document.querySelectorAll("[data-day]").forEach(b=>b.addEventListener("click",()=>{
+  state.day=dayList[+b.dataset.day]; state.time=null;
+  markSel("#dayOpts",b); renderSlots(); update();
+}));
+function dayLabel(d){return DAYS[d.getDay()]+" "+d.getDate()+" de "+MONTHS[d.getMonth()];}
+
+/* horas con algunos ocupados (determinista por barbero+día) */
+function renderSlots(){
+  const box=$("#slotOpts");
+  if(!state.barber||!state.day){
+    box.innerHTML='<p style="color:var(--muted)">Primero elige barbero y día para ver las horas libres.</p>';
+    return;
+  }
+  $("#slotHint").textContent="Horas libres de "+state.barber.name.split(" ")[0]+" el "+dayLabel(state.day)+".";
+  const sat=state.day.getDay()===6, last=sat?18:19;
+  const seed=(state.barber.id.charCodeAt(0)*7+state.day.getDate()*13+state.day.getMonth()*31);
+  let html="";
+  for(let h=9;h<=last;h++){
+    for(const m of [0,30]){
+      if(h===last&&m===30) continue;
+      const busy=((seed+h*3+m/30*5)%4===0);
+      const label=fmtTime(h,m);
+      html+=`<button class="slot" type="button" data-time="${label}" ${busy?"disabled":""}>${label}<small>${busy?"Ocupado":"Libre"}</small></button>`;
+    }
+  }
+  box.innerHTML=html;
+  box.querySelectorAll(".slot:not(:disabled)").forEach(b=>b.addEventListener("click",()=>{
+    state.time=b.dataset.time; markSel("#slotOpts",b); update();
+  }));
+}
+function fmtTime(h,m){
+  const ap=h>=12?"p.m.":"a.m."; const hh=h>12?h-12:h;
+  return hh+":"+(m===0?"00":"30")+" "+ap;
+}
+function markSel(scope,btn){
+  document.querySelectorAll(scope+" .sel").forEach(el=>el.classList.remove("sel"));
+  btn.classList.add("sel");
+}
+
+/* navegación de pasos */
+const NEED=[["barber","Elige un barbero para continuar."],["service","Elige un servicio para continuar."],["day","Elige el día de tu visita."],["time","Elige una hora disponible."]];
+function goStep(n){
+  state.step=Math.max(0,Math.min(3,n));
+  document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("on",+p.dataset.panel===state.step));
+  document.querySelectorAll(".step-dot").forEach((d,i)=>{
+    d.classList.toggle("active",i===state.step);
+    d.classList.toggle("done",i<state.step);
+  });
+  $("#btnBack").style.visibility=state.step===0?"hidden":"visible";
+  $("#btnNext").textContent=state.step===3?"Revisar reserva ✓":"Continuar →";
+  $("#bookErr").textContent="";
+}
+$("#btnBack").addEventListener("click",()=>goStep(state.step-1));
+$("#btnNext").addEventListener("click",()=>{
+  const [key,msg]=NEED[state.step];
+  if(!state[key]){$("#bookErr").textContent=msg;return;}
+  if(state.step<3) goStep(state.step+1);
+  else document.querySelector(".summary").scrollIntoView({behavior:"smooth",block:"center"});
+});
+
+/* resumen + WhatsApp */
+function update(){
+  $("#sumBarber").textContent=state.barber?state.barber.name:"—";
+  $("#sumSvc").textContent=state.service?state.service.name:"—";
+  $("#sumDay").textContent=state.day?dayLabel(state.day):"—";
+  $("#sumTime").textContent=state.time||"—";
+  $("#sumTotal").textContent=money(state.service?state.service.price:0);
+  $("#btnWhats").disabled=!(state.barber&&state.service&&state.day&&state.time);
+}
+$("#btnWhats").addEventListener("click",()=>{
+  const name=$("#clientName").value.trim();
+  const lines=[
+    "Hola Navaja & Honor, quiero reservar un turno.",
+    name?("Nombre: "+name):null,
+    "Barbero: "+state.barber.name,
+    "Servicio: "+state.service.name+" ("+money(state.service.price)+")",
+    "Día: "+dayLabel(state.day),
+    "Hora: "+state.time
+  ].filter(Boolean).join("\n");
+  window.open("https://wa.me/18095550142?text="+encodeURIComponent(lines),"_blank");
+});
+renderSlots(); update(); goStep(0);
+
+/* animaciones al scroll */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
