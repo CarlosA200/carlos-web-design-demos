@@ -1,0 +1,247 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ferretería La Llave — Herramientas y materiales en Santo Domingo</title>
+<meta name="description" content="Busca herramientas, pintura, plomería y electricidad. Arma tu pedido y recógelo o te lo llevamos.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+:root{--grafito:#23272c;--grafito2:#31373f;--naranja:#f26419;--naranja2:#d14e0a;--fondo:#f2f3f4;--tinta:#1d2126;--gris:#68707a;--linea:#dde1e5;--verde:#1e8e4f}
+body{font-family:Archivo,system-ui,sans-serif;background:var(--fondo);color:var(--tinta);line-height:1.55;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92%);margin:auto}
+header{position:sticky;top:0;z-index:60;background:var(--grafito);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0}
+.logo{font-weight:900;font-size:1.12rem;white-space:nowrap;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+.logo i{background:var(--naranja);width:36px;height:36px;border-radius:8px;display:grid;place-items:center;font-style:normal;font-size:1.1rem}
+.logo span{color:var(--naranja)}
+.nav nav{display:none;gap:26px;font-weight:600;font-size:.95rem;color:#c8ced6}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--naranja);color:#fff;font-weight:800;padding:13px 24px;border-radius:10px;border:0;cursor:pointer;font-size:.98rem;transition:background .2s}
+.btn:hover{background:var(--naranja2)}
+.hero{background:var(--grafito);color:#fff;padding:44px 0 0;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 46px,#ffffff08 46px 48px)}
+.hero .wrap{position:relative;display:grid;gap:32px;grid-template-columns:minmax(0,1fr)}.hero .wrap>*{min-width:0}
+.kicker{font-family:"IBM Plex Mono",monospace;letter-spacing:.18em;text-transform:uppercase;font-size:.74rem;color:var(--naranja)}
+h1{font-size:clamp(2.5rem,9vw,4.8rem);font-weight:900;line-height:1.02;letter-spacing:-.02em;margin:14px 0}
+h1 span{color:var(--naranja)}
+.lead{color:#c8ced6;font-size:1.08rem;max-width:32rem}
+.buscador-grande{display:flex;background:#fff;border-radius:14px;padding:6px;margin-top:26px;max-width:34rem}
+.buscador-grande input{flex:1;min-width:0;border:0;font:inherit;font-weight:600;padding:12px 14px;color:var(--tinta);outline:none}
+.buscador-grande button{flex:0 0 auto}
+.ventajas{display:flex;flex-wrap:wrap;gap:10px 24px;margin:22px 0 40px;font-weight:700;font-size:.94rem}
+.ventajas span::before{content:"▸ ";color:var(--naranja)}
+.hero-foto img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:18px 18px 0 0}
+section{padding:60px 0}
+.sec-head{margin-bottom:26px}
+h2{font-size:clamp(1.9rem,6.5vw,3rem);font-weight:900;letter-spacing:-.02em;margin-top:8px}
+h2 span{color:var(--naranja)}
+.controles{display:grid;gap:14px;margin-bottom:24px}
+.buscador{display:flex;align-items:center;gap:10px;background:#fff;border:2px solid var(--linea);border-radius:12px;padding:0 16px}
+.buscador input{flex:1;min-width:0;border:0;font:inherit;font-weight:600;padding:15px 0;outline:none}
+.cats{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+.cats::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;background:#fff;border:2px solid var(--linea);padding:9px 18px;border-radius:999px;cursor:pointer;font-family:inherit;font-weight:800;color:var(--tinta)}
+.chip[aria-pressed="true"]{background:var(--grafito);border-color:var(--grafito);color:#fff}
+.conteo{color:var(--gris);font-weight:600;margin-bottom:16px}
+.grid{display:grid;gap:16px}
+.prod{background:#fff;border:1px solid var(--linea);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:6px}
+.prod .cat{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--naranja2);font-weight:600}
+.prod h3{font-size:1.18rem;font-weight:800;line-height:1.25}
+.prod p{color:var(--gris);font-size:.92rem}
+.stock{font-size:.84rem;font-weight:800}
+.stock.ok{color:var(--verde)}.stock.poco{color:var(--naranja2)}
+.fila{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:12px}
+.precio{font-size:1.4rem;font-weight:900}
+.precio small{font-size:.8rem;color:var(--gris);font-weight:700}
+.add{background:var(--grafito);color:#fff;border:0;font-weight:800;padding:10px 16px;border-radius:10px;cursor:pointer;font-family:inherit}
+.add:hover{background:var(--naranja)}
+.sin{grid-column:1/-1;text-align:center;color:var(--gris);padding:44px 12px;background:#fff;border:1px dashed var(--linea);border-radius:16px}
+.duo{display:grid;gap:16px}
+.duo figure{position:relative;overflow:hidden;border-radius:18px}
+.duo img{width:100%;height:100%;aspect-ratio:16/10;object-fit:cover}
+.duo figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 20px 16px;background:linear-gradient(transparent,#14171bd9);color:#fff;font-weight:800;font-size:1.15rem}
+.pedido{background:var(--grafito);color:#fff;border-radius:20px;padding:30px 24px;display:grid;gap:24px}
+.pedido h2{color:#fff}.pedido p{color:#c8ced6;max-width:32rem}
+.resumen{background:var(--grafito2);border-radius:14px;padding:20px;display:grid;gap:8px}
+.linea{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #454d57}
+.linea b{display:block;font-size:.97rem}.linea span{color:#aeb6c0;font-size:.86rem}
+.qty{display:flex;align-items:center;gap:9px}
+.qty button{width:30px;height:30px;border-radius:8px;border:0;background:#454d57;color:#fff;cursor:pointer;font-size:1rem;font-weight:800}
+.vacio{color:#aeb6c0;font-style:italic;padding:8px 0}
+.total{display:flex;justify-content:space-between;align-items:center;padding-top:14px;font-weight:800}
+.total b{font-size:1.8rem;color:var(--naranja)}
+.pedido .btn{justify-content:center;width:100%}
+.pedido .btn:disabled{opacity:.45;cursor:not-allowed}
+.nota{font-size:.86rem;color:#aeb6c0}
+footer{padding:34px 0 46px;text-align:center;color:var(--gris)}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media(min-width:860px){
+ .nav nav{display:flex}
+ .hero .wrap{grid-template-columns:1.05fr .95fr;align-items:end}
+ .hero-foto img{aspect-ratio:4/3.4}
+ .controles{grid-template-columns:1fr auto;align-items:center}
+ .grid{grid-template-columns:repeat(3,1fr)}
+ .duo{grid-template-columns:1fr 1fr}
+ .pedido{grid-template-columns:1fr 1fr;padding:44px;align-items:start}
+}
+</style></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="#"><i>🔧</i>Ferretería <span>La Llave</span></a>
+<nav><a href="#catalogo">Catálogo</a><a href="#tienda">La tienda</a><a href="#pedido">Mi pedido</a></nav>
+<a class="btn" href="#pedido" style="padding:10px 14px;white-space:nowrap">Ver pedido <span id="contadorNav"></span></a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<div>
+<span class="kicker">Ferretería y materiales · Villa Mella</span>
+<h1>Lo que buscas, <span>aquí está.</span> Y al precio justo.</h1>
+<p class="lead">Más de 8,000 productos en tienda: herramientas, pintura, plomería, electricidad y construcción. Busca, arma tu pedido y recógelo en 30 minutos.</p>
+<form class="buscador-grande" id="formHero">
+<input id="qHero" type="search" placeholder="Busca: taladro, pintura, tubo PVC…" aria-label="Buscar producto">
+<button class="btn" type="submit">Buscar</button>
+</form>
+<div class="ventajas"><span>Recoge en 30 min</span><span>Delivery en la zona</span><span>Crédito a contratistas</span></div>
+</div>
+<div class="hero-foto"><img src="assets/hero.jpg" alt="Pasillo de ferretería con herramientas y cajas"></div>
+</div></div>
+
+<section id="catalogo"><div class="wrap">
+<div class="sec-head reveal"><span class="kicker">Catálogo en línea</span><h2>Busca y arma <span>tu pedido</span></h2></div>
+<div class="controles">
+<label class="buscador">🔎<input id="q" type="search" placeholder="Escribe el nombre del producto…" aria-label="Buscar en el catálogo"></label>
+<div class="cats" id="cats">
+<button class="chip" data-valor="todas" aria-pressed="true">Todas</button>
+<button class="chip" data-valor="herramientas" aria-pressed="false">Herramientas</button>
+<button class="chip" data-valor="pintura" aria-pressed="false">Pintura</button>
+<button class="chip" data-valor="plomeria" aria-pressed="false">Plomería</button>
+<button class="chip" data-valor="electricidad" aria-pressed="false">Electricidad</button>
+<button class="chip" data-valor="construccion" aria-pressed="false">Construcción</button>
+</div>
+</div>
+<p class="conteo" id="conteo"></p>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="tienda" style="padding-top:0"><div class="wrap">
+<div class="duo reveal">
+<figure><img src="assets/pasillo.jpg" alt="Estanterías de herramientas en la ferretería"><figcaption>Pasillos ordenados, encuentras todo rápido</figcaption></figure>
+<figure><img src="assets/taladro.jpg" alt="Taladro inalámbrico sobre banco de trabajo"><figcaption>Probamos la herramienta contigo antes de venderla</figcaption></figure>
+</div>
+</div></section>
+
+<section id="pedido" style="padding-top:0"><div class="wrap">
+<div class="pedido reveal">
+<div>
+<span class="kicker">Tu pedido</span>
+<h2>Listo para recoger o entregar</h2>
+<p>Envíanos tu lista por WhatsApp y te confirmamos existencias y total final. Pagas al recoger o al recibir, en efectivo o transferencia.</p>
+<p class="nota" style="margin-top:16px">🛵 Delivery RD$200 en Villa Mella y zonas cercanas · Gratis en pedidos desde RD$5,000.</p>
+<p class="nota" style="margin-top:8px">🏗️ ¿Eres contratista? Pregunta por precios de mayoreo y crédito a 15 días.</p>
+</div>
+<div class="resumen">
+<div id="resumen"><p class="vacio">Tu pedido está vacío. Añade productos desde el catálogo.</p></div>
+<div class="total"><span>Total estimado</span><b id="total">RD$0</b></div>
+<button class="btn" id="btnPedido" disabled>Enviar pedido por WhatsApp</button>
+</div>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<p><b>Ferretería La Llave</b> · Av. ficticia 77, Villa Mella, Santo Domingo Norte · WhatsApp 809-555-0155 · Lun–Sáb 7:30 a. m.–6:30 p. m.</p>
+<p style="margin-top:6px;font-size:.82rem">Página de muestra — negocio ficticio</p>
+</div></footer>
+
+<script>
+const WA="18095550155";
+const productos=[
+{id:1,nombre:"Taladro inalámbrico 20V",cat:"herramientas",catTxt:"Herramientas",desc:"2 baterías, maletín y 32 accesorios.",precio:4850,stock:14},
+{id:2,nombre:"Juego de llaves combinadas 14 pzas",cat:"herramientas",catTxt:"Herramientas",desc:"Cromo vanadio, de 8 a 24 mm, estuche enrollable.",precio:1975,stock:22},
+{id:3,nombre:"Martillo de uña 16 oz",cat:"herramientas",catTxt:"Herramientas",desc:"Mango de fibra de vidrio, agarre antideslizante.",precio:640,stock:40},
+{id:4,nombre:"Pintura acrílica blanca galón",cat:"pintura",catTxt:"Pintura",desc:"Interior/exterior, acabado mate lavable.",precio:1350,stock:60},
+{id:5,nombre:"Rodillo antigoteo 9\" + bandeja",cat:"pintura",catTxt:"Pintura",desc:"Felpa de microfibra para paredes lisas.",precio:385,stock:35},
+{id:6,nombre:"Tubo PVC 1/2\" × 6 m",cat:"plomeria",catTxt:"Plomería",desc:"Presión 315 PSI, para agua potable.",precio:420,stock:120},
+{id:7,nombre:"Llave de paso de bola 1/2\"",cat:"plomeria",catTxt:"Plomería",desc:"Bronce niquelado, rosca hembra.",precio:310,stock:8},
+{id:8,nombre:"Kit de reparación de inodoro",cat:"plomeria",catTxt:"Plomería",desc:"Válvula de llenado, sapo y empaques.",precio:890,stock:18},
+{id:9,nombre:"Cable THHN #12 rollo 100 m",cat:"electricidad",catTxt:"Electricidad",desc:"Cobre, 600V, varios colores.",precio:3950,stock:12},
+{id:10,nombre:"Bombillo LED 12W luz cálida",cat:"electricidad",catTxt:"Electricidad",desc:"Equivale a 100W, rosca E27, pack de 4.",precio:560,stock:75},
+{id:11,nombre:"Breaker 20A un polo",cat:"electricidad",catTxt:"Electricidad",desc:"Para panel residencial estándar.",precio:475,stock:30},
+{id:12,nombre:"Cemento gris 42.5 kg",cat:"construccion",catTxt:"Construcción",desc:"Uso general, precio por funda.",precio:485,stock:200},
+{id:13,nombre:"Varilla corrugada 3/8\" × 6 m",cat:"construccion",catTxt:"Construcción",desc:"Grado 60, precio por unidad.",precio:395,stock:150},
+{id:14,nombre:"Bloque de 6\" (unidad)",cat:"construccion",catTxt:"Construcción",desc:"Precio especial desde 500 unidades.",precio:52,stock:900},
+{id:15,nombre:"Cinta métrica 8 m",cat:"herramientas",catTxt:"Herramientas",desc:"Carcasa de goma, freno y clip de cinturón.",precio:450,stock:5}
+];
+const fmt=n=>"RD$"+n.toLocaleString("es-DO");
+const pedido=new Map();
+let cat="todas",texto="";
+const normaliza=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+function pintar(){
+  const q=normaliza(texto.trim());
+  const lista=productos.filter(p=>(cat==="todas"||p.cat===cat)&&(!q||normaliza(p.nombre+" "+p.desc).includes(q)));
+  document.getElementById("conteo").textContent=lista.length===1?"1 producto encontrado":lista.length+" productos encontrados";
+  const grid=document.getElementById("grid");
+  if(!lista.length){
+    grid.innerHTML='<p class="sin">No encontramos «'+texto+'» en el catálogo en línea.<br>Seguro lo tenemos en tienda: pregúntanos por WhatsApp al 809-555-0155.</p>';
+    return;
+  }
+  grid.innerHTML=lista.map(p=>
+    '<article class="prod"><span class="cat">'+p.catTxt+'</span><h3>'+p.nombre+'</h3><p>'+p.desc+'</p>'+
+    '<span class="stock '+(p.stock<=8?"poco":"ok")+'">'+(p.stock<=8?"⚠ Quedan "+p.stock:"✓ En existencia")+'</span>'+
+    '<div class="fila"><span class="precio">'+fmt(p.precio)+'</span>'+
+    '<button class="add" data-add="'+p.id+'">Añadir +</button></div></article>'
+  ).join("");
+}
+function pintarPedido(){
+  const cont=document.getElementById("resumen");
+  const btn=document.getElementById("btnPedido");
+  const unidades=[...pedido.values()].reduce((a,b)=>a+b,0);
+  document.getElementById("contadorNav").textContent=unidades?"("+unidades+")":"";
+  if(!pedido.size){
+    cont.innerHTML='<p class="vacio">Tu pedido está vacío. Añade productos desde el catálogo.</p>';
+    document.getElementById("total").textContent="RD$0";btn.disabled=true;return;
+  }
+  let total=0;
+  cont.innerHTML=[...pedido].map(([id,cant])=>{
+    const p=productos.find(x=>x.id===id);total+=p.precio*cant;
+    return '<div class="linea"><div><b>'+p.nombre+'</b><span>'+fmt(p.precio)+' c/u</span></div>'+
+    '<div class="qty"><button type="button" data-menos="'+id+'" aria-label="Quitar uno">−</button><b>'+cant+'</b>'+
+    '<button type="button" data-mas="'+id+'" aria-label="Añadir uno">+</button></div></div>';
+  }).join("");
+  document.getElementById("total").textContent=fmt(total);
+  btn.disabled=false;
+}
+document.getElementById("grid").addEventListener("click",e=>{
+  const b=e.target.closest("[data-add]");if(!b)return;
+  const id=+b.dataset.add;pedido.set(id,(pedido.get(id)||0)+1);pintarPedido();
+  b.textContent="✓ Añadido";setTimeout(()=>b.textContent="Añadir +",900);
+});
+document.getElementById("resumen").addEventListener("click",e=>{
+  const mas=e.target.closest("[data-mas]"),menos=e.target.closest("[data-menos]");
+  if(mas){const id=+mas.dataset.mas;pedido.set(id,pedido.get(id)+1)}
+  if(menos){const id=+menos.dataset.menos;const c=pedido.get(id)-1;c<=0?pedido.delete(id):pedido.set(id,c)}
+  if(mas||menos)pintarPedido();
+});
+document.getElementById("q").addEventListener("input",e=>{texto=e.target.value;pintar()});
+document.getElementById("cats").addEventListener("click",e=>{
+  const b=e.target.closest(".chip");if(!b)return;
+  document.querySelectorAll("#cats .chip").forEach(c=>c.setAttribute("aria-pressed","false"));
+  b.setAttribute("aria-pressed","true");cat=b.dataset.valor;pintar();
+});
+document.getElementById("formHero").addEventListener("submit",e=>{
+  e.preventDefault();
+  texto=document.getElementById("qHero").value;
+  document.getElementById("q").value=texto;pintar();
+  document.getElementById("catalogo").scrollIntoView({behavior:"smooth"});
+});
+document.getElementById("btnPedido").addEventListener("click",()=>{
+  let total=0;const lineas=[...pedido].map(([id,cant])=>{
+    const p=productos.find(x=>x.id===id);total+=p.precio*cant;
+    return "• "+cant+" × "+p.nombre+" — "+fmt(p.precio*cant);
+  });
+  const msg="Hola Ferretería La Llave, quiero hacer este pedido:\n"+lineas.join("\n")+
+    "\nTotal estimado: "+fmt(total)+"\n¿Me confirman existencias? Lo recojo en tienda.";
+  window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg),"_blank");
+});
+pintar();pintarPedido();
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script></body></html>
