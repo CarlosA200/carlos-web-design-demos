@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casa Brisa Serena — Hotel boutique en Las Terrenas</title>
+<meta name="description" content="Hotel boutique ficticio frente al mar en Las Terrenas, Samaná. Reserva tu estadía por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Jost,sans-serif;background:#f6efe1;color:#173a40;overflow-x:hidden;line-height:1.55}
+img{max-width:100%;display:block}a{color:inherit}
+.top{position:absolute;inset:0 0 auto;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:20px clamp(18px,5vw,64px);color:#fff}
+.logo{font-family:"Playfair Display",serif;font-size:1.35rem;letter-spacing:.04em}.logo small{display:block;font-family:Jost;font-size:.62rem;letter-spacing:.42em;text-transform:uppercase}
+.top nav{display:none;gap:30px;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}.top .tel{border:1px solid #ffffff88;padding:8px 16px;border-radius:99px;text-decoration:none;font-size:.85rem}
+.hero{min-height:100svh;position:relative;display:flex;align-items:flex-end;color:#fff}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0d3b4255,#0d3b4200 40%,#0d3b42d9)}
+.hero-in{position:relative;z-index:2;padding:120px clamp(18px,5vw,64px) 150px;max-width:820px}
+.eyebrow{letter-spacing:.4em;text-transform:uppercase;font-size:.72rem;color:#e8cf9f}
+h1{font-family:"Playfair Display",serif;font-weight:500;font-size:clamp(2.7rem,9vw,5.6rem);line-height:1.02;margin:14px 0}
+h1 em{color:#e8cf9f}
+.hero p{max-width:520px;font-weight:300;font-size:1.08rem}
+.book{position:relative;z-index:3;margin:-104px clamp(14px,5vw,64px) 0;background:#fffdf7;border-radius:6px;box-shadow:0 30px 60px #0d3b4233;padding:26px}
+.book h2{font-family:"Playfair Display",serif;font-weight:500;font-size:1.5rem;margin-bottom:16px}
+.grid{display:grid;gap:14px}label{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#7a6a4d;display:grid;gap:6px}
+input,select{font:inherit;font-size:1rem;padding:12px;border:1px solid #ddd0b4;border-radius:4px;background:#fff;color:#173a40;width:100%}
+.check{display:flex;align-items:center;gap:10px;text-transform:none;letter-spacing:0;font-size:.95rem;color:#173a40}.check input{width:auto}
+.total{background:#0d3b42;color:#f6efe1;border-radius:4px;padding:16px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.total b{font-family:"Playfair Display",serif;font-size:1.7rem;color:#e8cf9f}.total span{font-size:.9rem;opacity:.85}
+.btn{background:#c08a3e;color:#fff;text-decoration:none;padding:14px 24px;border-radius:99px;font-weight:600;letter-spacing:.06em;display:inline-block;text-align:center}
+.btn:hover{background:#a87630}.err{color:#b03a2e;font-size:.9rem;min-height:1.2em}
+section{padding:clamp(56px,9vw,110px) clamp(18px,5vw,64px)}
+.sec-head{max-width:640px;margin-bottom:40px}.sec-head h2{font-family:"Playfair Display",serif;font-weight:500;font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:10px 0}
+.rooms{display:grid;gap:26px}
+.room{background:#fffdf7;border:1px solid #e7dbc0;display:grid;overflow:hidden}
+.room img{height:240px;width:100%;object-fit:cover}.room .in{padding:26px}
+.room h3{font-family:"Playfair Display",serif;font-size:1.6rem;font-weight:500}
+.price{color:#c08a3e;font-weight:600;margin:8px 0}.room ul{list-style:none;padding:0;color:#5c6b6a;font-size:.95rem}
+.room li::before{content:"— "}
+.exp{background:#0d3b42;color:#f6efe1;display:grid;gap:34px}
+.exp img{border-radius:160px 160px 6px 6px;height:420px;width:100%;object-fit:cover}
+.exp h2{font-family:"Playfair Display",serif;font-weight:500;font-size:clamp(2rem,6vw,3.2rem);line-height:1.12}
+.amen{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+.amen div{border-top:1px solid #ffffff33;padding-top:12px}.amen b{color:#e8cf9f;font-family:"Playfair Display",serif;font-size:1.25rem;display:block}
+.quote{text-align:center;max-width:760px;margin:auto}
+.quote p{font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(1.4rem,4.5vw,2.1rem);line-height:1.4}
+.stars{color:#c08a3e;letter-spacing:.4em;margin-bottom:18px}
+footer{background:#092a30;color:#cfd8d2;padding:44px clamp(18px,5vw,64px);display:grid;gap:14px;font-size:.92rem}
+footer .logo{color:#fff}.muestra{opacity:.6;font-size:.8rem}
+.reveal{opacity:0;transform:translateY(26px);transition:.8s ease}.reveal.on{opacity:1;transform:none}
+@media(min-width:820px){.top nav{display:flex}.grid{grid-template-columns:repeat(4,1fr)}.book .grid{grid-template-columns:1fr 1fr 1fr 1.4fr}.total{grid-column:1/-1}
+.rooms{grid-template-columns:1fr 1fr 1fr}.exp{grid-template-columns:1fr 1fr;align-items:center}footer{grid-template-columns:2fr 1fr 1fr}}
+</style></head><body>
+<header class="top"><div class="logo">Casa Brisa Serena<small>Las Terrenas · Samaná</small></div>
+<nav><a href="#habitaciones">Habitaciones</a><a href="#experiencia">Experiencia</a><a href="#reservar">Reservar</a></nav>
+<a class="tel" href="https://wa.me/18095550141" target="_blank" rel="noopener">809-555-0141</a></header>
+
+<div class="hero"><img src="assets/foto1.jpg" alt="Piscina rodeada de palmeras en un hotel boutique caribeño">
+<div class="hero-in"><p class="eyebrow">Hotel boutique · Frente al mar</p>
+<h1>Despierta con la <em>brisa</em> de Samaná</h1>
+<p>Doce habitaciones entre jardines tropicales, desayuno criollo bajo las palmas y la playa a dos minutos caminando. Sin prisa, sin ruido: solo el Caribe como debe ser.</p></div></div>
+
+<div class="book" id="reservar"><h2>Reserva tu estadía</h2>
+<div class="grid">
+<label>Llegada<input type="date" id="checkin"></label>
+<label>Salida<input type="date" id="checkout"></label>
+<label>Huéspedes<select id="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select></label>
+<label>Habitación<select id="room">
+<option value="4850" data-name="Jardín Tropical">Jardín Tropical — RD$4,850 / noche</option>
+<option value="7200" data-name="Vista al Mar" selected>Vista al Mar — RD$7,200 / noche</option>
+<option value="11800" data-name="Suite Brisa Serena">Suite Brisa Serena — RD$11,800 / noche</option></select></label>
+<label class="check"><input type="checkbox" id="breakfast" checked> Incluir desayuno criollo (RD$650 por huésped / noche)</label>
+<div class="total"><div><span id="summary">Calculando…</span><br><b id="total">RD$0</b></div>
+<a class="btn" id="wa" href="#" target="_blank" rel="noopener">Confirmar por WhatsApp</a></div>
+</div><p class="err" id="err"></p></div>
+
+<section id="habitaciones"><div class="sec-head reveal"><p class="eyebrow">Habitaciones</p><h2>Tres maneras de quedarte un poco más</h2></div>
+<div class="rooms">
+<article class="room reveal"><img src="assets/foto2.jpg" alt="Piscina larga junto a las habitaciones del hotel"><div class="in"><h3>Jardín Tropical</h3><p class="price">Desde RD$4,850 / noche</p><ul><li>Terraza privada entre palmas</li><li>Cama queen y hamaca</li><li>Hasta 2 huéspedes</li></ul></div></article>
+<article class="room reveal"><img src="assets/foto3.jpg" alt="Tumbonas frente a la piscina con vista a las palmeras"><div class="in"><h3>Vista al Mar</h3><p class="price">Desde RD$7,200 / noche</p><ul><li>Balcón mirando al Atlántico</li><li>Cama king y ducha de lluvia</li><li>Hasta 3 huéspedes</li></ul></div></article>
+<article class="room reveal"><img src="assets/foto1.jpg" alt="Piscina turquesa rodeada de vegetación tropical"><div class="in"><h3>Suite Brisa Serena</h3><p class="price">Desde RD$11,800 / noche</p><ul><li>Sala, terraza y bañera exterior</li><li>Botella de bienvenida</li><li>Hasta 5 huéspedes</li></ul></div></article>
+</div></section>
+
+<section class="exp" id="experiencia"><img class="reveal" src="assets/foto3.jpg" alt="Zona de descanso del hotel entre palmeras">
+<div class="reveal"><p class="eyebrow">La experiencia</p><h2>Días lentos, noches de sal y merengue suave</h2>
+<p style="margin-top:16px;font-weight:300">Paseos en bote a Playa Rincón, cata de cacao de la zona y cenas de pescado fresco en nuestro restaurante abierto al jardín.</p>
+<div class="amen"><div><b>2 min</b>a Playa Las Ballenas</div><div><b>7:00 a.m.</b>desayuno criollo incluido*</div><div><b>12</b>habitaciones, trato familiar</div><div><b>24 h</b>recepción por WhatsApp</div></div></div></section>
+
+<section><div class="quote reveal"><div class="stars">★★★★★</div>
+<p>“Llegamos por dos noches y nos quedamos cinco. El desayuno bajo las palmas es otra cosa.”</p>
+<p style="font-family:Jost;font-style:normal;font-size:.9rem;margin-top:14px;letter-spacing:.2em">— FAMILIA PEÑA, SANTO DOMINGO</p></div></section>
+
+<footer><div><div class="logo">Casa Brisa Serena</div><p>Playa Las Ballenas, Las Terrenas, Samaná</p></div>
+<div><p>WhatsApp: 809-555-0141</p><p>hola@casabrisaserena.example</p></div>
+<div><p>Entrada 3:00 p.m. · Salida 12:00 m.</p><p class="muestra">Página de muestra — negocio ficticio</p></div></footer>
+
+<script>
+const $=id=>document.getElementById(id),fmt=n=>'RD$'+n.toLocaleString('es-DO');
+const today=new Date(),iso=d=>d.toISOString().slice(0,10);
+const ci=new Date(today);ci.setDate(ci.getDate()+7);const co=new Date(today);co.setDate(co.getDate()+10);
+$('checkin').value=iso(ci);$('checkout').value=iso(co);$('checkin').min=iso(today);
+function calc(){
+ const a=new Date($('checkin').value+'T12:00'),b=new Date($('checkout').value+'T12:00');
+ const nights=Math.round((b-a)/864e5),room=$('room'),price=+room.value,guests=+$('guests').value;
+ if(!$('checkin').value||!$('checkout').value||nights<1){$('err').textContent='Elige una salida posterior a la llegada para ver el total.';$('total').textContent='RD$0';$('summary').textContent='Fechas por confirmar';$('wa').href='https://wa.me/18095550141?text='+encodeURIComponent('Hola Casa Brisa Serena, quiero consultar disponibilidad.');return}
+ $('err').textContent='';
+ const extra=Math.max(0,guests-2)*900*nights,des=$('breakfast').checked?650*guests*nights:0;
+ const total=price*nights+extra+des;
+ $('summary').textContent=`${nights} noche${nights>1?'s':''} · ${room.selectedOptions[0].dataset.name} · ${guests} huésped${guests>1?'es':''}${des?' · con desayuno':''}`;
+ $('total').textContent=fmt(total);
+ const msg=`Hola Casa Brisa Serena, quiero reservar la habitación ${room.selectedOptions[0].dataset.name} del ${$('checkin').value} al ${$('checkout').value} (${nights} noches, ${guests} huéspedes${des?', con desayuno':''}). Total estimado: ${fmt(total)}. ¿Está disponible?`;
+ $('wa').href='https://wa.me/18095550141?text='+encodeURIComponent(msg);
+}
+['checkin','checkout','guests','room','breakfast'].forEach(id=>$(id).addEventListener('change',calc));calc();
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
