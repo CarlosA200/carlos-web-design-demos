@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alma Serena Yoga — Estudio en Santo Domingo</title>
+<meta name="description" content="Clases de yoga y meditación para todos los niveles. Horario por día, planes mensuales y primera clase gratis.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Jost,sans-serif;color:#463d5c;background:#faf6ef;overflow-x:hidden}
+:root{--lav:#8b7bb8;--lavd:#5f4f8a;--crema:#faf6ef}
+header{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.92);backdrop-filter:blur(8px);display:flex;justify-content:space-between;align-items:center;padding:16px 5vw;border-bottom:1px solid #e6ddf2}
+.logo{font-family:"Cormorant Garamond",serif;font-size:1.55rem;font-weight:600;color:var(--lavd);letter-spacing:.04em}.logo em{color:var(--lav)}
+nav{display:none;gap:26px}nav a{color:#6b5f8a;text-decoration:none;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem}
+.btn{display:inline-block;background:var(--lavd);color:#fff;padding:14px 30px;border-radius:999px;font-weight:500;letter-spacing:.05em;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:.25s}.btn:hover{background:var(--lav)}
+.btn.claro{background:#fff;color:var(--lavd);border:1px solid var(--lav)}
+.hero{padding:60px 5vw;display:grid;gap:40px;align-items:center;background:radial-gradient(circle at 85% 10%,#e6ddf8 0 160px,transparent 161px),radial-gradient(circle at 5% 90%,#f3e8d8 0 130px,transparent 131px)}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(2.9rem,10vw,5.2rem);line-height:1.04;color:var(--lavd)}h1 em{color:var(--lav)}
+.hero p{font-size:1.12rem;font-weight:300;margin:20px 0 28px;max-width:500px;line-height:1.65}
+.respira{display:flex;gap:14px;align-items:center;margin-top:30px;color:#6b5f8a}
+.circulo{width:54px;height:54px;border-radius:50%;background:radial-gradient(circle,#cdbdea,#8b7bb8);animation:resp 6s ease-in-out infinite;flex:none}
+@keyframes resp{0%,100%{transform:scale(.78);opacity:.75}50%{transform:scale(1.12);opacity:1}}
+.hero img{width:100%;height:460px;object-fit:cover;border-radius:220px 220px 24px 24px;box-shadow:0 30px 60px rgba(95,79,138,.28)}
+section{padding:70px 5vw}h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(2.2rem,7vw,3.2rem);color:var(--lavd);text-align:center;margin-bottom:10px}
+.sub{text-align:center;color:#7a6f99;font-weight:300;margin:0 auto 36px;max-width:560px;line-height:1.6}
+.dias{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:30px}
+.dias button{font-family:inherit;font-size:.95rem;letter-spacing:.05em;padding:10px 19px;border-radius:999px;border:1px solid var(--lav);background:#fff;color:var(--lavd);cursor:pointer}
+.dias button.activo{background:var(--lavd);color:#fff}
+.clases{max-width:760px;margin:0 auto;display:grid;gap:14px}
+.clase{background:#fff;border:1px solid #e6ddf2;border-radius:20px;padding:20px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.clase .hora{font-family:"Cormorant Garamond",serif;font-size:1.5rem;color:var(--lavd);min-width:110px}
+.clase h3{font-weight:600;font-size:1.08rem}.clase p{color:#7a6f99;font-weight:300;font-size:.93rem}
+.nivel{background:#efe9fa;color:var(--lavd);font-size:.8rem;padding:4px 12px;border-radius:999px;font-weight:500}
+.reservar{background:none;border:1px solid var(--lavd);color:var(--lavd);padding:9px 18px;border-radius:999px;cursor:pointer;font-family:inherit;font-weight:500;transition:.2s}.reservar:hover{background:var(--lavd);color:#fff}
+.planes{background:linear-gradient(180deg,#f1ebfb,#faf6ef)}
+.pgrid{display:grid;gap:20px;max-width:1020px;margin:0 auto}
+.plan{background:#fff;border-radius:28px;padding:36px 30px;text-align:center;border:1px solid #e6ddf2}
+.plan.destacado{background:var(--lavd);color:#fff;transform:scale(1.02);box-shadow:0 26px 50px rgba(95,79,138,.35)}
+.plan h3{font-family:"Cormorant Garamond",serif;font-size:1.7rem;font-weight:600}
+.plan .precio{font-family:"Cormorant Garamond",serif;font-size:2.7rem;margin:12px 0 2px}
+.plan ul{list-style:none;padding:0;margin:20px 0 26px;line-height:2;font-weight:300}
+.split{display:grid;gap:34px;align-items:center;max-width:1060px;margin:0 auto}
+.split img{width:100%;height:420px;object-fit:cover;border-radius:24px}
+.split h2{text-align:left}.split .sub{text-align:left;margin-left:0}
+footer{background:#3d3258;color:#d9d0f2;padding:44px 5vw;text-align:center;font-weight:300}footer a{color:#cdbdea}
+.muestra{font-size:.82rem;opacity:.75;margin-top:14px}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;background:#25d366;color:#fff;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;font-size:1.7rem;text-decoration:none;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.reveal{opacity:0;transform:translateY(24px);transition:.8s}.reveal.visible{opacity:1;transform:none}
+@media(min-width:880px){nav{display:flex}.hero{grid-template-columns:1.05fr .95fr}.pgrid{grid-template-columns:repeat(3,1fr);align-items:center}.split{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<header><div class="logo">Alma <em>Serena</em></div><nav><a href="#horario">Horario</a><a href="#planes">Planes</a><a href="#estudio">Estudio</a></nav><a class="btn" href="#horario" style="white-space:nowrap">Clase gratis</a></header>
+
+<div class="hero"><div>
+<h1>Respira.<br>Estírate. <em>Florece.</em></h1>
+<p>Un estudio de yoga y meditación en el corazón de Santo Domingo, para todos los cuerpos y todos los niveles. Tu primera clase es gratis.</p>
+<a class="btn" href="#horario">Ver horario</a> <a class="btn claro" href="https://wa.me/18095550155?text=Hola%20Alma%20Serena%2C%20quiero%20mi%20clase%20gratis" target="_blank" rel="noopener">WhatsApp</a>
+<div class="respira"><div class="circulo"></div><span>Inhala mientras crece… exhala mientras se recoge.</span></div>
+</div><img src="assets/foto1.jpg" alt="Clase de yoga al atardecer en Alma Serena"></div>
+
+<section id="horario"><h2 class="reveal">Horario de clases</h2><p class="sub reveal">Elige el día y reserva tu espacio por WhatsApp. Trae ropa cómoda; nosotros ponemos el mat.</p>
+<div class="dias reveal" id="dias"></div><div class="clases" id="clases"></div></section>
+
+<section class="planes" id="planes"><h2 class="reveal">Planes mensuales</h2><p class="sub reveal">Sin matrícula y sin permanencia. Pausa tu plan cuando viajes.</p>
+<div class="pgrid">
+<div class="plan reveal"><h3>Esencial</h3><div class="precio">RD$1,800</div><p>al mes</p><ul><li>8 clases al mes</li><li>Mat y props incluidos</li><li>1 clase de meditación</li></ul><button class="btn claro elegir" data-plan="Esencial — RD$1,800/mes">Elegir Esencial</button></div>
+<div class="plan destacado reveal"><h3>Ilimitado</h3><div class="precio">RD$2,900</div><p>al mes</p><ul><li>Clases ilimitadas</li><li>Meditación y yoga nidra</li><li>1 invitado al mes</li><li>Talleres con 20% dto.</li></ul><button class="btn elegir" data-plan="Ilimitado — RD$2,900/mes" style="background:#fff;color:#5f4f8a">Elegir Ilimitado</button></div>
+<div class="plan reveal"><h3>Clase suelta</h3><div class="precio">RD$450</div><p>por clase</p><ul><li>Cualquier clase del horario</li><li>Mat incluido</li><li>Ideal para probar</li></ul><button class="btn claro elegir" data-plan="Clase suelta — RD$450">Elegir suelta</button></div>
+</div></section>
+
+<section id="estudio"><div class="split">
+<img class="reveal" src="assets/foto2.jpg" alt="Mujer meditando en posición de loto">
+<div class="reveal"><h2>Un espacio para volver a ti</h2><p class="sub">“Llegué con la espalda destruida de trabajar sentada y en dos meses el dolor desapareció. Las profesoras corrigen cada postura con cariño.” — <b>Daniela F., Naco</b></p>
+<p class="sub">📍 Calle José Amado Soler 12, Santo Domingo<br>🕘 Lun–Vie 6:00 a.m.–8:30 p.m. · Sáb–Dom 8:00 a.m.–12:00 p.m.<br>📱 809-555-0155</p>
+<a class="btn" href="https://wa.me/18095550155?text=Hola%20Alma%20Serena%2C%20quiero%20mi%20primera%20clase%20gratis" target="_blank" rel="noopener">Reservar clase gratis</a></div>
+</div></section>
+
+<footer><p><b>Alma Serena Yoga</b> · Santo Domingo, República Dominicana · <a href="https://wa.me/18095550155" target="_blank" rel="noopener">809-555-0155</a></p>
+<p class="muestra">Página de muestra — negocio ficticio</p></footer>
+<a class="wa" href="https://wa.me/18095550155?text=Hola%20Alma%20Serena" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+<script>
+const horario={
+"Lunes":[["6:00 a.m.","Vinyasa Amanecer","Flujo energizante para empezar la semana","Todos"],["12:15 p.m.","Yoga de Mediodía","45 minutos para soltar el estrés","Principiante"],["6:30 p.m.","Hatha Suave","Posturas sostenidas y respiración","Todos"],["8:00 p.m.","Yoga Nidra","Relajación profunda guiada","Todos"]],
+"Martes":[["6:00 a.m.","Power Yoga","Fuerza y resistencia","Intermedio"],["12:15 p.m.","Espalda Sana","Ideal si trabajas sentado","Principiante"],["6:30 p.m.","Vinyasa Flow","Secuencias fluidas con música","Todos"],["8:00 p.m.","Meditación Guiada","Mindfulness y respiración","Todos"]],
+"Miércoles":[["6:00 a.m.","Vinyasa Amanecer","Flujo energizante","Todos"],["12:15 p.m.","Yoga de Mediodía","45 minutos para recargar","Principiante"],["6:30 p.m.","Yin Yoga","Estiramiento profundo y calma","Todos"],["8:00 p.m.","Hatha Suave","Cierre tranquilo del día","Principiante"]],
+"Jueves":[["6:00 a.m.","Power Yoga","Fuerza y resistencia","Intermedio"],["12:15 p.m.","Espalda Sana","Cuida tu columna","Principiante"],["6:30 p.m.","Vinyasa Flow","Secuencias fluidas con música","Todos"],["8:00 p.m.","Yoga Nidra","Relajación profunda guiada","Todos"]],
+"Viernes":[["6:00 a.m.","Vinyasa Amanecer","Energía para el viernes","Todos"],["12:15 p.m.","Yoga de Mediodía","45 minutos para soltar","Principiante"],["6:30 p.m.","Yin + Meditación","Suelta la semana completa","Todos"]],
+"Sábado":[["8:00 a.m.","Vinyasa de Fin de Semana","Clase larga de 90 minutos","Todos"],["10:30 a.m.","Yoga en Familia","Con niños desde 6 años","Principiante"]],
+"Domingo":[["9:00 a.m.","Hatha Suave Dominical","Ritmo lento y consciente","Todos"],["11:00 a.m.","Meditación y Té","Círculo de calma con té de hierbas","Todos"]]};
+const diasEl=document.getElementById('dias'),clasesEl=document.getElementById('clases');
+const hoy=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"][new Date().getDay()];
+Object.keys(horario).forEach(d=>{const b=document.createElement('button');b.textContent=d;if(d===hoy)b.classList.add('activo');
+b.onclick=()=>{diasEl.querySelectorAll('button').forEach(x=>x.classList.remove('activo'));b.classList.add('activo');pintar(d)};diasEl.appendChild(b)});
+function pintar(dia){clasesEl.innerHTML=horario[dia].map(c=>`<div class="clase"><span class="hora">${c[0]}</span><div style="flex:1;min-width:180px"><h3>${c[1]}</h3><p>${c[2]}</p></div><span class="nivel">${c[3]}</span><button class="reservar" data-dia="${dia}" data-clase="${c[1]}" data-hora="${c[0]}">Reservar</button></div>`).join('');
+clasesEl.querySelectorAll('.reservar').forEach(b=>b.onclick=()=>{
+const msg=`Hola Alma Serena 🧘 Quiero reservar la clase de ${b.dataset.clase} el ${b.dataset.dia} a las ${b.dataset.hora}. ¿Hay espacio?`;
+window.open('https://wa.me/18095550155?text='+encodeURIComponent(msg),'_blank')});}
+pintar(hoy);
+document.querySelectorAll('.elegir').forEach(b=>b.onclick=()=>{
+const msg=`Hola Alma Serena 🧘 Me interesa el plan ${b.dataset.plan}. ¿Cómo empiezo?`;
+window.open('https://wa.me/18095550155?text='+encodeURIComponent(msg),'_blank')});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
